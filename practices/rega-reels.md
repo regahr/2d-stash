@@ -8,6 +8,13 @@ description: Rega's own playbook for making short promo films (Instagram Reels, 
 Rega asked for this skill after the first Reels run. It holds the rules that came out of that run.
 Read it all before the first frame.
 
+## 0. Our own stash: start here, and add back to it
+
+This repo (https://github.com/regahr/2d-stash) is the stash of 2D assets and best practices. Before drawing anything
+new, look in `sprites/` and `looks/` and reuse a sprite (its joints are named groups) before drawing a new one. After a
+film is approved, add its good sprites and looks back here. Never add music, fonts, third-party code or anything
+private.
+
 ## 1. The flow, in this order (Rega's own)
 
 Rega: "turns out directly brainstorming inside threejs is bad". The order:
