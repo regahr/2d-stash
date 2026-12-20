@@ -15,6 +15,12 @@ new, look in `sprites/` and `looks/` and reuse a sprite (its joints are named gr
 film is approved, add its good sprites and looks back here. Never add music, fonts, third-party code or anything
 private.
 
+## Working with Gemini
+
+Claude sees only still frames and cannot hear; Gemini Helium watches and listens. Every round: ask Gemini for
+direction or a review, show Rega the conversation log first, then build. Sound effects are made in code with Helium as
+the ear: it writes the recipe, Claude synthesises, Helium listens and judges, repeat. Real music stays a real track.
+
 ## 1. The flow, in this order (Rega's own)
 
 Rega: "turns out directly brainstorming inside threejs is bad". The order:
