@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="6 6 48 48"><defs><radialGradient id="emb"><stop offset="0" stop-color="#ffe0a0"/><stop offset="0.5" stop-color="#ff7a2e"/><stop offset="1" stop-color="#c8361a"/></radialGradient></defs><g id="ember"><circle cx="30" cy="30" r="12" fill="url(#emb)"/></g></svg>

@@ -1,0 +1,951 @@
+{
+  "meta": {
+    "name": "Halve",
+    "description": "Halve's brand DNA, measured from its own logo, LinkedIn cover and kit, and the three Instagram posts, with a block for how the look carries into two vertical motion films (Reels).",
+    "source_references": [
+      "runs/chat-tutor-pivot/linkedin/logo.png",
+      "runs/chat-tutor-pivot/linkedin/cover.png",
+      "runs/chat-tutor-pivot/linkedin/halve-linkedin-kit.html (screenshot, measure/linkedin-kit.png)",
+      "runs/chat-tutor-pivot/instagram/posts/p1.png",
+      "runs/chat-tutor-pivot/instagram/posts/p2.png",
+      "runs/chat-tutor-pivot/instagram/posts/p2-2.png",
+      "runs/chat-tutor-pivot/instagram/posts/p2-3.png",
+      "runs/chat-tutor-pivot/instagram/posts/p3.png"
+    ],
+    "created_at": "2026-12-20"
+  },
+  "design_system": {
+    "color": {
+      "palette_type": "monochromatic dark neutrals with one acid lime accent",
+      "primary": {
+        "hex": "#F1F2F0",
+        "role": "Ink on dark: headlines, body, the white half of the logo. Measured text cluster in every reference."
+      },
+      "secondary": {
+        "hex": "#1F2226",
+        "role": "Raised graphite: the steps still ahead (the grey bars), card and panel fills. Measured in p1, p2-2, p2-3 (18-30% coverage)."
+      },
+      "accent": {
+        "hex": "#D4FF3F",
+        "role": "Lime: the part already done, one word per headline ('days.', 'Day 1.'), the lit half of the logo, the one button. Never a background wash."
+      },
+      "neutral": {
+        "scale": [
+          "#F1F2F0",
+          "#C9CDD2",
+          "#B9BCC0",
+          "#8A8F96",
+          "#5B5F62",
+          "#25282D",
+          "#1F2226",
+          "#121316",
+          "#0B0C0E"
+        ],
+        "usage": "Lightest to darkest. #F1F2F0 is the foreground on the measured #0B0C0E ground (text role). #B9BCC0 and #C9CDD2 for second lines and body copy, #8A8F96 for mono labels, #25282D for 1px borders, #1F2226 and #121316 for raised surfaces, #0B0C0E is the ground."
+      },
+      "semantic": {
+        "success": "#D4FF3F",
+        "warning": "#F2B84B",
+        "error": "#FF6B5A",
+        "info": "#9DB4FF"
+      },
+      "surface": {
+        "background": "#0B0C0E",
+        "card": "#121316",
+        "elevated": "#1F2226"
+      },
+      "contrast_strategy": "High contrast, light-on-dark. Near-white type on near-black ground; lime only on dark, never lime text on light. Depth comes from graphite steps of the neutral scale, not from shadows.",
+      "measurement": {
+        "k": 8,
+        "sampling": {
+          "method": "deterministic_stratified",
+          "max_pixels": 160000,
+          "sampled_pixels": 160000
+        }
+      },
+      "measured_palette": [
+        {
+          "hex": "#0b0c0e",
+          "coverage": 0.5652,
+          "role": "background"
+        },
+        {
+          "hex": "#d4ff3f",
+          "coverage": 0.2161,
+          "role": "accent"
+        },
+        {
+          "hex": "#f1f2f0",
+          "coverage": 0.2158,
+          "role": "text"
+        },
+        {
+          "hex": "#373c2b",
+          "coverage": 0.0007,
+          "role": "unassigned"
+        },
+        {
+          "hex": "#9dbd32",
+          "coverage": 0.0006,
+          "role": "unassigned"
+        },
+        {
+          "hex": "#b0b1b0",
+          "coverage": 0.0006,
+          "role": "unassigned"
+        },
+        {
+          "hex": "#707172",
+          "coverage": 0.0005,
+          "role": "unassigned"
+        },
+        {
+          "hex": "#647724",
+          "coverage": 0.0005,
+          "role": "unassigned"
+        }
+      ],
+      "measured_palette_by_reference": {
+        "logo": {
+          "reference": "linkedin/logo.png",
+          "measurement": {
+            "k": 8,
+            "sampling": {
+              "method": "deterministic_stratified",
+              "max_pixels": 160000,
+              "sampled_pixels": 160000
+            }
+          },
+          "palette": [
+            {
+              "hex": "#0b0c0e",
+              "coverage": 0.5652,
+              "role": "background"
+            },
+            {
+              "hex": "#d4ff3f",
+              "coverage": 0.2161,
+              "role": "accent"
+            },
+            {
+              "hex": "#f1f2f0",
+              "coverage": 0.2158,
+              "role": "text"
+            },
+            {
+              "hex": "#373c2b",
+              "coverage": 0.0007,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#9dbd32",
+              "coverage": 0.0006,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#b0b1b0",
+              "coverage": 0.0006,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#707172",
+              "coverage": 0.0005,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#647724",
+              "coverage": 0.0005,
+              "role": "unassigned"
+            }
+          ]
+        },
+        "cover": {
+          "reference": "linkedin/cover.png",
+          "measurement": {
+            "k": 8,
+            "sampling": {
+              "method": "deterministic_stratified",
+              "max_pixels": 160000,
+              "sampled_pixels": 160000
+            }
+          },
+          "palette": [
+            {
+              "hex": "#0f1013",
+              "coverage": 0.867,
+              "role": "background"
+            },
+            {
+              "hex": "#d4ff3f",
+              "coverage": 0.0938,
+              "role": "accent"
+            },
+            {
+              "hex": "#f1f2f0",
+              "coverage": 0.0317,
+              "role": "text"
+            },
+            {
+              "hex": "#3c4131",
+              "coverage": 0.002,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#b8b9b8",
+              "coverage": 0.0016,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#7a7b7b",
+              "coverage": 0.0015,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#9ebe31",
+              "coverage": 0.0014,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#607322",
+              "coverage": 0.0009,
+              "role": "unassigned"
+            }
+          ]
+        },
+        "linkedin-kit": {
+          "reference": "linkedin/halve-linkedin-kit.html (screenshot, measure/linkedin-kit.png)",
+          "measurement": {
+            "k": 8,
+            "sampling": {
+              "method": "deterministic_stratified",
+              "max_pixels": 160000,
+              "sampled_pixels": 160000
+            }
+          },
+          "palette": [
+            {
+              "hex": "#0e0f12",
+              "coverage": 0.9596,
+              "role": "background"
+            },
+            {
+              "hex": "#d4ff3f",
+              "coverage": 0.0136,
+              "role": "accent"
+            },
+            {
+              "hex": "#c3c6ca",
+              "coverage": 0.0102,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#eff0ee",
+              "coverage": 0.0073,
+              "role": "text"
+            },
+            {
+              "hex": "#8a8c8f",
+              "coverage": 0.0047,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#464848",
+              "coverage": 0.004,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#a2c332",
+              "coverage": 0.0004,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#6b8025",
+              "coverage": 0.0003,
+              "role": "unassigned"
+            }
+          ]
+        },
+        "p1": {
+          "reference": "instagram/posts/p1.png",
+          "measurement": {
+            "k": 8,
+            "sampling": {
+              "method": "deterministic_stratified",
+              "max_pixels": 160000,
+              "sampled_pixels": 160000
+            }
+          },
+          "palette": [
+            {
+              "hex": "#0b0c0e",
+              "coverage": 0.6333,
+              "role": "background"
+            },
+            {
+              "hex": "#1f2226",
+              "coverage": 0.3014,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#f1f2f0",
+              "coverage": 0.0343,
+              "role": "text"
+            },
+            {
+              "hex": "#d4ff3f",
+              "coverage": 0.028,
+              "role": "accent"
+            },
+            {
+              "hex": "#bdbebd",
+              "coverage": 0.001,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#808181",
+              "coverage": 0.0009,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#474d39",
+              "coverage": 0.0008,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#8eaa2d",
+              "coverage": 0.0004,
+              "role": "unassigned"
+            }
+          ]
+        },
+        "p2": {
+          "reference": "instagram/posts/p2.png",
+          "measurement": {
+            "k": 8,
+            "sampling": {
+              "method": "deterministic_stratified",
+              "max_pixels": 160000,
+              "sampled_pixels": 160000
+            }
+          },
+          "palette": [
+            {
+              "hex": "#131518",
+              "coverage": 0.9795,
+              "role": "background"
+            },
+            {
+              "hex": "#f1f2f0",
+              "coverage": 0.0156,
+              "role": "text"
+            },
+            {
+              "hex": "#d4ff3f",
+              "coverage": 0.0027,
+              "role": "accent"
+            },
+            {
+              "hex": "#4d5734",
+              "coverage": 0.0007,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#a9cc39",
+              "coverage": 0.0005,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#858786",
+              "coverage": 0.0004,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#c8c9c8",
+              "coverage": 0.0004,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#7f9732",
+              "coverage": 0.0002,
+              "role": "unassigned"
+            }
+          ]
+        },
+        "p2-2": {
+          "reference": "instagram/posts/p2-2.png",
+          "measurement": {
+            "k": 8,
+            "sampling": {
+              "method": "deterministic_stratified",
+              "max_pixels": 160000,
+              "sampled_pixels": 160000
+            }
+          },
+          "palette": [
+            {
+              "hex": "#0b0c0e",
+              "coverage": 0.6197,
+              "role": "background"
+            },
+            {
+              "hex": "#1f2226",
+              "coverage": 0.1789,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#d4ff3f",
+              "coverage": 0.1785,
+              "role": "accent"
+            },
+            {
+              "hex": "#f1f2f0",
+              "coverage": 0.0211,
+              "role": "text"
+            },
+            {
+              "hex": "#8b8c8c",
+              "coverage": 0.0006,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#c3c4c3",
+              "coverage": 0.0005,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#6f8626",
+              "coverage": 0.0004,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#535455",
+              "coverage": 0.0004,
+              "role": "unassigned"
+            }
+          ]
+        },
+        "p2-3": {
+          "reference": "instagram/posts/p2-3.png",
+          "measurement": {
+            "k": 8,
+            "sampling": {
+              "method": "deterministic_stratified",
+              "max_pixels": 160000,
+              "sampled_pixels": 160000
+            }
+          },
+          "palette": [
+            {
+              "hex": "#0b0c0e",
+              "coverage": 0.6228,
+              "role": "background"
+            },
+            {
+              "hex": "#1f2226",
+              "coverage": 0.2946,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#d4ff3f",
+              "coverage": 0.0627,
+              "role": "accent"
+            },
+            {
+              "hex": "#f0f1ef",
+              "coverage": 0.018,
+              "role": "text"
+            },
+            {
+              "hex": "#799228",
+              "coverage": 0.0008,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#757676",
+              "coverage": 0.0004,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#a7a8a7",
+              "coverage": 0.0004,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#47512b",
+              "coverage": 0.0003,
+              "role": "unassigned"
+            }
+          ]
+        },
+        "p3": {
+          "reference": "instagram/posts/p3.png",
+          "measurement": {
+            "k": 8,
+            "sampling": {
+              "method": "deterministic_stratified",
+              "max_pixels": 160000,
+              "sampled_pixels": 160000
+            }
+          },
+          "palette": [
+            {
+              "hex": "#0b0c0e",
+              "coverage": 0.9249,
+              "role": "background"
+            },
+            {
+              "hex": "#f0f1ef",
+              "coverage": 0.0356,
+              "role": "text"
+            },
+            {
+              "hex": "#2c2f32",
+              "coverage": 0.0125,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#d4ff3f",
+              "coverage": 0.0105,
+              "role": "accent"
+            },
+            {
+              "hex": "#5b5f62",
+              "coverage": 0.006,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#939699",
+              "coverage": 0.0053,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#c6c8c8",
+              "coverage": 0.0047,
+              "role": "unassigned"
+            },
+            {
+              "hex": "#97b630",
+              "coverage": 0.0006,
+              "role": "unassigned"
+            }
+          ]
+        }
+      },
+      "measured_notes": "Ground measures #0B0C0E in logo, p1, p2-2, p2-3, p3. The cover (#0F1013), kit screenshot (#0E0F12) and p2 (#131518) read slightly lighter because large graphite areas and anti-aliasing fold into the ground cluster. Lime measures exactly #D4FF3F in all 8. Unassigned olive clusters (#9DBD32, #647724, #373C2B) are anti-aliased lime edges, not brand colours."
+    },
+    "typography": {
+      "type_scale": {
+        "display": {
+          "size": "140px (at 1080 wide)",
+          "weight": "620",
+          "line_height": "1.0",
+          "tracking": "-0.035em"
+        },
+        "heading_1": {
+          "size": "96px",
+          "weight": "620",
+          "line_height": "1.05",
+          "tracking": "-0.03em"
+        },
+        "heading_2": {
+          "size": "64px",
+          "weight": "620",
+          "line_height": "1.1",
+          "tracking": "-0.025em"
+        },
+        "heading_3": {
+          "size": "42px",
+          "weight": "650",
+          "line_height": "1.3",
+          "tracking": "-0.01em"
+        },
+        "body": {
+          "size": "38px (posts); 48px minimum in Reels",
+          "weight": "400",
+          "line_height": "1.3",
+          "tracking": "0"
+        },
+        "body_small": {
+          "size": "17px (kit page)",
+          "weight": "400",
+          "line_height": "1.5",
+          "tracking": "0"
+        },
+        "caption": {
+          "size": "30px mono",
+          "weight": "400",
+          "line_height": "1.3",
+          "tracking": "0.08em"
+        },
+        "overline": {
+          "size": "22px mono, uppercase",
+          "weight": "500",
+          "line_height": "1.2",
+          "tracking": "0.12em"
+        }
+      },
+      "font_families": {
+        "heading": "Geist",
+        "body": "Geist",
+        "mono": "Geist Mono"
+      },
+      "font_style_notes": "Neo-grotesk with geometric rounds (Geist), set tight and heavy-ish (620) for headlines, with stylistic set ss01. Two or three short lines, left-aligned, one lime word at the end. Mono uppercase with wide tracking for small labels (WEEK 1 · MON, START, 0 OF 16 DONE)."
+    },
+    "spacing": {
+      "base_unit": "6px (posts use 90px outer margin = 15 units; kit uses 6px multiples: 12, 14, 18)",
+      "scale": [
+        "6px",
+        "12px",
+        "18px",
+        "24px",
+        "36px",
+        "48px",
+        "66px",
+        "90px",
+        "120px"
+      ],
+      "content_density": "spacious",
+      "section_rhythm": "One idea per frame. Headline block high, graphic block low, a big quiet gap between. On the kit page, cards repeat at an even 14px gap."
+    },
+    "layout": {
+      "grid_system": "Single column with a wide outer margin; graphics bleed to the bottom and right edges.",
+      "max_content_width": "900px of 1080 (posts); 820px (kit page); Reels: text inside x 65-1015, y 270-1152",
+      "columns": "1 for text; bar charts use 7-14 equal columns with a thin gap",
+      "gutter": "10px between bars; 90px outer margin",
+      "breakpoints": "Not a web layout; fixed frames: 1080x1350 post, 1080x1920 Reel, 2256x382 cover, 800x800 logo",
+      "alignment_tendency": "asymmetric: text top-left, graphic bottom-right, rising left to right"
+    },
+    "shape": {
+      "border_radius": {
+        "small": "8px",
+        "medium": "12px",
+        "large": "36px (top of the phone card only)",
+        "pill": "999px (not used; the logo circle is the only round shape)"
+      },
+      "border_usage": "subtle 1px #25282D on cards; none on the big graphics",
+      "divider_style": "Thin 2px gaps of ground colour between bars and between the two halves of the logo; dashed lime line for a path."
+    },
+    "elevation": {
+      "shadow_style": "none",
+      "levels": {
+        "low": "#121316 surface + 1px #25282D border",
+        "medium": "#1F2226 surface",
+        "high": "#2C2F32 surface (p3 measure)"
+      },
+      "depth_cues": "colour intensity: each raised layer is one step lighter graphite. No drop shadows anywhere in the references."
+    },
+    "iconography": {
+      "style": "almost none; the logo and the bars are the only marks. Small square checkboxes with 1px outline.",
+      "stroke_weight": "1.5-2px",
+      "size_scale": "16px, 24px, 32px",
+      "preferred_set": "Lucide-style outline if ever needed; prefer no icons"
+    },
+    "motion": {
+      "easing": "power3.inOut for moves on screen, expo.out for things that arrive and settle, sine.inOut for breath (full list in motion-spec.md)",
+      "duration_scale": {
+        "micro": "0.3s",
+        "normal": "0.6s",
+        "macro": "1.6s"
+      },
+      "entrance_pattern": "Rise from below a short way (one step height) with opacity, never from scale 0; things rise like steps, left to right.",
+      "exit_pattern": "Hold, then a cut. Inside a Reel nothing exits by flying away; the shot ends.",
+      "philosophy": "premium and calm. Motion only where a cause is visible. Stillness is the default."
+    },
+    "components": {
+      "button_style": "Solid lime fill, #0B0C0E text, Geist 600 16px, 9px radius, 44px tall. One per screen.",
+      "input_style": "Not present in references; would follow card style: #121316 fill, 1px #25282D border, 8px radius.",
+      "card_style": "#121316 fill, 1px #25282D border, 12px radius, 16px padding.",
+      "navigation_pattern": "None in brand pieces; the kit is one scrolling column.",
+      "modal_style": "Not present; would be a #121316 card on a dimmed ground.",
+      "list_style": "Numbered plain list; tasks as rows with an outline checkbox, a small mono tag (GOAL) and wrapped body text.",
+      "component_notes": "The day card (Day 1 / 140, a strip of 16 small step bars, the first lime) is the product's own picture. It may appear as a still in a Reel end card, never animated as a fake app."
+    }
+  },
+  "design_style": {
+    "aesthetic": {
+      "mood": [
+        "calm",
+        "sure",
+        "quietly hopeful",
+        "honest"
+      ],
+      "visual_metaphor": "A hard thing cut into steps: the circle cut in half by a stair, bars rising one at a time, the done part lit lime.",
+      "era_influence": "Swiss modernism by way of 2020s dev tools (Vercel, Linear): dark, tight grotesk, one accent.",
+      "genre": "focused learning tool, dev-tool dark",
+      "personality_traits": [
+        "patient",
+        "plain-spoken",
+        "a little funny",
+        "never shaming"
+      ],
+      "adjectives": [
+        "minimal",
+        "architectural",
+        "dark",
+        "precise",
+        "warm in its words"
+      ]
+    },
+    "visual_language": {
+      "complexity": "minimal",
+      "ornamentation": "none",
+      "whitespace_usage": "generous; more than half of each frame is empty ground",
+      "visual_weight_distribution": "Heavy bottom-right graphic against a top-left headline.",
+      "focal_strategy": "single hero element",
+      "contrast_level": "high",
+      "texture_usage": "None in the brand stills. Reels may add a very fine film grain (see reel_extension)."
+    },
+    "composition": {
+      "hierarchy_method": "scale contrast, then one colour weight (the lime word)",
+      "balance_type": "asymmetric",
+      "flow_direction": "left to right and bottom to top (rising)",
+      "grouping_strategy": "Equal-width repeated bars; text in one tight block.",
+      "negative_space_role": "The ground is the calm. Empty space says 'one thing at a time'."
+    },
+    "imagery": {
+      "photo_treatment": "No photos in the brand set.",
+      "illustration_style": "Flat geometric vector: rectangles and one circle, solid fills, no gradients, no outlines.",
+      "graphic_elements": [
+        "the halved circle logo",
+        "rising bars",
+        "a dashed lime stair path",
+        "a small square lime 'done' mark"
+      ],
+      "pattern_usage": "Repetition of equal bars is the only pattern.",
+      "image_shape": "square-edged rectangles; the circle only for the logo"
+    },
+    "interaction_feel": {
+      "feedback_style": "quiet and direct",
+      "hover_behavior": "Lighten one graphite step; no lift, no glow.",
+      "transition_personality": "smooth glide",
+      "loading_style": "a bar fills left to right",
+      "microinteraction_density": "low"
+    },
+    "brand_voice_in_ui": {
+      "tone": "short, plain, a little funny, never shaming (brand/dna.md L8)",
+      "formality": "casual, second person",
+      "cta_style": "direct imperative, low pressure ('Free demo · link in bio')",
+      "empty_state_approach": "Say what the first small step is.",
+      "error_tone": "Own it plainly, give the next step, no blame."
+    }
+  },
+  "visual_effects": {
+    "overview": {
+      "effect_intensity": "subtle-accent",
+      "performance_tier": "medium",
+      "fallback_strategy": "static snapshot (each Reel has a still end card)",
+      "primary_technology": "GSAP + SVG for the 2D Reels now; Three.js later (brief.md L35-37)"
+    },
+    "background_effects": {
+      "type": "none",
+      "description": "Flat #0B0C0E ground in the brand stills. Reels add a soft radial light pool and fine grain only.",
+      "technology": "SVG radialGradient + feTurbulence grain",
+      "params": {
+        "color_palette": [
+          "#0B0C0E",
+          "#121316",
+          "#1F2226"
+        ],
+        "speed": "static",
+        "density": "n/a",
+        "opacity": "grain 3-4%",
+        "blend_mode": "normal (grain: overlay)"
+      }
+    },
+    "particle_systems": {
+      "enabled": false,
+      "type": "none",
+      "description": "None in references. Reel 2 smoke and ember are drawn shapes with a cause, not a particle system.",
+      "technology": "none",
+      "params": {
+        "count": "0",
+        "shape": "n/a",
+        "size_range": "n/a",
+        "movement_pattern": "n/a",
+        "color_behavior": "n/a",
+        "interaction": "none",
+        "spawn_area": "n/a"
+      }
+    },
+    "3d_elements": {
+      "enabled": false,
+      "type": "none",
+      "description": "The brand stills are flat. Reel 1's later 3D pass may extrude the logo; for now it is 2D with layered depth.",
+      "technology": "none now; Three.js r169 later",
+      "params": {
+        "renderer": "n/a",
+        "lighting": "n/a",
+        "camera": "n/a",
+        "materials": "n/a",
+        "geometry": "n/a",
+        "post_processing": [],
+        "interaction_model": "none"
+      }
+    },
+    "shader_effects": {
+      "enabled": false,
+      "type": "none",
+      "description": "None.",
+      "technology": "none",
+      "params": {
+        "uniforms": "n/a",
+        "vertex_manipulation": "n/a",
+        "fragment_output": "n/a",
+        "noise_type": "n/a",
+        "distortion": "n/a"
+      }
+    },
+    "scroll_effects": {
+      "parallax": {
+        "enabled": false,
+        "layers": "0",
+        "depth_range": "n/a",
+        "speed_curve": "n/a"
+      },
+      "scroll_triggered_animations": {
+        "enabled": false,
+        "trigger_points": "n/a",
+        "animation_type": "n/a",
+        "scrub_behavior": "n/a"
+      },
+      "scroll_morphing": {
+        "enabled": false,
+        "description": "None."
+      }
+    },
+    "text_effects": {
+      "type": "none",
+      "description": "Static in stills. In Reels, end-card lines rise by line (see motion-spec.md).",
+      "technology": "GSAP",
+      "params": {
+        "split_strategy": "by-line",
+        "animation_per_unit": "y 24px to 0 + opacity, 0.6s expo.out",
+        "stagger": "0.12s",
+        "effect_style": "rise like a step"
+      }
+    },
+    "cursor_effects": {
+      "enabled": false,
+      "type": "none",
+      "description": "None.",
+      "params": {
+        "shape": "n/a",
+        "size": "n/a",
+        "blend_mode": "n/a",
+        "trail": "n/a",
+        "interaction_zone": "n/a"
+      }
+    },
+    "image_effects": {
+      "type": "none",
+      "description": "None.",
+      "technology": "none",
+      "params": {
+        "filter_pipeline": "none",
+        "hover_transform": "none",
+        "reveal_animation": "none",
+        "distortion_type": "none"
+      }
+    },
+    "glassmorphism_neumorphism": {
+      "enabled": false,
+      "style": "none",
+      "params": {
+        "blur_radius": "n/a",
+        "transparency": "n/a",
+        "border_treatment": "n/a",
+        "shadow_type": "n/a",
+        "light_source_angle": "n/a"
+      }
+    },
+    "canvas_drawings": {
+      "enabled": false,
+      "type": "none",
+      "description": "None.",
+      "technology": "none",
+      "params": {
+        "draw_method": "n/a",
+        "animation_loop": "n/a",
+        "color_scheme": "n/a",
+        "responsiveness": "n/a",
+        "interaction": "n/a"
+      }
+    },
+    "svg_animations": {
+      "enabled": false,
+      "type": "none",
+      "description": "None in the stills. For the Reels: logo-reveal (Reel 1 steps rise), tick draw (Reel 2 shot 10).",
+      "params": {
+        "animation_method": "GSAP on SVG transforms and stroke-dashoffset",
+        "path_morphing": "no",
+        "stroke_animation": "tick and wall marks draw on, 0.3s power2.out",
+        "filter_effects": "grain and glow only"
+      }
+    },
+    "composite_notes": "The brand is flat and still: its only 'effect' is the lime done-part against graphite steps ahead. Every effect added in the Reels must be one a viewer can explain (a lamp, a fire, a cut). See reel_extension."
+  },
+  "reel_extension": {
+    "frame": "1080x1920, 30 fps. Text safe box x 65-1015, y 270-1152. Body >= 48px, headline >= 96px (brief.md L30).",
+    "stage": "2D first: GSAP + SVG, finished to full beauty (brief.md L35-37). Three.js later reuses the same values.",
+    "ground_colours": {
+      "reel1_studio": "Graphite sweep: floor and wall one continuous curve, #121316 at the light pool fading to #0B0C0E at the frame edges. Pedestal #1F2226 top, #121316 sides.",
+      "reel2_cave": "Story colours, pulled toward the brand dark: rock #2A2622 to #17191C, dusk sky #3A4A5E, morning sky #C9B48E (only in shot 3), moon #6E7F96 cool light, fire amber #FF9A3C to #FFD08A. All of them sit under a #0B0C0E vignette so the cave feels like the same world as the end card.",
+      "reel2_today": "Desk at night: #0B0C0E room, warm lamp #F4C98A from below, phone glow #9DB4FF cold until turned over.",
+      "end_card": "Flat #0B0C0E, nothing else."
+    },
+    "light": {
+      "rule": "One light setup per shot. Light never changes inside a shot, except where a visible thing causes it (the fire in Reel 2 shot 9).",
+      "reel1": "One soft warm key from front-left-high (#F4E9DA at low strength), a cool rim from back-right (#9DB4FF very faint), a pool of light on the pedestal. No flicker, no sweep across the ladder-free studio.",
+      "reel2": "Dusk, morning, moonlight and firelight are each a flat colour grade per shot plus one radial pool. The fire's pool grows with the flame and nothing else changes."
+    },
+    "where_lime_may_appear": {
+      "proposal": "Proposal, Vera Lumen decides (story.md, Decisions for others).",
+      "reel1": "Only on the logo's lit half when the stone becomes the mark, and the lime word in the end line. Not in the studio, not on the character.",
+      "reel2": "Nowhere in the cave or the desk scene. Fire stays amber. The tick in shot 10 is graphite pencil. Lime appears first on the logo in shot 11, and on 'days.' if that line is used.",
+      "never": "As a glow, a background wash, a light colour, a particle, or a stroke around things."
+    },
+    "type_on_screen": "Geist 620 for headlines, tight (-0.035em), left-aligned or centred inside the safe box; Geist Mono only for tiny labels. No text over action. Text arrives only on the end card, after all motion has stopped.",
+    "texture": "Fine monochrome film grain, 3-4% opacity, static per frame (seeded by frame number so renders repeat). Soft vignette 15-25% at the edges. No scanlines, no chromatic aberration, no light leaks.",
+    "depth_3d": "Low. In 2D: three layers at most (far, middle, near) with soft blur on the far layer only. Contact shadows are soft dark ellipses under feet, stone and pedestal. No parallax drift when the camera is still. In the later 3D pass: shallow, one lens, shallow depth of field on the background only.",
+    "character_illustration_style": {
+      "principle": "Flat geometric figures that belong to the logo's family: built from rounded rectangles and circles, solid fills, no outlines, no gradients except one soft shade side. Proportions of a real adult (7 heads tall), never chibi, never big-eyed.",
+      "faces": "No mouth lines or big eyes. A face reads by head tilt, a single dot eye at most, and posture. Emotion is carried by the body (slumped shoulders, head on knees).",
+      "reel1_person": "A matte warm-grey design mannequin (#8A857E body, #6B665F shade side), ball joints shown as small circles, no face (reel1/direction.md L4).",
+      "reel2_pebble": "Young caveman: warm brown skin #8C5A3C, dark hair #2A1E18 as one simple shape, a fur wrap as one shape with a cut edge, no visible fur strands. Beard grows as one shape across shot 5.",
+      "reel2_ula": "Old woman: same build rules, shorter and bent, grey hair #B9BCC0 as one shape, a heavier fur wrap. Hands drawn as simple mittens with a thumb.",
+      "reel2_learner": "Young woman today, same face size and head angle as Pebble in shot 9, plain dark hoodie #1F2226.",
+      "not_allowed": "Cartoon eyes, open-mouth grins, sweat drops, motion lines, speech bubbles, outlines, AI-style glossy skin, extra fingers, background people who do nothing."
+    },
+    "props_allowed": {
+      "reel1": [
+        "character",
+        "raw stone block",
+        "Halve logo (from the stone)",
+        "studio floor and pedestal"
+      ],
+      "reel2": [
+        "cave mouth and wall",
+        "wall marks",
+        "spindle stick",
+        "fireboard",
+        "bow with cord",
+        "top stone",
+        "ring of cold stones",
+        "dry grass nest",
+        "smoke",
+        "ember",
+        "fire",
+        "river with two friends (shot 3)",
+        "desk, lamp, phone, notebook (shot 10)"
+      ],
+      "never": [
+        "birds",
+        "ladders",
+        "stairs (other than the logo rising from the stone in Reel 1)",
+        "flying stones",
+        "falling things with no cause",
+        "suns or moons rushing past"
+      ]
+    }
+  }
+}
