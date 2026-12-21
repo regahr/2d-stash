@@ -81,6 +81,8 @@ the tutor, a torn strand = "cut it in half", day and night flicker = time passin
 
 ## 3. Camera and motion
 
+- One continuous camera by default: no cuts, no fade to black. Each beat leaves in the direction the next one
+  arrives from. Many sliced camera changes felt choppy.
 - Calm. Few moves, each with a reason. Rega flagged "why the camera movement is awkward" and "the motion so fast".
   A fast, flashy camera prompt does not overrule calm when little happens on screen.
 - One light per shot. Light changes inside a shot only when a visible thing causes it (the fire growing).
