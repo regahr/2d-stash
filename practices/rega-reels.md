@@ -150,3 +150,6 @@ Rega's reviews on drawn people:
 - A simple studio film with one physical action (a person lifts a stone, it splits into the logo) was approved first
   time in 2D.
 - Storyboard-level stranger lines caught weak shots before any rendering.
+- Posters with Google Flow: Flow paints only the picture (no words, no logo, empty top third), a script lays the
+  exact headline and the real logo on top. Attach Reel stills as style references, never the logo. Rega sends 2
+  versions per poster; finish both, show them side by side with one pick and why.
