@@ -15,11 +15,26 @@ new, look in `sprites/` and `looks/` and reuse a sprite (its joints are named gr
 film is approved, add its good sprites and looks back here. Never add music, fonts, third-party code or anything
 private.
 
+## Learn as you go, not at the end
+
+Add a lesson the moment Rega corrects something, or the moment a Gemini note works. Do not wait for the end of a run.
+A lessons list covers the whole run, every session. Every new film starts by reading this playbook.
+
 ## Working with Gemini
 
 Claude sees only still frames and cannot hear; Gemini Helium watches and listens. Every round: ask Gemini for
 direction or a review, show Rega the conversation log first, then build. Sound effects are made in code with Helium as
-the ear: it writes the recipe, Claude synthesises, Helium listens and judges, repeat. Real music stays a real track.
+the ear: it writes the recipe, Claude synthesises, Helium listens and judges, repeat.
+
+When the connector is out, Rega carries the review by hand in the Gemini app:
+- Post the film with plain notes first. Wait until it shows (a big upload lands late). Then post the prompt alone in
+  its own message, no intro, no code block, so it can be copied in one go.
+- The prompt, every round: for each note of the last round, fixed, partly or not, with the time; then what still feels
+  off as time, what a viewer sees, why it feels wrong, the exact change; then must-fix or polish for each; end with
+  the three changes that matter most, or "ready to post".
+- Take every note, no filtering. If one cannot be followed, say which and why.
+- Stop when only polish is left. One film went from about ten notes to ready in three rounds.
+- Before each round, keep a copy of the film and the code; save each review in the run.
 
 ## 1. The flow, in this order (Rega's own)
 
@@ -36,6 +51,12 @@ Rega: "turns out directly brainstorming inside threejs is bad". The order:
 6. **three.js only for depth**, after the 2D is approved. Never brainstorm inside three.js.
 7. **genjutsu `paint`** for the final look audit.
 
+Before step 1:
+- Understand first: ask Gemini for direction, study references, ask Rega what only Rega knows. A build that rests on
+  a guess costs a review round.
+- Plan sketch, script, music and sound on paper before any code. Show a light preview of one beat before the full film.
+- Be original. Words, diagrams and numbers alone are the baseline Rega rejects.
+
 Load the skills by name: `design-dna`, `gsap-core`, `gsap-timeline`, `gsap-performance`, `gsap-plugins`,
 `motion-design`, `threejs-*`, `paint`. GSAP's plugins need its `utils/` folder next to them in a local copy.
 
@@ -49,7 +70,12 @@ the tutor, a torn strand = "cut it in half", day and night flicker = time passin
   blow, flame). Nothing appears from nowhere, nothing flies, nothing falls from something.
 - Progress shown as something a person makes and anyone can count (one scratched mark per day).
 - A helper is a person who shows the trick with their hands, not an animal or a sign.
-- Time passes in locked, steady cuts (same frame: morning, dusk, more marks, longer beard), never in flicker.
+- Time passes as one real time-lapse of the same place (this replaces "locked cuts"): camera locked, one eased light
+  curve (day, dusk, night) drives sky, rim light, floor and figures, the moon rises on an arc, the person jumps
+  between spots. Never flicker. The last light state equals the next shot's first frame.
+- Things that grow (beard, marks) grow on one continuous line, a few at a time, never doubling at once.
+- The story carries the product's meaning: learning something hard, among distractions, goes better with someone who
+  checks your progress and helps. The last line names it before the logo ("Keep trying. You're never alone.").
 - What worked and Rega kept: a match cut from one face to another ("face transition to modern is ok lah").
 - End where the story peaks. Rega cut the last scene and ended on the fire turning into the call to action.
 
@@ -62,6 +88,10 @@ the tutor, a torn strand = "cut it in half", day and night flicker = time passin
   Big moves and small hand-held drift sit on separate layers. Moves start fast and settle long.
   (Rega's camera rules.)
 - The last moment holds dead still. Nothing returns fast at the end.
+- But nothing sits frozen right before a reveal: the glowing dot swells a little before it opens into the logo.
+- Length: Instagram rewards watching to the end, not short films. Let the story set it (about 32 s worked). Trim
+  empty walking and dead air, never story beats.
+- When a trim sits on both sides of one cut, cut the music once there, so later cuts stay on their notes.
 
 ## 4. People: the hardest part
 
@@ -80,6 +110,10 @@ Rega's reviews on drawn people:
   actions read by outline), people drawn by a real artist (a library with a free licence), or real motion capture in
   3D. Simple figures (a smooth clay mannequin with no face) passed in a studio film. Detailed people by code did not.
 - Save good sprites with their joint pivots as named groups, so the next film reuses them.
+- Phone scale: small idle motion vanishes on a phone. Breathing, nods and shoulder rises need about twice what looks
+  fine at full size. Judge on a thumbnail.
+- Emotion shows in the body before the cut: giving up is a head drop and shoulder sag over about 0.4 s.
+- A held object never stands on its own when let go: a hand stays on it, or it is laid down.
 
 ## 5. Look
 
@@ -88,12 +122,15 @@ Rega's reviews on drawn people:
 - Fine static grain and a soft vignette tie dark scenes to the end card.
 - End card: brand ground, the exact brand logo from its own file, then the words. Headline at least 96 px, second
   line at least 48 px, inside the Reel safe box (x 65 to 1015, y 270 to 1152 on 1080x1920).
+- The logo is never cropped: an animated reveal ends exactly on the real circle. Look at a crop of it before posting.
+- Hold about 3 s after the logo lands, so a stranger reads both lines and the logo on a phone.
 
 ## 6. Music and sound
 
-Rega hates AI or code-made music and sounds. Use real tracks by real musicians with a free
-licence and credit (for example a CC BY track from the Free Music Archive), or the platform's own library. Never
-synthesise music or effects. Cut on clear notes of the track.
+- The picture team and the sound team are separate. Hand a locked picture to sound with its length and cut points.
+  Temp music under a cut is only for timing.
+- This replaces the old "real tracks only" rule: machine-made music is fine when Gemini is the ear and the sound team
+  owns it. Cut on clear notes of the track.
 
 ## 7. Review loop
 
