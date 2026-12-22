@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Door and fold</title>
+<!-- Door from 0 to 1.8 s, fold from 2.2 s. ?t=1 freezes one moment. -->
+<style>html, body { margin:0; background:#0B0C0E; } svg { display:block; width:100vw; height:100vh; }</style>
+<svg id="s" viewBox="0 0 1080 1520"></svg>
+<script src="door-fold.js"></script>
+<script>
+  window.seek = (t) => { document.getElementById("s").innerHTML = t < 2.2 ? DoorFold.door(t) : DoorFold.fold(t - 2.2); };
+  const q = new URLSearchParams(location.search);
+  window.seek(+(q.get("t") || 0));
+  if (!q.has("t")) { const t0 = performance.now(); (function tick() { window.seek(((performance.now() - t0) / 1000) % 5); requestAnimationFrame(tick); })(); }
+</script>
