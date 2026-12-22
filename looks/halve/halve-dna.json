@@ -3,14 +3,9 @@
     "name": "Halve",
     "description": "Halve's brand DNA, measured from its own logo, LinkedIn cover and kit, and the three Instagram posts, with a block for how the look carries into two vertical motion films (Reels).",
     "source_references": [
-      "runs/chat-tutor-pivot/linkedin/logo.png",
-      "runs/chat-tutor-pivot/linkedin/cover.png",
-      "runs/chat-tutor-pivot/linkedin/halve-linkedin-kit.html (screenshot, measure/linkedin-kit.png)",
-      "runs/chat-tutor-pivot/instagram/posts/p1.png",
-      "runs/chat-tutor-pivot/instagram/posts/p2.png",
-      "runs/chat-tutor-pivot/instagram/posts/p2-2.png",
-      "runs/chat-tutor-pivot/instagram/posts/p2-3.png",
-      "runs/chat-tutor-pivot/instagram/posts/p3.png"
+      "the Halve logo",
+      "the Halve LinkedIn cover and brand kit",
+      "the first three Halve Instagram posts"
     ],
     "created_at": "2026-12-20"
   },
@@ -734,7 +729,7 @@
       "effect_intensity": "subtle-accent",
       "performance_tier": "medium",
       "fallback_strategy": "static snapshot (each Reel has a still end card)",
-      "primary_technology": "GSAP + SVG for the 2D Reels now; Three.js later (brief.md L35-37)"
+      "primary_technology": "GSAP + SVG for the 2D Reels now; Three.js later"
     },
     "background_effects": {
       "type": "none",
@@ -885,8 +880,8 @@
     "composite_notes": "The brand is flat and still: its only 'effect' is the lime done-part against graphite steps ahead. Every effect added in the Reels must be one a viewer can explain (a lamp, a fire, a cut). See reel_extension."
   },
   "reel_extension": {
-    "frame": "1080x1920, 30 fps. Text safe box x 65-1015, y 270-1152. Body >= 48px, headline >= 96px (brief.md L30).",
-    "stage": "2D first: GSAP + SVG, finished to full beauty (brief.md L35-37). Three.js later reuses the same values.",
+    "frame": "1080x1920, 30 fps. Text safe box x 65-1015, y 270-1152. Body >= 48px, headline >= 96px.",
+    "stage": "2D first: GSAP + SVG, finished to full beauty. Three.js later reuses the same values.",
     "ground_colours": {
       "reel1_studio": "Graphite sweep: floor and wall one continuous curve, #121316 at the light pool fading to #0B0C0E at the frame edges. Pedestal #1F2226 top, #121316 sides.",
       "reel2_cave": "Story colours, pulled toward the brand dark: rock #2A2622 to #17191C, dusk sky #3A4A5E, morning sky #C9B48E (only in shot 3), moon #6E7F96 cool light, fire amber #FF9A3C to #FFD08A. All of them sit under a #0B0C0E vignette so the cave feels like the same world as the end card.",
@@ -899,7 +894,7 @@
       "reel2": "Dusk, morning, moonlight and firelight are each a flat colour grade per shot plus one radial pool. The fire's pool grows with the flame and nothing else changes."
     },
     "where_lime_may_appear": {
-      "proposal": "Proposal, Vera Lumen decides (story.md, Decisions for others).",
+      "proposal": "Proposal, the director decides.",
       "reel1": "Only on the logo's lit half when the stone becomes the mark, and the lime word in the end line. Not in the studio, not on the character.",
       "reel2": "Nowhere in the cave or the desk scene. Fire stays amber. The tick in shot 10 is graphite pencil. Lime appears first on the logo in shot 11, and on 'days.' if that line is used.",
       "never": "As a glow, a background wash, a light colour, a particle, or a stroke around things."
