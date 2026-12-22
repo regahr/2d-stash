@@ -5,10 +5,17 @@ for making short promo films (Instagram Reels and other vertical video) with cod
 
 ## What is here
 
+See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
+
 | Folder | What it holds |
 |---|---|
 | `sprites/caveman/` | 45 sprites from the Halve caveman film: Pebble in each pose, old Ula, two friends, the cave, sky and land, the bow drill, ember, smoke, flame, wall marks and rocks. `svg/` keeps each figure's joints as named groups, so it can be animated again; `png/` holds previews; `sheet.html` shows them all; `README.md` lists the pivots. |
 | `looks/halve/` | The Halve look: `halve-dna.json` (design DNA with colours measured from the brand's own files), `motion-spec.md` (timing, easing and camera rules), `look-board.html` (the look on one page), `halve-logo.svg`. |
+| `looks/halve/door-fold/` | The mark opening like a door and folding shut along its stepped line. |
+| `parts/chat-ui/` | Composer with typing caret, message bubble, streamed answer, saved-chats rail, arrow pointer. No brand. |
+| `parts/diagrams/token-bucket/` | A token-bucket rate limiter as an animated diagram. |
+| `rigs/one-camera/` | One camera over one world, plus the frame-by-frame render loop. |
+| `previews/` | Preview pictures for the catalogue. |
 | `practices/rega-reels.md` | The playbook: the build flow, story rules, camera and motion, how drawn people must move and hold things, music, and the review loop. Written from what went right and wrong on a real run. |
 
 ## Reuse
@@ -18,12 +25,12 @@ and rotate them about their pivots with GSAP. Keep one paused timeline per film 
 
 ## Licence
 
-The sprites, looks, motion spec and playbook are licensed under
+The sprites, looks, parts, rigs, motion spec and playbook are licensed under
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), full text
 in `LICENSE`. Credit: "regahr, 2d-stash" with a link to this repo.
 
-The Halve name and logo are not covered by this licence. They are included only so the looks are complete; all rights
-reserved.
+The Halve name and logo are not covered by this licence, and neither is `looks/halve/door-fold/`, which is built from
+the logo. They are included only so the looks are complete; all rights reserved.
 
 No music, fonts or third-party code are included. The films these sprites come from used "Small Steps" by Lee Rosevere
 (CC BY 4.0, Free Music Archive), the Geist font (SIL OFL), GSAP and three.js, each under its own licence.

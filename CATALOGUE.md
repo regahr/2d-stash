@@ -1,0 +1,161 @@
+# Catalogue
+
+Every asset in the stash, with a preview. Licence terms are in [LICENSE](LICENSE) and the [README](README.md#licence).
+
+[Sprites](#sprites) · [Looks](#looks) · [Parts](#parts) · [Rigs](#rigs) · [Practices](#practices)
+
+## Sprites
+
+45 drawings in [`sprites/caveman/`](sprites/caveman/). Each has an SVG (joints as named groups for the jointed figures, see the [pivots](sprites/caveman/README.md)) and a PNG preview; [`sheet.html`](sprites/caveman/sheet.html) shows them all. Licence for every sprite: CC BY 4.0.
+
+Some are pale or dark on a clear ground (smoke, night layers); open the file if it is hard to see.
+
+### Pebble, the caveman
+
+<table>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/pebble-standing.svg"><img src="sprites/caveman/png/pebble-standing.png" height="120" alt="pebble-standing"></a><br>standing<br><code>sprites/caveman/svg/pebble-standing.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/pebble-walk.svg"><img src="sprites/caveman/png/pebble-walk.png" height="120" alt="pebble-walk"></a><br>mid-step<br><code>sprites/caveman/svg/pebble-walk.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/pebble-run.svg"><img src="sprites/caveman/png/pebble-run.png" height="120" alt="pebble-run"></a><br>running<br><code>sprites/caveman/svg/pebble-run.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/pebble-hand-drill-seated.svg"><img src="sprites/caveman/png/pebble-hand-drill-seated.png" height="120" alt="pebble-hand-drill-seated"></a><br>seated, spinning the stick<br><code>sprites/caveman/svg/pebble-hand-drill-seated.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/pebble-head-on-knees.svg"><img src="sprites/caveman/png/pebble-head-on-knees.png" height="120" alt="pebble-head-on-knees"></a><br>given up, head on his knees<br><code>sprites/caveman/svg/pebble-head-on-knees.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/pebble-crouch-pickup.svg"><img src="sprites/caveman/png/pebble-crouch-pickup.png" height="120" alt="pebble-crouch-pickup"></a><br>crouching to pick up the stick<br><code>sprites/caveman/svg/pebble-crouch-pickup.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/pebble-scratch-wall.svg"><img src="sprites/caveman/png/pebble-scratch-wall.png" height="120" alt="pebble-scratch-wall"></a><br>scratching the wall with a sharp stone<br><code>sprites/caveman/svg/pebble-scratch-wall.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/pebble-kneel-bowdrill.svg"><img src="sprites/caveman/png/pebble-kneel-bowdrill.png" height="120" alt="pebble-kneel-bowdrill"></a><br>kneeling at the bow drill<br><code>sprites/caveman/svg/pebble-kneel-bowdrill.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/pebble-face-firelit.svg"><img src="sprites/caveman/png/pebble-face-firelit.png" height="120" alt="pebble-face-firelit"></a><br>close-up face lit by fire<br><code>sprites/caveman/svg/pebble-face-firelit.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+</table>
+
+### Ula and friends
+
+<table>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/ula-seated-with-bow.svg"><img src="sprites/caveman/png/ula-seated-with-bow.png" height="120" alt="ula-seated-with-bow"></a><br>old Ula sitting, bow across her knees<br><code>sprites/caveman/svg/ula-seated-with-bow.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/ula-kneel.svg"><img src="sprites/caveman/png/ula-kneel.png" height="120" alt="ula-kneel"></a><br>Ula kneeling and reaching<br><code>sprites/caveman/svg/ula-kneel.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/ula-from-behind-shivering.svg"><img src="sprites/caveman/png/ula-from-behind-shivering.png" height="120" alt="ula-from-behind-shivering"></a><br>Ula from behind, a soft foreground picture<br><code>sprites/caveman/svg/ula-from-behind-shivering.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/friend-a-waving.svg"><img src="sprites/caveman/png/friend-a-waving.png" height="120" alt="friend-a-waving"></a><br>first friend, waving<br><code>sprites/caveman/svg/friend-a-waving.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/friend-b-waving.svg"><img src="sprites/caveman/png/friend-b-waving.png" height="120" alt="friend-b-waving"></a><br>second friend, waving<br><code>sprites/caveman/svg/friend-b-waving.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+</table>
+
+### Hands
+
+<table>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/hands-cupped-with-nest.svg"><img src="sprites/caveman/png/hands-cupped-with-nest.png" height="120" alt="hands-cupped-with-nest"></a><br>two cupped hands holding the nest<br><code>sprites/caveman/svg/hands-cupped-with-nest.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/hand-side-fist.svg"><img src="sprites/caveman/png/hand-side-fist.png" height="120" alt="hand-side-fist"></a><br>side hand, fist<br><code>sprites/caveman/svg/hand-side-fist.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/hand-side-flat.svg"><img src="sprites/caveman/png/hand-side-flat.png" height="120" alt="hand-side-flat"></a><br>side hand, flat<br><code>sprites/caveman/svg/hand-side-flat.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/hand-side-open.svg"><img src="sprites/caveman/png/hand-side-open.png" height="120" alt="hand-side-open"></a><br>side hand, open<br><code>sprites/caveman/svg/hand-side-open.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/hand-fist-on-stick.svg"><img src="sprites/caveman/png/hand-fist-on-stick.png" height="120" alt="hand-fist-on-stick"></a><br>close-up fist on a stick<br><code>sprites/caveman/svg/hand-fist-on-stick.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/hand-flat-pressing.svg"><img src="sprites/caveman/png/hand-flat-pressing.png" height="120" alt="hand-flat-pressing"></a><br>close-up flat hand, pressing<br><code>sprites/caveman/svg/hand-flat-pressing.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/hand-cup-palm-up.svg"><img src="sprites/caveman/png/hand-cup-palm-up.png" height="120" alt="hand-cup-palm-up"></a><br>close-up cupped palm<br><code>sprites/caveman/svg/hand-cup-palm-up.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/hand-mitten.svg"><img src="sprites/caveman/png/hand-mitten.png" height="120" alt="hand-mitten"></a><br>close-up mitten hand<br><code>sprites/caveman/svg/hand-mitten.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+</table>
+
+### Places
+
+<table>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/cave-full-dusk.svg"><img src="sprites/caveman/png/cave-full-dusk.png" height="120" alt="cave-full-dusk"></a><br>cave looking out, dusk<br><code>sprites/caveman/svg/cave-full-dusk.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/cave-full-morning.svg"><img src="sprites/caveman/png/cave-full-morning.png" height="120" alt="cave-full-morning"></a><br>cave looking out, morning<br><code>sprites/caveman/svg/cave-full-morning.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/cave-full-night.svg"><img src="sprites/caveman/png/cave-full-night.png" height="120" alt="cave-full-night"></a><br>cave looking out, night<br><code>sprites/caveman/svg/cave-full-night.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/cave-rock-and-floor-dusk.svg"><img src="sprites/caveman/png/cave-rock-and-floor-dusk.png" height="120" alt="cave-rock-and-floor-dusk"></a><br>rock and floor layer, dusk<br><code>sprites/caveman/svg/cave-rock-and-floor-dusk.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/cave-rock-and-floor-morning.svg"><img src="sprites/caveman/png/cave-rock-and-floor-morning.png" height="120" alt="cave-rock-and-floor-morning"></a><br>rock and floor layer, morning<br><code>sprites/caveman/svg/cave-rock-and-floor-morning.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/cave-rock-and-floor-night.svg"><img src="sprites/caveman/png/cave-rock-and-floor-night.png" height="120" alt="cave-rock-and-floor-night"></a><br>rock and floor layer, night<br><code>sprites/caveman/svg/cave-rock-and-floor-night.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/sky-and-land-dusk.svg"><img src="sprites/caveman/png/sky-and-land-dusk.png" height="120" alt="sky-and-land-dusk"></a><br>sky and land layer, dusk<br><code>sprites/caveman/svg/sky-and-land-dusk.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/sky-and-land-morning.svg"><img src="sprites/caveman/png/sky-and-land-morning.png" height="120" alt="sky-and-land-morning"></a><br>sky and land layer, morning<br><code>sprites/caveman/svg/sky-and-land-morning.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/sky-and-land-night.svg"><img src="sprites/caveman/png/sky-and-land-night.png" height="120" alt="sky-and-land-night"></a><br>sky and land layer, night<br><code>sprites/caveman/svg/sky-and-land-night.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/cave-from-inside-reverse-dusk.svg"><img src="sprites/caveman/png/cave-from-inside-reverse-dusk.png" height="120" alt="cave-from-inside-reverse-dusk"></a><br>cave the other way, colder dusk<br><code>sprites/caveman/svg/cave-from-inside-reverse-dusk.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/wall-close-dusk.svg"><img src="sprites/caveman/png/wall-close-dusk.png" height="120" alt="wall-close-dusk"></a><br>close wall by the cave mouth<br><code>sprites/caveman/svg/wall-close-dusk.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+</table>
+
+### Props and fire
+
+<table>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/wall-marks-24.svg"><img src="sprites/caveman/png/wall-marks-24.png" height="120" alt="wall-marks-24"></a><br>24 scratched day marks<br><code>sprites/caveman/svg/wall-marks-24.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/cold-stones.svg"><img src="sprites/caveman/png/cold-stones.png" height="120" alt="cold-stones"></a><br>ring of cold fire stones<br><code>sprites/caveman/svg/cold-stones.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/fireboard.svg"><img src="sprites/caveman/png/fireboard.png" width="180" alt="fireboard"></a><br>bow-drill fireboard<br><code>sprites/caveman/svg/fireboard.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/spindle.svg"><img src="sprites/caveman/png/spindle.png" height="120" alt="spindle"></a><br>bow-drill spindle<br><code>sprites/caveman/svg/spindle.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/socket-stone.svg"><img src="sprites/caveman/png/socket-stone.png" height="120" alt="socket-stone"></a><br>bow-drill socket stone<br><code>sprites/caveman/svg/socket-stone.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/bow-with-cord.svg"><img src="sprites/caveman/png/bow-with-cord.png" width="180" alt="bow-with-cord"></a><br>the bow and its cord<br><code>sprites/caveman/svg/bow-with-cord.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/bark-chip-with-dust.svg"><img src="sprites/caveman/png/bark-chip-with-dust.png" height="120" alt="bark-chip-with-dust"></a><br>bark chip with wood dust<br><code>sprites/caveman/svg/bark-chip-with-dust.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/grass-nest.svg"><img src="sprites/caveman/png/grass-nest.png" height="120" alt="grass-nest"></a><br>dry grass nest<br><code>sprites/caveman/svg/grass-nest.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+<tr><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/ember.svg"><img src="sprites/caveman/png/ember.png" height="120" alt="ember"></a><br>the ember<br><code>sprites/caveman/svg/ember.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/flame.svg"><img src="sprites/caveman/png/flame.png" height="120" alt="flame"></a><br>the flame<br><code>sprites/caveman/svg/flame.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/smoke-puff.svg"><img src="sprites/caveman/png/smoke-puff.png" height="120" alt="smoke-puff"></a><br>a puff of smoke<br><code>sprites/caveman/svg/smoke-puff.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/caveman/svg/smoke-thread.svg"><img src="sprites/caveman/png/smoke-thread.png" height="120" alt="smoke-thread"></a><br>a thin thread of smoke<br><code>sprites/caveman/svg/smoke-thread.svg</code><br><sub>CC BY 4.0</sub></td></tr>
+</table>
+
+## Looks
+
+### Halve logo
+
+<a href="looks/halve/halve-logo.svg"><img src="previews/halve-logo.png" width="160" alt="Halve logo"></a>
+
+The mark: a round cut in two along a stepped line.  
+Path: [`looks/halve/halve-logo.svg`](looks/halve/halve-logo.svg)  
+Licence: Halve brand: not under CC BY
+
+### Halve look board
+
+<a href="looks/halve/look-board.html"><img src="previews/halve-look-board.png" width="360" alt="Halve look board"></a>
+
+The look on one page: colours, words, motion.  
+Path: [`looks/halve/look-board.html`](looks/halve/look-board.html)  
+Licence: CC BY 4.0; the Halve name and logo shown in it are not under CC BY
+
+### Halve design DNA
+
+<a href="looks/halve/halve-dna.json"><img src="previews/halve-dna.png" width="360" alt="Halve design DNA"></a>
+
+Colours, type and film rules as data.  
+Path: [`looks/halve/halve-dna.json`](looks/halve/halve-dna.json)  
+Licence: CC BY 4.0; the Halve name and logo shown in it are not under CC BY
+
+### Halve motion spec
+
+<a href="looks/halve/motion-spec.md"><img src="previews/halve-motion-spec.png" width="360" alt="Halve motion spec"></a>
+
+Timing, easing and camera rules.  
+Path: [`looks/halve/motion-spec.md`](looks/halve/motion-spec.md)  
+Licence: CC BY 4.0; the Halve name and logo shown in it are not under CC BY
+
+### Halve door and fold
+
+<a href="looks/halve/door-fold/"><img src="looks/halve/door-fold/preview.png" width="720" alt="Halve door and fold"></a>
+
+The mark parts along its stepped line like a door, then folds shut.  
+Path: [`looks/halve/door-fold/`](looks/halve/door-fold/)  
+Licence: Halve brand: not under CC BY
+
+## Parts
+
+### Composer
+
+<a href="parts/chat-ui/"><img src="parts/chat-ui/preview-composer.png" width="360" alt="Composer"></a>
+
+Input box that types with a caret and presses Send.  
+Path: [`parts/chat-ui/`](parts/chat-ui/)  
+Licence: CC BY 4.0
+
+### Message bubble
+
+<a href="parts/chat-ui/"><img src="parts/chat-ui/preview-bubble.png" width="360" alt="Message bubble"></a>
+
+A sent message that rises into place.  
+Path: [`parts/chat-ui/`](parts/chat-ui/)  
+Licence: CC BY 4.0
+
+### Streamed answer
+
+<a href="parts/chat-ui/"><img src="parts/chat-ui/preview-stream.png" width="360" alt="Streamed answer"></a>
+
+An answer that arrives word by word.  
+Path: [`parts/chat-ui/`](parts/chat-ui/)  
+Licence: CC BY 4.0
+
+### Saved chats
+
+<a href="parts/chat-ui/"><img src="parts/chat-ui/preview-rail.png" width="360" alt="Saved chats"></a>
+
+A list of chats with a New chat button.  
+Path: [`parts/chat-ui/`](parts/chat-ui/)  
+Licence: CC BY 4.0
+
+### Arrow pointer
+
+<a href="parts/chat-ui/"><img src="parts/chat-ui/preview-pointer.png" width="360" alt="Arrow pointer"></a>
+
+A pointer that glides in, clicks and leaves.  
+Path: [`parts/chat-ui/`](parts/chat-ui/)  
+Licence: CC BY 4.0
+
+### Token bucket
+
+<a href="parts/diagrams/token-bucket/"><img src="parts/diagrams/token-bucket/preview.png" width="360" alt="Token bucket"></a>
+
+A rate limiter: tokens, a waiting queue, a request turned away.  
+Path: [`parts/diagrams/token-bucket/`](parts/diagrams/token-bucket/)  
+Licence: CC BY 4.0
+
+## Rigs
+
+### One camera
+
+<a href="rigs/one-camera/"><img src="rigs/one-camera/preview.png" width="720" alt="One camera"></a>
+
+A camera as a pure function of time over one world, with a frame-by-frame render loop.  
+Path: [`rigs/one-camera/`](rigs/one-camera/)  
+Licence: CC BY 4.0
+
+## Practices
+
+### Reels playbook
+
+<a href="practices/rega-reels.md"><img src="previews/reels-playbook.png" width="360" alt="Reels playbook"></a>
+
+How to make a short promo film: flow, story, camera, people, sound, review.  
+Path: [`practices/rega-reels.md`](practices/rega-reels.md)  
+Licence: CC BY 4.0
