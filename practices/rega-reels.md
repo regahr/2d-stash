@@ -170,3 +170,8 @@ Rega's reviews on drawn people:
   paint, then the script adds the words and the real logo. Reel stills only where the plan calls for one.
   Say in the first line what the post is about (the product and its user). Gemini took the Reel's example topic
   for the subject and planned a lesson on it (Rega, 2026-12-22, C0CU42JS57Y ts 1797948137.733739).
+  Roles (Rega, 2026-12-22, C0CU42JS57Y ts 1797948595.550389 and 1797948649.015779: "be more directive", "you're the
+  CEO or marketing manager, gemini the art directive, don't let art director steer the wheel"): I decide the story,
+  slides, words and the subject of every picture; Gemini only advises on the look that hooks (camera, light, one
+  scroll-stopping detail). I write the final Flow prompts myself. Left to plan alone, Gemini's Flow prompts went
+  abstract (stones, discs, beads, glass) and had no people.
