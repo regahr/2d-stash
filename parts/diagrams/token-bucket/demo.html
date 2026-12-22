@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Token bucket</title>
+<!-- Open it to watch; ?t=5.2 freezes one moment. -->
+<style>
+  :root { --ink:#101216; --surface:#1C2027; --paper:#F2F3F5; --muted:#98A0AC; --warn:#FFB454; }
+  html, body { margin:0; background:var(--ink); }
+  #stage { width:700px; padding:20px 40px; }
+</style>
+<div id="stage"></div>
+<script src="token-bucket.js"></script>
+<script>
+  const b = tokenBucket(document.getElementById("stage"), { rate: 0.5, start: 2, arrivals: [1, 2, 3.6, 3.85, 4.1, 4.35, 4.6, 4.85, 5.1] });
+  window.seek = (t) => b.draw(t);
+  const q = new URLSearchParams(location.search);
+  window.seek(+(q.get("t") || 0));
+  if (!q.has("t")) { const t0 = performance.now(); (function tick() { window.seek(((performance.now() - t0) / 1000) % 10); requestAnimationFrame(tick); })(); }
+</script>
