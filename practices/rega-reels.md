@@ -168,3 +168,5 @@ Rega's reviews on drawn people:
 - A carousel is never stills chopped from the Reel: Rega found that "a bit meaningless". Plan it with Gemini (post
   the Reel, then one prompt asking for the idea, the words per slide and one Flow prompt per new picture), let Flow
   paint, then the script adds the words and the real logo. Reel stills only where the plan calls for one.
+  Say in the first line what the post is about (the product and its user). Gemini took the Reel's example topic
+  for the subject and planned a lesson on it (Rega, 2026-12-22, C0CU42JS57Y ts 1797948137.733739).
