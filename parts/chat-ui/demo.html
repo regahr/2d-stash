@@ -1,0 +1,27 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Chat UI parts</title>
+<!-- Open it to watch. ?part=composer|bubble|stream|rail|pointer shows one part; &t=2.5 freezes one moment. -->
+<link rel="stylesheet" href="chat-ui.css">
+<style>
+  html, body { margin: 0; background: var(--ink); }
+  #stage { position: relative; width: 900px; padding: 40px 35px; }
+</style>
+<div id="stage"></div>
+<script src="chat-ui.js"></script>
+<script>
+  const stage = document.getElementById("stage"), q = new URLSearchParams(location.search), part = q.get("part") || "composer";
+  const parts = [];
+  if (part === "composer") parts.push(ChatUI.composer(stage, { text: "How do rainbows form?" }));
+  if (part === "bubble") parts.push(ChatUI.bubble(stage, { text: "How do rainbows form?", from: 120 }));
+  if (part === "stream") parts.push(ChatUI.stream(stage, { lines: ["Sunlight enters a raindrop,", "bends, bounces off the back,", "and leaves split into colours."], t0: 0.3, t1: 2.8 }));
+  if (part === "rail") parts.push(ChatUI.rail(stage, { chats: ["Rainbows", "Sourdough", "Trip plan"], at: 0.2, pressAt: 2 }));
+  if (part === "pointer") {
+    stage.style.height = "420px";
+    const c = ChatUI.composer(stage, { text: "How do rainbows form?", start: -2, end: -1, sendAt: 1.6 });
+    parts.push(c, ChatUI.pointer(stage, { from: [860, 440], to: [785, 275], at: 0.3, clickAt: 1.5, leaveAt: 2.2 }));
+  }
+  window.seek = (t) => parts.forEach((p) => p.draw(t));
+  window.seek(+(q.get("t") || 0));
+  if (!q.has("t")) { const t0 = performance.now(); (function tick() { window.seek(((performance.now() - t0) / 1000) % 4); requestAnimationFrame(tick); })(); }
+</script>
