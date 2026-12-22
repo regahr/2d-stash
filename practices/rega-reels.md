@@ -175,3 +175,5 @@ Rega's reviews on drawn people:
   slides, words and the subject of every picture; Gemini only advises on the look that hooks (camera, light, one
   scroll-stopping detail). I write the final Flow prompts myself. Left to plan alone, Gemini's Flow prompts went
   abstract (stones, discs, beads, glass) and had no people.
+  No app-screenshot slides in a story carousel either (Rega, 2026-12-22, C0CU42JS57Y ts 1797949364.534859: "i hate
+  slides 3 and 4"): every slide is a painted picture of the same person; the product shows in the words.
