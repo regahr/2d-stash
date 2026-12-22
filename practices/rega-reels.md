@@ -165,3 +165,6 @@ Rega's reviews on drawn people:
 - Posters with Google Flow: Flow paints only the picture (no words, no logo, empty top third), a script lays the
   exact headline and the real logo on top. Attach Reel stills as style references, never the logo. Rega sends 2
   versions per poster; finish both, show them side by side with one pick and why.
+- A carousel is never stills chopped from the Reel: Rega found that "a bit meaningless". Plan it with Gemini (post
+  the Reel, then one prompt asking for the idea, the words per slide and one Flow prompt per new picture), let Flow
+  paint, then the script adds the words and the real logo. Reel stills only where the plan calls for one.
