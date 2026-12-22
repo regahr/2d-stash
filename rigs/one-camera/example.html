@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>One camera example</title>
+<!-- Three cards in one world, one camera that never stops until the hold. ?t=3 freezes one moment. -->
+<style>
+  html, body { margin:0; background:#101216; }
+  body { width:1080px; height:1920px; overflow:hidden; font-family:Geist, system-ui, sans-serif; }
+  #world { position:absolute; left:0; top:0; width:0; height:0; transform-origin:0 0; }
+  .card { position:absolute; width:640px; height:420px; border-radius:48px; background:#1C2027; border:3px solid #2E343E; color:#F2F3F5; font-size:80px; font-weight:650; display:flex; align-items:center; justify-content:center; }
+</style>
+<div id="world">
+  <div class="card" style="left:-320px;top:-210px">One world</div>
+  <div class="card" style="left:380px;top:620px">one camera</div>
+  <div class="card" style="left:-420px;top:1420px">no cuts</div>
+</div>
+<script src="camera.js"></script>
+<script>
+  const DUR = 8, HOLD = 7;                       // from HOLD the picture is dead still
+  const cam = oneCamera({
+    x:    [[0, 0],    [2.5, 700],  [5, -100],  [HOLD, 100]],
+    y:    [[0, -60],  [2.5, 830],  [5, 1610],  [HOLD, 720]],
+    zoom: [[0, 1.5],  [2.5, 1.1],  [5, 1.3],   [HOLD, 0.6]],
+  });
+  const world = document.getElementById("world");
+  window.DUR = DUR; window.HOLD = HOLD; window.cam = cam;
+  window.seek = (t) => cam.apply(world, Math.min(t, HOLD));
+  const q = new URLSearchParams(location.search);
+  window.seek(+(q.get("t") || 0));
+  if (!q.has("t") && !q.has("render")) { const t0 = performance.now(); (function tick() { window.seek(((performance.now() - t0) / 1000) % DUR); requestAnimationFrame(tick); })(); }
+</script>
