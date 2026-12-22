@@ -35,6 +35,7 @@ When the connector is out, Rega carries the review by hand in the Gemini app:
 - Take every note, no filtering. If one cannot be followed, say which and why.
 - Stop when only polish is left. One film went from about ten notes to ready in three rounds.
 - Before each round, keep a copy of the film and the code; save each review in the run.
+- A pasted answer can lose its tables. When an answer refers to a table that is not there, ask for a screenshot.
 
 ## 1. The flow, in this order (Rega's own)
 
@@ -94,6 +95,11 @@ the tutor, a torn strand = "cut it in half", day and night flicker = time passin
 - Length: Instagram rewards watching to the end, not short films. Let the story set it (about 32 s worked). Trim
   empty walking and dead air, never story beats.
 - When a trim sits on both sides of one cut, cut the music once there, so later cuts stay on their notes.
+- A fix to a transition keeps the moving object on screen in every frame. Fading it out and growing the next thing
+  from nothing reads as a cut.
+- After the hook, the lower half never sits empty for more than about 1 s: the next picture starts to draw while the
+  viewer still reads.
+- A pointer fades out right after its click and never crosses the key word.
 
 ## 4. People: the hardest part
 
@@ -125,6 +131,8 @@ Rega's reviews on drawn people:
 - End card: brand ground, the exact brand logo from its own file, then the words. Headline at least 96 px, second
   line at least 48 px, inside the Reel safe box (x 65 to 1015, y 270 to 1152 on 1080x1920).
 - The logo is never cropped: an animated reveal ends exactly on the real circle. Look at a crop of it before posting.
+- During a camera pan, side panels keep at least 64 px from the frame edge; a panel touching the edge reads as a
+  layout error.
 - Hold about 3 s after the logo lands, so a stranger reads both lines and the logo on a phone.
 
 ## 6. Music and sound
@@ -143,6 +151,8 @@ Rega's reviews on drawn people:
   fixing.
 - A revision changes only what Rega points at and keeps the rest. Say so if asked about effort.
 - If the same kind of flaw comes back twice, stop patching and offer a different method (section 4, Ceiling).
+- Check every transition from the rendered film at 10 frames a second, cropped to the gap or seam, and look at each
+  at full size. A watching model can miss small leftovers for several rounds.
 - Stay calm and short. Rega's taste is the bar: "elegant yet beautiful".
 
 ## 8. What went right
