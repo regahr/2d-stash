@@ -193,3 +193,4 @@ Rega's reviews on drawn people:
 - A closer shot of the same place moves the camera, never the furniture. Draw it from the same room model.
 - When an image model puts things in the wrong place, make a fresh picture from a true-scale sketch of that exact view; edits are for size and detail fixes only.
 - An image model copies empty space too: frame the sketch as the final shot, or plan to push in by code.
+- Separate generated paintings cannot carry one continuous camera; for a gliding camera build one scene once and use paintings only as look references.
