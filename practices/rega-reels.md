@@ -37,6 +37,29 @@ When the connector is out, Rega carries the review by hand in the Gemini app:
 - Before each round, keep a copy of the film and the code; save each review in the run.
 - A pasted answer can lose its tables. When an answer refers to a table that is not there, ask for a screenshot.
 
+## 0.2 The way we build now: pure code in Blender (overrides older tool rules below)
+
+- **Picture: code only, in Blender Cycles**. No Tripo, no Higgsfield, no AI video, no
+  bought or downloaded models. Not a browser 3D
+  page: its flat light and bent full bodies are what Rega rejected.
+- **Music and dub: ElevenLabs.** It spends credits: say the cost and what is left, wait for his yes, then make takes. He
+  picks by ear.
+- Rega's own pictures still lead the look (room, light, mood, how a thing is held). They give no measurements.
+
+How (method learnt from
+github.com/Zambrini/squirrel-view-opus-5-6, MIT):
+
+1. **Choose shots that need little.** See through the person's eyes; hands and things close up. A whole body or a face
+   is the most expensive thing to make and the first to look fake.
+2. **Body parts from bones**: joints in metres -> round cones blended into one skin -> mesh; nails apart.
+   Check plain grey shapes from three sides before any light.
+3. **Acting is a timetable first**: every touch, pause and look as numbers, and what is touched moves
+   exactly with the finger. Check for sudden jumps in numbers before rendering. Share a bend over all joints; keep the
+   nail end stiff.
+4. **Light and lens**: one warm and one cold source, real blur behind, dark room.
+5. **One still first**, then a few moments of the move, then the full shot. Show Rega the still.
+6. Render in the background, one Blender at a time, with finished frames skipped so it can resume.
+
 ## 1. The flow, in this order (Rega's own)
 
 Rega: "turns out directly brainstorming inside threejs is bad". The order:
