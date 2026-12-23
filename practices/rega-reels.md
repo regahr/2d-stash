@@ -185,3 +185,6 @@ Rega's reviews on drawn people:
   product cannot.
 - Voices: the owner writes the spoken lines; give them the lines first, then make takes. Text-to-speech mood tags
   may do nothing; check by comparing outputs. Render each line in every candidate voice and let the owner pick by ear.
+- The bar for drawn-by-code films: one warm light, the rest in shadow; anticipation before a move and follow-through
+  after; a sound on every move. No round-head cartoon people. Avoid faces up close: show the back of the head, a
+  torso, a hand.
