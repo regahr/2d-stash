@@ -177,3 +177,11 @@ Rega's reviews on drawn people:
   abstract (stones, discs, beads, glass) and had no people.
   No app-screenshot slides in a story carousel either (Rega, 2026-12-22, C0CU42JS57Y ts 1797949364.534859: "i hate
   slides 3 and 4"): every slide is a painted picture of the same person; the product shows in the words.
+
+## 9. Voice and hook
+
+- When a Reel has a dubbed line, the spoken line with its subtitle is the hook. No separate hook text on screen.
+- Cover (thumbnail) words: write 5 tries in the owner's voice, show them with one pick. Never promise a result the
+  product cannot.
+- Voices: the owner writes the spoken lines; give them the lines first, then make takes. Text-to-speech mood tags
+  may do nothing; check by comparing outputs. Render each line in every candidate voice and let the owner pick by ear.
