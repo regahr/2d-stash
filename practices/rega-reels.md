@@ -191,3 +191,4 @@ Rega's reviews on drawn people:
 - Sketches given to an image model are drawn at true scale: it copies the proportions as drawn. Project real sizes
   through a simple camera instead of placing boxes by eye.
 - A closer shot of the same place moves the camera, never the furniture. Draw it from the same room model.
+- When an image model puts things in the wrong place, make a fresh picture from a true-scale sketch of that exact view; edits are for size and detail fixes only.
