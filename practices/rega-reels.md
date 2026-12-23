@@ -190,3 +190,4 @@ Rega's reviews on drawn people:
   torso, a hand.
 - Sketches given to an image model are drawn at true scale: it copies the proportions as drawn. Project real sizes
   through a simple camera instead of placing boxes by eye.
+- A closer shot of the same place moves the camera, never the furniture. Draw it from the same room model.
