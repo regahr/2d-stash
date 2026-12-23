@@ -188,3 +188,5 @@ Rega's reviews on drawn people:
 - The bar for drawn-by-code films: one warm light, the rest in shadow; anticipation before a move and follow-through
   after; a sound on every move. No round-head cartoon people. Avoid faces up close: show the back of the head, a
   torso, a hand.
+- Sketches given to an image model are drawn at true scale: it copies the proportions as drawn. Project real sizes
+  through a simple camera instead of placing boxes by eye.
