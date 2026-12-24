@@ -9,6 +9,7 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 
 | Folder | What it holds |
 |---|---|
+| `worlds/` | The places our films happen in, without the people: the pool, the cave land, the night room, the call room. Each with its light, colours and how to make it again. |
 | `sprites/caveman/` | 45 sprites from the Halve caveman film: Pebble in each pose, old Ula, two friends, the cave, sky and land, the bow drill, ember, smoke, flame, wall marks and rocks. `svg/` keeps each figure's joints as named groups, so it can be animated again; `png/` holds previews; `sheet.html` shows them all; `README.md` lists the pivots. |
 | `sprites/catch-me/` | 42 sprites from the Halve film "Catch me": a dad learning to swim, his strict daughter, the float with its stars, a duck, swimmers and the pool at four times of day. Posed by numbers in Python, so every frame can be drawn alone. |
 | `looks/halve/` | The Halve look: `halve-dna.json` (design DNA with colours measured from the brand's own files), `motion-spec.md` (timing, easing and camera rules), `look-board.html` (the look on one page), `halve-logo.svg`. |

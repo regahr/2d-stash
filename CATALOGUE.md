@@ -2,7 +2,43 @@
 
 Every asset in the stash, with a preview. Licence terms are in [LICENSE](LICENSE) and the [README](README.md#licence).
 
-[Sprites](#sprites) · [Looks](#looks) · [Parts](#parts) · [Rigs](#rigs) · [Practices](#practices)
+[Worlds](#worlds) · [Sprites](#sprites) · [Looks](#looks) · [Parts](#parts) · [Rigs](#rigs) · [Practices](#practices)
+
+## Worlds
+
+Places without people. More about each in [`worlds/`](worlds/).
+
+### The pool
+
+<a href="worlds/pool/"><img src="worlds/pool/preview.png" width="720" alt="The pool"></a>
+
+A bright public pool at four times of day.  
+Path: [`worlds/pool/`](worlds/pool/)  
+Licence: CC BY 4.0
+
+### The cave land
+
+<a href="worlds/cave-land/"><img src="worlds/cave-land/preview.png" width="720" alt="The cave land"></a>
+
+A cave mouth and the land outside: morning, dusk, night.  
+Path: [`worlds/cave-land/`](worlds/cave-land/)  
+Licence: CC BY 4.0
+
+### The night room
+
+<a href="worlds/night-room/"><img src="worlds/night-room/preview.png" width="720" alt="The night room"></a>
+
+A small bedroom with a desk, a warm lamp and a city window, in 3D. Night or morning.  
+Path: [`worlds/night-room/`](worlds/night-room/)  
+Licence: CC BY 4.0
+
+### The call room
+
+<a href="worlds/call-room/"><img src="worlds/call-room/preview.png" width="720" alt="The call room"></a>
+
+A hand-drawn wall behind someone on a video call, with a fan that turns.  
+Path: [`worlds/call-room/`](worlds/call-room/)  
+Licence: CC BY 4.0
 
 ## Sprites
 
