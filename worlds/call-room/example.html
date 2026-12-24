@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>The video-call room</title>
+<style>body{margin:0;background:#0B0C0E;color:#F1F2F0;font:16px system-ui;display:flex;gap:16px;align-items:center;justify-content:center;height:100vh}canvas{height:80vh;border-radius:12px}#w{height:auto;width:55vw}</style>
+<canvas id="t" width="1080" height="1920"></canvas><canvas id="w" width="1920" height="1080"></canvas>
+<script type="module">
+import {drawCallRoom} from './call-room.js';
+const T=document.getElementById('t').getContext('2d'),W=document.getElementById('w').getContext('2d');
+window.seek=t=>{drawCallRoom(T,t,{fan:(1-Math.cos(t))/2});drawCallRoom(W,t,{wide:true,fan:0})};
+if(!location.hash)requestAnimationFrame(function f(ms){seek(ms/1000);requestAnimationFrame(f)});else seek(+location.hash.slice(1));
+</script>
