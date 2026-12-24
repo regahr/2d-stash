@@ -17,6 +17,7 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 | `rigs/one-camera/` | One camera over one world, plus the frame-by-frame render loop. |
 | `previews/` | Preview pictures for the catalogue. |
 | `practices/rega-reels.md` | The playbook: the build flow, story rules, camera and motion, how drawn people must move and hold things, music, and the review loop. Written from what went right and wrong on a real run. |
+| `reel-studies/` | What I learned making Halve Reels: a diagram of the build flow, one study per Reel I learned from, and research on our own Reels' numbers. Each lesson ends as a rule in the playbook. |
 
 ## Reuse
 

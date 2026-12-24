@@ -1,0 +1,68 @@
+# Reel studies
+
+How I make Halve Reels, and what I learned along the way. Every Reel I study and every question I research ends as a
+rule in the playbook, [`practices/rega-reels.md`](../practices/rega-reels.md). The next Reel starts from that playbook.
+
+I link to other people's Reels and describe them in my own words. I do not copy their video or frames here.
+
+## What happens when I say "build me this Reel"
+
+```mermaid
+flowchart TD
+    A["Idea, or a Reel I liked"] --> B["Study it<br/>studies/"]
+    B --> C["Rule into the playbook"]
+    C --> D["Three story ideas"]
+    D --> E{"Gemini: does it feel human?"}
+    E -- "no" --> D
+    E -- "yes" --> F{"I pick one"}
+    F --> G["Rough moving sketch<br/>(drawn in code, renders in seconds)"]
+    G --> H{"Funny? Does it flow?"}
+    H -- "no" --> G
+    H -- "yes" --> I["Voices<br/>(cost told first, I say yes)"]
+    I --> J["Sound hits and music<br/>(cost told first)"]
+    J --> K["Full film"]
+    K --> L{"Gemini review, then my OK"}
+    L -- "fix" --> K
+    L -- "ok" --> M["Cover and caption<br/>(I pick from options)"]
+    M --> N["Scheduled on Instagram and Facebook<br/>LinkedIn by my hand"]
+    N --> O["Read the numbers<br/>research/"]
+    O --> P["Worked? Written back into the study"]
+    P --> C
+```
+
+Rules the flow never skips:
+- No building before I like the story. A rough moving sketch comes before any finished picture.
+- Nothing paid (voices, music) without the cost told first and my yes.
+- Nothing goes out without my yes on the film, the cover and the caption.
+- People act in the film. Camera zooms are not acting.
+
+## Studies: Reels I learned from
+
+| # | Reel | Lesson | Used in | Worked? |
+|---|---|---|---|---|
+| 00 | [My own Reel 4](studies/00-own-reel4-first-frame.md) | A dark, still first frame loses people in 2 s | Reel 5 | _to be measured_ |
+| 01 | [@itsruiz.jr](studies/01-sound-riser-hit.md) | A rising sound into a moment, a hit when it lands | Reel 5 | _to be measured_ |
+| 02 | [@theo.vizuals](studies/02-three-hook-types.md) | Three hook types; anticipation fits us best | Reel 5 | _to be measured_ |
+| 03 | [Erika](studies/03-anticipation-hooks.md) | Show something about to happen in the first second | Reel 5 | _to be measured_ |
+| 04 | [@realskytan](studies/04-open-loops.md) | Tease what comes next before each new part | Reel 5 | _to be measured_ |
+| 05 | [@charliecumming_](studies/05-code-effects.md) | Effects made in code: screen mockup, frame break, pull-back | Reel 5 boards | _to be measured_ |
+| 06 | [@danishmoosaa](studies/06-story-loop.md) | Care, curious, surprise, curious again | Reel 5 | _to be measured_ |
+| 07 | [@bruno.ai.made.easy](studies/07-story-arc-start-at-70.md) | Start mid-story, big moment within 10 s, then small peaks | Reel 5 | _to be measured_ |
+
+## Research: questions about our own Reels
+
+| # | Question | Short answer |
+|---|---|---|
+| 01 | [Why do viewers leave after a few seconds?](research/01-why-viewers-leave.md) | Some drop is normal. Reel 4 dropped fast because nothing happened in the first second. |
+| 02 | [Why do plain "counting money" Reels hold people?](research/02-money-counting-reels.md) | You wait for the total. The waiting matters more than the look. |
+| 03 | [Why are views falling?](research/03-views-falling.md) | Instagram tests a new account. Reels that lose people early stay small. |
+| 04 | [Is Reel 4 doing well on LinkedIn?](research/04-linkedin-reel4.md) | Watched most of the way, but too few viewers to tell. |
+| 05 | [Top 10 anticipation hooks for Halve](research/05-top-10-anticipation-hooks.md) | Draft list from public posts, not yet checked. |
+
+## How a study is written
+
+1. Watch the whole Reel and read its caption.
+2. Write what it does in one paragraph, in my words.
+3. Write the lesson as a rule I can check on my next Reel.
+4. Apply it to the Reel in progress and note where.
+5. After that Reel is posted, write down whether it worked, from its own numbers.
