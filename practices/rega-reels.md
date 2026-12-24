@@ -192,13 +192,13 @@ Rega's reviews on drawn people:
   the Reel, then one prompt asking for the idea, the words per slide and one Flow prompt per new picture), let Flow
   paint, then the script adds the words and the real logo. Reel stills only where the plan calls for one.
   Say in the first line what the post is about (the product and its user). Gemini took the Reel's example topic
-  for the subject and planned a lesson on it (Rega, 2026-12-22, C0CU42JS57Y ts 1797948137.733739).
-  Roles (Rega, 2026-12-22, C0CU42JS57Y ts 1797948595.550389 and 1797948649.015779: "be more directive", "you're the
+  for the subject and planned a lesson on it.
+  Roles (my note to myself: "be more directive", "you're the
   CEO or marketing manager, gemini the art directive, don't let art director steer the wheel"): I decide the story,
   slides, words and the subject of every picture; Gemini only advises on the look that hooks (camera, light, one
   scroll-stopping detail). I write the final Flow prompts myself. Left to plan alone, Gemini's Flow prompts went
   abstract (stones, discs, beads, glass) and had no people.
-  No app-screenshot slides in a story carousel either (Rega, 2026-12-22, C0CU42JS57Y ts 1797949364.534859: "i hate
+  No app-screenshot slides in a story carousel either ("i hate
   slides 3 and 4"): every slide is a painted picture of the same person; the product shows in the words.
 
 ## 9. Voice and hook
