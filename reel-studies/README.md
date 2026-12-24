@@ -49,6 +49,7 @@ Rules the flow never skips:
 | 06 | [@danishmoosaa](studies/06-story-loop.md) | Care, curious, surprise, curious again | Reel 5 | _to be measured_ |
 | 07 | [@bruno.ai.made.easy](studies/07-story-arc-start-at-70.md) | Start mid-story, big moment within 10 s, then small peaks | Reel 5 | _to be measured_ |
 | 08 | [THE DISTANCE](studies/08-one-slow-action.md) | One slow action we wait for, from a giant first frame; no words | next Reels | _to be measured_ |
+| 09 | [Palash Prabhakar](studies/09-result-first-then-how.md) | Show the finished result first, then how it was made | later making-of Reel | _to be measured_ |
 
 ## Research: questions about our own Reels
 
