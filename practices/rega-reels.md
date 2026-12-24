@@ -217,3 +217,19 @@ Rega's reviews on drawn people:
 - When an image model puts things in the wrong place, make a fresh picture from a true-scale sketch of that exact view; edits are for size and detail fixes only.
 - An image model copies empty space too: frame the sketch as the final shot, or plan to push in by code.
 - Separate generated paintings cannot carry one continuous camera; for a gliding camera build one scene once and use paintings only as look references.
+
+## 0.3 Test the joke as a rough moving sketch first
+
+Reel 5 (2026-12-24) took five Blender boards that Rega called "still weird, still not funny, still
+maksakeun". A rough 2D drawing that moves got "yep smile, much better than looking at ugly 3D"
+.
+
+- Before any 3D or still board: a rough 2D puppet drawn by code, playing at film speed with the words on screen. Still
+  pictures cannot show if a joke works. It renders in seconds, so a note costs minutes.
+- One joke, nothing else. Each round of notes had added a lesson, an app screen and a second scene, and the joke drowned.
+  When Rega says it is forced, cut; do not patch.
+- Halve comes only as the logo and one line at the end. An ending about practising English sold a rival app.
+- No zoom to land a gag: people must see the whole scene to know he is faking.
+- Smooth moves: eased keys, hair that lags, no hopping lines. Only the freeze is sudden.
+- Ask "did you smile, and at which second did it lose you?", not "is the board OK?".
+
