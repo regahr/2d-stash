@@ -261,3 +261,6 @@ Taken into the first moving sketch; not yet proven on viewers.
 - What turns into the logo must be what they earned (the day stars), not the thing they leave behind (the float).
 - The end card shows the name in letters, not only the mark, so a stranger can search it.
 - A child and water: lifeguard, lane rope, other swimmers, an adult who can stand, no jump close to the wall.
+- Every end card has a call to action and the house slogan type: Geist 620, 104 px on 1080x1920, letter-spacing -3.6, two
+  lines ("Hard goals," / "cut into days."), then the call to action in Geist 560 grey, then the logo with its name. Copy
+  it from the last film, never set it again by eye.
