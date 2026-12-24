@@ -233,3 +233,14 @@ maksakeun". A rough 2D drawing that moves got "yep smile, much better than looki
 - Smooth moves: eased keys, hair that lags, no hopping lines. Only the freeze is sudden.
 - Ask "did you smile, and at which second did it lose you?", not "is the board OK?".
 
+
+## Lessons from reference Reels
+
+Every reference Reel is a lesson for all next Reels, not only the current one. Watch it, write the lesson here, apply it.
+- Hook types: anticipation (we see a disaster coming and wait for it), visual (read in one glance), stitch (a screen filming the thing, then the real thing). Anticipation works best.
+- Open loops: after the hook, a line that teases what's next before each new part.
+- Sound: a rising sound into a moment, a hit when it lands, keep it moving. Silence only as a planned beat.
+- Story loop: care, curious, surprise, curious again.
+- Story arc for a feed: start mid-story, no setup. A big moment within 5-10 s. Then small peaks one after another until the end.
+- Our own data: a dark, small, still first frame lost half the viewers in about 2 s. Open on a big, bright face already doing something.
+- Do not post the same story twice within a day.
