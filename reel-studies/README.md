@@ -62,6 +62,7 @@ Rules the flow never skips:
 | 04 | [Is Reel 4 doing well on LinkedIn?](research/04-linkedin-reel4.md) | Watched most of the way, but too few viewers to tell. |
 | 05 | [Top 10 anticipation hooks for Halve](research/05-top-10-anticipation-hooks.md) | Draft list from public posts, not yet checked. |
 | 06 | [Why did the redone Reel 4 flop?](research/06-reel4-redo-flop.md) | Same phone-screen opening that failed the night before, and the same story twice in 15 hours. |
+| 07 | [What do the top learning and job accounts do?](research/07-halve-flsr.md) | They name the moment in the first frame and keep the answer for the last shot. In my fire film the help comes too late. |
 
 ## How a study is written
 
