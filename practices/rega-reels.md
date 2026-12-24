@@ -100,6 +100,8 @@ the tutor, a torn strand = "cut it in half", day and night flicker = time passin
 - Things that grow (beard, marks) grow on one continuous line, a few at a time, never doubling at once.
 - The story carries the product's meaning: learning something hard, among distractions, goes better with someone who
   checks your progress and helps. The last line names it before the logo ("Keep trying. You're never alone.").
+  Read the brand's DNA page before the story and name it in every brief. Test: cover the last card; if it could be any
+  brand's film, rewrite it.
 - What worked and Rega kept: a match cut from one face to another ("face transition to modern is ok lah").
 - End where the story peaks. Rega cut the last scene and ended on the fire turning into the call to action.
 
@@ -140,6 +142,9 @@ Rega's reviews on drawn people:
   building people, choose a method that can reach the bar: shadow play (silhouettes against fire, moon, lamp:
   actions read by outline), people drawn by a real artist (a library with a free licence), or real motion capture in
   3D. Simple figures (a smooth clay mannequin with no face) passed in a studio film. Detailed people by code did not.
+- Before any 3D hand action, draw in rough 2D how a real person holds the thing, from the film's camera, and get an OK.
+  "The hand touches it" is not a check. Real fingers, the held thing fixed to the hand, its screen where the person
+  needs it. Look at each hold close up.
 - Save good sprites with their joint pivots as named groups, so the next film reuses them.
 - Phone scale: small idle motion vanishes on a phone. Breathing, nods and shoulder rises need about twice what looks
   fine at full size. Judge on a thumbnail.
