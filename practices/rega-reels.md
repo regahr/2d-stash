@@ -264,3 +264,15 @@ Taken into the first moving sketch; not yet proven on viewers.
 - Every end card has a call to action and the house slogan type: Geist 620, 104 px on 1080x1920, letter-spacing -3.6, two
   lines ("Hard goals," / "cut into days."), then the call to action in Geist 560 grey, then the logo with its name. Copy
   it from the last film, never set it again by eye.
+
+## 12. Sound mix notes from "Catch me" (2026-12-24)
+
+- Music and effects blend when they share a little room, but the same echo on everything buries the jokes. Keep small
+  joke sounds (a tap, a click) dry, and put most of the echo on water and distant sounds.
+- Don't cut the music for a joke and don't let it run flat: dip it 6 to 8 dB for the beat, and return on the payoff.
+- Real human gasps, sighs and laughs carry a drawn film. Trim each laugh so it ends before the next joke sound.
+- One splash is the biggest: the climax. Make the earlier ones smaller and less boomy.
+- A silent, tender moment needs a faint warm bed. Real silence sounds like a mistake.
+- Gemini can hear a mix. Give it the list of sounds with times, ask for a table (time, sound, dB, seconds, how sure), and
+  make it prove it listened by naming where the music stops. It samples about 4 frames a second, so check every timing
+  note on real frames before moving a sound: here about half were already right.
