@@ -231,6 +231,11 @@ maksakeun". A rough 2D drawing that moves got "yep smile, much better than looki
 - Halve comes only as the logo and one line at the end. An ending about practising English sold a rival app.
 - No zoom to land a gag: people must see the whole scene to know he is faking.
 - Smooth moves: eased keys, hair that lags, no hopping lines. Only the freeze is sudden.
+- A comic line that depends on how it is said: ask Rega for a voice note first and use his real voice, untouched. Four
+  computer takes of "...sinyal, Bu." failed; his own note worked at once, and the converted copy "seems robot altered so
+  bad".
+- Hands: a right hand with the palm to us has its thumb toward his face. Check that before any shape detail; both Gemini
+  and I missed it.
 - Ask "did you smile, and at which second did it lose you?", not "is the board OK?".
 
 
