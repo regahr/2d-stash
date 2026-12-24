@@ -165,3 +165,30 @@ Rega's reviews on drawn people:
 - Posters with Google Flow: Flow paints only the picture (no words, no logo, empty top third), a script lays the
   exact headline and the real logo on top. Attach Reel stills as style references, never the logo. Rega sends 2
   versions per poster; finish both, show them side by side with one pick and why.
+
+## 9. Story notes from Gemini on "Catch me" (2026-12-24)
+
+Taken into the first moving sketch; not yet proven on viewers.
+
+- A bad day must look like a flop, never like danger. A swimmer under water with wide eyes reads as drowning.
+- The helper stays in every beat. The moment the funny one leaves the picture is where people swipe.
+- If a brave character is scared later, plant one tiny flinch early, or it looks like a mistake.
+- Sweet needs salt: a strict, slightly annoyed child is funnier than a caring one.
+- What turns into the logo must be what they earned (the day stars), not the thing they leave behind (the float).
+- The end card shows the name in letters, not only the mark, so a stranger can search it.
+- A child and water: lifeguard, lane rope, other swimmers, an adult who can stand, no jump close to the wall.
+- Every end card has a call to action and the house slogan type: Geist 620, 104 px on 1080x1920, letter-spacing -3.6, two
+  lines ("Hard goals," / "cut into days."), then the call to action in Geist 560 grey, then the logo with its name. Copy
+  it from the last film, never set it again by eye.
+
+## 10. Sound mix notes from "Catch me" (2026-12-24)
+
+- Music and effects blend when they share a little room, but the same echo on everything buries the jokes. Keep small
+  joke sounds (a tap, a click) dry, and put most of the echo on water and distant sounds.
+- Don't cut the music for a joke and don't let it run flat: dip it 6 to 8 dB for the beat, and return on the payoff.
+- Real human gasps, sighs and laughs carry a drawn film. Trim each laugh so it ends before the next joke sound.
+- One splash is the biggest: the climax. Make the earlier ones smaller and less boomy.
+- A silent, tender moment needs a faint warm bed. Real silence sounds like a mistake.
+- Gemini can hear a mix. Give it the list of sounds with times, ask for a table (time, sound, dB, seconds, how sure), and
+  make it prove it listened by naming where the music stops. It samples about 4 frames a second, so check every timing
+  note on real frames before moving a sound: here about half were already right.
