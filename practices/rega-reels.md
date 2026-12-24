@@ -249,3 +249,15 @@ Every reference Reel is a lesson for all next Reels, not only the current one. W
 - Story arc for a feed: start mid-story, no setup. A big moment within 5-10 s. Then small peaks one after another until the end.
 - Our own data: a dark, small, still first frame lost half the viewers in about 2 s. Open on a big, bright face already doing something.
 - Do not post the same story twice within a day.
+
+## 11. Story notes from Gemini on "Catch me" (2026-12-24)
+
+Taken into the first moving sketch; not yet proven on viewers.
+
+- A bad day must look like a flop, never like danger. A swimmer under water with wide eyes reads as drowning.
+- The helper stays in every beat. The moment the funny one leaves the picture is where people swipe.
+- If a brave character is scared later, plant one tiny flinch early, or it looks like a mistake.
+- Sweet needs salt: a strict, slightly annoyed child is funnier than a caring one.
+- What turns into the logo must be what they earned (the day stars), not the thing they leave behind (the float).
+- The end card shows the name in letters, not only the mark, so a stranger can search it.
+- A child and water: lifeguard, lane rope, other swimmers, an adult who can stand, no jump close to the wall.
