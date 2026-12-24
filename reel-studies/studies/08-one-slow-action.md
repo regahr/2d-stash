@@ -12,7 +12,6 @@ halo lights up. The caption is one line: "It took a god all morning to move one 
 - Short, no talking, sound only. Nothing to read, nothing to translate.
 - The caption gives the meaning the film leaves out, in one line.
 
-**Used in:** next Reels: one action we wait for, from a first frame that is big and strange. Zoom freeze already has
-its one question (will HR notice?).
+**Used in:** any next Reel: one action we wait for, from a first frame that is big and strange.
 
 **Worked?** _to be measured_
