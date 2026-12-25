@@ -23,6 +23,9 @@ rough moving sketch.
 star smears for one frame, the tree stretches, presents fly out), then calms down bit by bit to the picture it began with.
 The other tree only glows. So the seven points are about the quality of the movement, not the story.
 
-**Used in:** _first test pending_
+**Used in:** a five second test, a nervous new hire who wants to ask his senior. Animated twice: from one plain
+sentence, and from a full sheet.
 
-**Worked?** _to be measured_
+**Worked?** Half. The light, the fast drop and the word left hanging came from the sheet. But the plain one had the richer
+face, because it was free to act. My guess after one test: direct things in detail, and direct people only by what they feel.
+Also: "on twos" is a new drawing every second frame at 60 a second. Every fourth looked jerky.
