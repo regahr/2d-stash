@@ -7,12 +7,18 @@ the Reels that did far better than their own account usually does, group them by
 
 | Story | Language | For | Length | State |
 |---|---|---|---|---|
-| [Mau nanya, Kak](mau-nanya-kak.md) | Bahasa | young people at work, evening in Indonesia | about 25 s | story only |
+| [Mau nanya, Kak](mau-nanya-kak.md) | Bahasa | young people at work, evening in Indonesia | about 25 s | mood picked: spotlight |
 | [Lampu merah](lampu-merah.md) | Bahasa | young people learning English | about 25 s | story only |
 | [After the oven](after-the-oven.md) | English | adults who study after work | about 20 s | story only |
 
 "Story only" means mood, colours, style, direction sheet and sketch are still open. The drawings are rough. They show the
 story, not the look.
+
+## Looks waiting for a story
+
+| Look | Good for |
+|---|---|
+| [Loud comic](look-loud-comic.md) | a joke that hits at once |
 
 ## What the radar showed
 
