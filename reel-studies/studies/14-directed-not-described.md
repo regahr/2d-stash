@@ -27,5 +27,6 @@ The other tree only glows. So the seven points are about the quality of the move
 sentence, and from a full sheet.
 
 **Worked?** Half. The light, the fast drop and the word left hanging came from the sheet. But the plain one had the richer
-face, because it was free to act. My guess after one test: direct things in detail, and direct people only by what they feel.
+face, because it was free to act. So I made a third one: the person got only what he
+feels, second by second, and the things kept the full sheet. That one won. Direct things in detail, and people by feeling.
 Also: "on twos" is a new drawing every second frame at 60 a second. Every fourth looked jerky.

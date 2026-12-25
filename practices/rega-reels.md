@@ -328,6 +328,9 @@ The sheet directs how the film moves, not the story. It never changes story, lin
 what gathers, the held breath, the burst, what follows late, and the calm back to rest. Test it by animating one moment
 twice, described against directed, side by side.
 
+What worked in the first test: tell the animator only what a person feels, second by second, and leave the face free. Give
+the things (light, objects, words, the fast drop) the full sheet with numbers.
+
 ## 14. Sound and flow lessons from the dino film (2026-12-25)
 
 - **Music flows in one piece.** Never build the bed from short parts cut to the picture: eight pieces sounded broken. Take one
