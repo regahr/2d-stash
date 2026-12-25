@@ -15,7 +15,11 @@ flowchart TD
     D --> E{"Gemini: does it feel human?"}
     E -- "no" --> D
     E -- "yes" --> F{"I pick one"}
-    F --> G["Rough moving sketch<br/>(drawn in code, renders in seconds)"]
+    F --> F1["Mood, colours and style<br/>(I pick from pictures)"]
+    F1 --> F2["Direction sheet<br/>look, the one moment, wind-up and release,<br/>fast-move frames, where the eye goes, loop, what to avoid"]
+    F2 --> F3{"My OK on the direction"}
+    F3 -- "fix" --> F2
+    F3 -- "ok" --> G["Rough moving sketch<br/>(drawn in code, renders in seconds)"]
     G --> H{"Funny? Does it flow?"}
     H -- "no" --> G
     H -- "yes" --> I["Voices<br/>(cost told first, I say yes)"]
@@ -24,7 +28,7 @@ flowchart TD
     K --> L{"Gemini review, then my OK"}
     L -- "fix" --> K
     L -- "ok" --> M["Cover and caption<br/>(I pick from options)"]
-    M --> N["Scheduled on Instagram and Facebook<br/>LinkedIn by my hand"]
+    M --> N["Scheduled on Instagram and Facebook<br/>(LinkedIn gets no Reels)"]
     N --> O["Read the numbers<br/>research/"]
     O --> P["Worked? Written back into the study"]
     P --> C
@@ -32,6 +36,7 @@ flowchart TD
 
 Rules the flow never skips:
 - No building before I like the story. A rough moving sketch comes before any finished picture.
+- No sketch before the direction sheet is written and I OK it. Same idea, directed beats described.
 - Nothing paid (voices, music) without the cost told first and my yes.
 - Nothing goes out without my yes on the film, the cover and the caption.
 - People act in the film. Camera zooms are not acting.
@@ -54,6 +59,7 @@ Rules the flow never skips:
 | 11 | [Wait what did you do?](studies/11-fake-trailer-split-screen.md) | Fake trailer on a split screen: rising number on top, two characters trading quick lines below | study note | _to be measured_ |
 | 12 | [jayantcreates](studies/12-trial-reels-system.md) | Five-step setup ending in trial Reels: post versions to strangers, keep the winner | study note | _to be measured_ |
 | 13 | [paulaimarketing](studies/13-format-radar.md) | Format radar: score Reels against their own account's normal, find the empty format | study note | _to be measured_ |
+| 14 | [Science in 8bit](studies/14-directed-not-described.md) | Directed beats described: seven direction points written before building | step in the build flow | _to be measured_ |
 
 ## Research: questions about our own Reels
 

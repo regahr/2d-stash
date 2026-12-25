@@ -1,0 +1,24 @@
+# 14. Directed, not described
+
+**Source:** [Science in 8bit on Instagram](https://www.instagram.com/reel/Dg6zqUYBCCK/)
+
+**What it does:** 36 seconds. Two glowing Christmas trees on black, made from the same idea with the same AI. The top
+one was directed, the bottom one only described. The top one sparkles, bursts with presents and loops cleanly; the
+bottom one is a dim outline. Then it lists what "directed" means, one card at a time. It ends with an ad for their studio.
+
+**Lesson:** before building, write down seven things:
+1. The look and the colours.
+2. The one moment, and when it hits.
+3. Wind-up, release, settle.
+4. Quick stretched frames on fast moves, and moving on every second frame for a hand-made feel.
+5. Where the eye goes, and the empty space around it.
+6. A perfect loop.
+7. What to avoid.
+
+**How it lives in our practice:** a new step in the build flow (Rega's pick). After Rega picks mood, colours and
+style, a direction sheet with these seven points is written, at the deepest thinking setting, and Rega OKs it before the
+rough moving sketch.
+
+**Used in:** _first test pending_
+
+**Worked?** _to be measured_

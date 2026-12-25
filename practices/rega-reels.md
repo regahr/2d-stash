@@ -317,3 +317,9 @@ Instagram and Facebook, not even a wide recut: it gets its own film and its own 
 - Run the free price check before telling the client a price. The listed price was higher than the real charge.
 
 Update: LinkedIn is now for technical posts only. Reels stay on Instagram and Facebook.
+
+## Direction sheet before the sketch
+
+Same idea, same AI: a directed film beats a described one. After the mood, colours and style are picked, write a
+direction sheet with seven points (look and colours; the one moment and when it hits; wind-up, release, settle; fast-move
+frames; where the eye goes and the empty space; the loop; what to avoid), get the OK, then sketch.
