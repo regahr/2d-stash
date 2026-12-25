@@ -303,3 +303,15 @@ Applied in the second rough film; not yet proven on viewers.
 Instagram and Facebook Reels are not made for LinkedIn. A LinkedIn hook makes people think, then think harder, then
 leaves them amazed. Plain updates, product ads and corny jokes don't belong there. LinkedIn never gets the same Reel as
 Instagram and Facebook, not even a wide recut: it gets its own film and its own post.
+
+### From "The squire"
+- Music: ask the client for the style word first ("hardbeat", "phonk", "calm Renaissance glory"). Never name a style from measurements. A long, strict music request came back soft and wrong; short and plain worked better.
+- Music: a piece the client said no to never comes back in another place of the film.
+- Glory in a calm film is calm: lute, soft choir, old strings, a warm major key. Horns and big drums read as an arena.
+- The music never stops for a spoken word. It steps back a little and runs on.
+- No human breath, sigh or gasp as a sound effect. It kills the mood.
+- A big moment needs a build: slow time, short memories that say why it matters, one breath of silence, a small crack first, then all of it. Without it the win comes out of nowhere.
+- Let one thing carry the changes between scenes: the evening sun became the moon, the red sun, then the light in his eye.
+- A tear is one fast rip, never a row of small cuts.
+- A king sounds like a king: give the one big word its own deep voice and a large hall.
+- Run the free price check before telling the client a price. The listed price was higher than the real charge.
