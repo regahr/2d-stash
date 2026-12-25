@@ -33,6 +33,8 @@ When the connector is out, Rega carries the review by hand in the Gemini app:
   off as time, what a viewer sees, why it feels wrong, the exact change; then must-fix or polish for each; end with
   the three changes that matter most, or "ready to post".
 - Take every note, no filtering. If one cannot be followed, say which and why.
+- Except cuts: when the reviewer says to cut a joke, a beat or a character, keep it and fix the reason it gave. Only the
+  owner cuts. A "weak" joke is often one the viewer could not see.
 - Stop when only polish is left. One film went from about ten notes to ready in three rounds.
 - Before each round, keep a copy of the film and the code; save each review in the run.
 - A pasted answer can lose its tables. When an answer refers to a table that is not there, ask for a screenshot.
