@@ -324,6 +324,10 @@ Same idea, same AI: a directed film beats a described one. After the mood, colou
 direction sheet with seven points (look and colours; the one moment and when it hits; wind-up, release, settle; fast-move
 frames; where the eye goes and the empty space; the loop; what to avoid), get the OK, then sketch.
 
+The sheet directs how the film moves, not the story. It never changes story, lines, length or ending. Per action it says
+what gathers, the held breath, the burst, what follows late, and the calm back to rest. Test it by animating one moment
+twice, described against directed, side by side.
+
 ## 14. Sound and flow lessons from the dino film (2026-12-25)
 
 - **Music flows in one piece.** Never build the bed from short parts cut to the picture: eight pieces sounded broken. Take one

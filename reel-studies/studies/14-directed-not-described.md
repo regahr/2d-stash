@@ -19,6 +19,10 @@ bottom one is a dim outline. Then it lists what "directed" means, one card at a 
 style, a direction sheet with these seven points is written, at the deepest thinking setting, and Rega OKs it before the
 rough moving sketch.
 
+**Seen again, slowly:** the good tree gathers (lights swell from the bottom, it squashes), holds its breath, bursts (the
+star smears for one frame, the tree stretches, presents fly out), then calms down bit by bit to the picture it began with.
+The other tree only glows. So the seven points are about the quality of the movement, not the story.
+
 **Used in:** _first test pending_
 
 **Worked?** _to be measured_
