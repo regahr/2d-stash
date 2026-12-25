@@ -347,3 +347,4 @@ the things (light, objects, words, the fast drop) the full sheet with numbers.
   up as the last laugh.
 - **A paid render script is tested with a few stills first,** from every part of the film, next to the rough pictures. It showed
   wrong tree colours and missing objects before the whole film was paid for.
+- **End card on a joke film ends with a joke, not the slogan.** The joke takes the slogan's place; the call to action and the logo stay. A callback to an earlier gag beat the shortest line.
