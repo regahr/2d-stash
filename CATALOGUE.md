@@ -40,6 +40,22 @@ A hand-drawn wall behind someone on a video call, with a fan that turns.
 Path: [`worlds/call-room/`](worlds/call-room/)  
 Licence: CC BY 4.0
 
+### The castle field
+
+<a href="worlds/castle-field/"><img src="worlds/castle-field/preview.jpg" width="720" alt="The castle field"></a>
+
+A field with a post and a far castle, in ten kinds of weather.  
+Path: [`worlds/castle-field/`](worlds/castle-field/)  
+Licence: CC BY 4.0
+
+### Three memories
+
+<a href="worlds/three-memories/"><img src="worlds/three-memories/preview.jpg" width="720" alt="Three memories"></a>
+
+Family, the empty bowl, the lost battle. For looking back.  
+Path: [`worlds/three-memories/`](worlds/three-memories/)  
+Licence: CC BY 4.0
+
 ## Sprites
 
 45 drawings in [`sprites/caveman/`](sprites/caveman/). Each has an SVG (joints as named groups for the jointed figures, see the [pivots](sprites/caveman/README.md)) and a PNG preview; [`sheet.html`](sprites/caveman/sheet.html) shows them all. Licence for every sprite: CC BY 4.0.
@@ -119,6 +135,14 @@ Some are pale or dark on a clear ground (smoke, night layers); open the file if 
 <tr><td align="center" valign="bottom" width="25%"><a href="sprites/catch-me/svg/pool-afternoon.svg"><img src="sprites/catch-me/png/pool-afternoon.png" height="120" alt="pool-afternoon"></a><br><code>sprites/catch-me/svg/pool-afternoon.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/catch-me/svg/pool-day.svg"><img src="sprites/catch-me/png/pool-day.png" height="120" alt="pool-day"></a><br><code>sprites/catch-me/svg/pool-day.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/catch-me/svg/pool-day-tall.svg"><img src="sprites/catch-me/png/pool-day-tall.png" height="120" alt="pool-day-tall"></a><br><code>sprites/catch-me/svg/pool-day-tall.svg</code><br><sub>CC BY 4.0</sub></td><td align="center" valign="bottom" width="25%"><a href="sprites/catch-me/svg/pool-evening.svg"><img src="sprites/catch-me/png/pool-evening.png" height="120" alt="pool-evening"></a><br><code>sprites/catch-me/svg/pool-evening.svg</code><br><sub>CC BY 4.0</sub></td></tr>
 <tr><td align="center" valign="bottom" width="25%"><a href="sprites/catch-me/svg/pool-morning.svg"><img src="sprites/catch-me/png/pool-morning.png" height="120" alt="pool-morning"></a><br><code>sprites/catch-me/svg/pool-morning.svg</code><br><sub>CC BY 4.0</sub></td></tr>
 </table>
+
+### The squire: poses, old knight, banners
+
+<a href="sprites/squire/"><img src="sprites/squire/preview.png" width="720" alt="The squire: poses, old knight, banners"></a>
+
+18 poses and six other drawings, made by the painted-2d rig.  
+Path: [`sprites/squire/`](sprites/squire/)  
+Licence: CC BY 4.0
 
 ## Looks
 
@@ -213,6 +237,20 @@ Path: [`parts/diagrams/token-bucket/`](parts/diagrams/token-bucket/)
 Licence: CC BY 4.0
 
 ## Rigs
+
+### Painted 2D
+
+<a href="rigs/painted-2d/"><img src="rigs/painted-2d/preview.jpg" width="720" alt="Painted 2D"></a>
+
+A whole engine for cinematic 2D films. Start here for "cinetic".  
+Path: [`rigs/painted-2d/`](rigs/painted-2d/)  
+Licence: CC BY 4.0
+
+### Music fit
+
+Beats that speed up and still land on the big moment, bars joined without a gap.  
+Path: [`rigs/music-fit/`](rigs/music-fit/)  
+Licence: CC BY 4.0
 
 ### One camera
 

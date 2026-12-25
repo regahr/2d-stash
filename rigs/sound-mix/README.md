@@ -53,3 +53,5 @@ All CC0 on Freesound, so you can fetch them yourself:
 [sigh](https://freesound.org/people/purplereptar/sounds/449438/), [man laughing](https://freesound.org/people/moxobna/sounds/44884/).
 
 Licence: CC BY 4.0
+- Free recordings that worked are in [`free-sounds.md`](free-sounds.md).
+- Repaired on 25 Dec 2026: newer ffmpeg versions sometimes cut the music off early when the last voice was long over.

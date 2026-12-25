@@ -65,6 +65,15 @@ Rules the flow never skips:
 | 05 | [Top 10 anticipation hooks for Halve](research/05-top-10-anticipation-hooks.md) | Draft list from public posts, not yet checked. |
 | 06 | [Why did the redone Reel 4 flop?](research/06-reel4-redo-flop.md) | Same phone-screen opening that failed the night before, and the same story twice in 15 hours. |
 | 07 | [What do the top learning and job accounts do?](research/07-halve-flsr.md) | They name the moment in the first frame and keep the answer for the last shot. In my fire film the help comes too late. |
+| 08 | [Is the free tool Cinetic worth it?](research/08-cinetic-tool.md) | Yes for small jobs. It doesn't make a film by itself. |
+| 09 | [What makes the music in a "never give up" Reel work?](research/09-music-for-the-squire.md) | At the lowest moment the bass goes and the tune stays. Get the style word from an ear, not from numbers. |
+| 10 | [When do I post for the UK, Europe and the Middle East?](research/10-when-to-post-for-europe.md) | 6 pm in London, 1 am in Jakarta. Every day is fine. |
+
+## Plans
+
+| Film | What to take from it |
+|---|---|
+| [The squire](plans/the-squire.md) | One idea that carries the film, scene changes that go on, and what the plan had wrong |
 
 ## How a study is written
 

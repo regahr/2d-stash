@@ -8,6 +8,8 @@ The places our films happen in, without the people. Pick a place, change the lig
 | [The cave land](cave-land/)<br><img src="cave-land/preview.png" width="420" alt="the cave in the morning, at dusk, at night, and looking the other way"> | quiet, long ago, alone | morning, dusk, night | drawn, SVG |
 | [The night room](night-room/)<br><img src="night-room/preview.png" width="420" alt="the room at night, the desk, the desk from above, and in the morning"> | late, tired, warm lamp | night, morning | 3D, Blender |
 | [The call room](call-room/)<br><img src="call-room/preview.png" width="420" alt="the call room, tall and wide"> | light, homely, a bit awkward | day | drawn, canvas |
+| [The castle field](castle-field/)<br><img src="castle-field/preview.jpg" width="420" alt="the castle field in six kinds of weather"> | a long wait outside | rain, sun, fog, morning, moon, storm | drawn, Python |
+| [Three memories](three-memories/)<br><img src="three-memories/preview.jpg" width="420" alt="family, the empty bowl, the lost battle"> | looking back | evening sun, moon, red sun | drawn, Python |
 
 ## Add a world
 

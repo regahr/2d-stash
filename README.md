@@ -7,19 +7,25 @@ for making short promo films (Instagram Reels and other vertical video) with cod
 
 See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 
+**Want a cinematic 2D film?** Start with [`rigs/painted-2d/`](rigs/painted-2d/), then read [the plan of The squire](reel-studies/plans/the-squire.md).
+
 | Folder | What it holds |
 |---|---|
-| `worlds/` | The places our films happen in, without the people: the pool, the cave land, the night room, the call room. Each with its light, colours and how to make it again. |
+| `worlds/` | The places our films happen in, without the people: the pool, the cave land, the night room, the call room, the castle field, three memories. Each with its light, colours and how to make it again. |
 | `sprites/caveman/` | 45 sprites from the Halve caveman film: Pebble in each pose, old Ula, two friends, the cave, sky and land, the bow drill, ember, smoke, flame, wall marks and rocks. `svg/` keeps each figure's joints as named groups, so it can be animated again; `png/` holds previews; `sheet.html` shows them all; `README.md` lists the pivots. |
 | `sprites/catch-me/` | 42 sprites from the Halve film "Catch me": a dad learning to swim, his strict daughter, the float with its stars, a duck, swimmers and the pool at four times of day. Posed by numbers in Python, so every frame can be drawn alone. |
+| `sprites/squire/` | 18 poses of a young squire, the old knight, a person from behind, a lantern, three banners. Drawn by the painted-2d rig. |
 | `looks/halve/` | The Halve look: `halve-dna.json` (design DNA with colours measured from the brand's own files), `motion-spec.md` (timing, easing and camera rules), `look-board.html` (the look on one page), `halve-logo.svg`. |
 | `looks/halve/door-fold/` | The mark opening like a door and folding shut along its stepped line. |
 | `parts/chat-ui/` | Composer with typing caret, message bubble, streamed answer, saved-chats rail, arrow pointer. No brand. |
 | `parts/diagrams/token-bucket/` | A token-bucket rate limiter as an animated diagram. |
 | `rigs/one-camera/` | One camera over one world, plus the frame-by-frame render loop. |
-| `rigs/sound-mix/` | One sound track from a plain list of sounds and times. No sounds included. |
+| `rigs/painted-2d/` | A whole film engine: people, weather, light, one camera with real depth, slow motion, scene changes, and an 11-second example. |
+| `rigs/music-fit/` | Puts music on a film's clock: beats that speed up and still land, bars joined without a gap. |
+| `rigs/sound-mix/` | One sound track from a plain list of sounds and times, and a list of free sounds that worked. No sounds included. |
 | `previews/` | Preview pictures for the catalogue. |
 | `practices/rega-reels.md` | The playbook: the build flow, story rules, camera and motion, how drawn people must move and hold things, music, and the review loop. Written from what went right and wrong on a real run. |
+| `reel-studies/plans/` | Whole plans of films, with what was right and wrong in them. |
 | `reel-studies/` | What I learned making Halve Reels: a diagram of the build flow, one study per Reel I learned from, and research on our own Reels' numbers. Each lesson ends as a rule in the playbook. |
 
 ## Reuse

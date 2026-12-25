@@ -26,7 +26,7 @@ def mix(plan,base,out):
     with ThreadPoolExecutor(4) as pool:list(pool.map(lambda k:bus(p(k),by[k],base,L),by))
     ff('-f','lavfi','-i','aevalsrc=random(0)*exp(-8*t)|random(1)*exp(-8*t):d=0.8:s=48000','-af','highpass=f=250,lowpass=f=4500','-c:a','pcm_f32le',p('room'))
     ff('-i',p('music'),'-i',p('effect'),'-i',p('voice'),'-i',p('dry'),'-i',p('bed'),'-i',p('room'),'-filter_complex',
-     f"[0]anull{dip_line(plan.get('dips',[]))}[mu];[2]asplit=3[v][key][vr];[mu][key]sidechaincompress=threshold=0.04:ratio=2.5:attack=25:release=350,asplit[m][mr];[1]asplit[f][fr];"
+     f"[0]anull{dip_line(plan.get('dips',[]))}[mu];[2]asplit=3[v][k0][vr];[k0]apad=pad_dur=3[key];[mu][key]sidechaincompress=threshold=0.04:ratio=2.5:attack=25:release=350,asplit[m][mr];[1]asplit[f][fr];"
      f"[mr]volume={ROOM['music']}dB[a];[fr]volume={ROOM['effect']}dB[b];[vr]volume={ROOM['voice']}dB[c];[a][b][c]amix=inputs=3:normalize=0[s];[s][5]afir=dry=1:wet=1:irnorm=2,volume=-10dB[wet];"
      f"[m][f][v][3][4][wet]amix=inputs=6:normalize=0:duration=longest,acompressor=threshold=0.18:ratio=2:attack=15:release=180,apad=whole_dur={L},atrim=0:{L}[x]",'-map','[x]','-c:a','pcm_f32le',p('raw'))
     goal=plan.get('loudness',-14);g=goal-loudness(p('raw'))
