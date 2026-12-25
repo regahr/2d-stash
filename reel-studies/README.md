@@ -52,6 +52,7 @@ Rules the flow never skips:
 | 09 | [Palash Prabhakar](studies/09-result-first-then-how.md) | Show the finished result first, then how it was made | later making-of Reel | _to be measured_ |
 | 10 | [Bukan Cuma Posting](studies/10-flsr-method.md) | FLSR: find top accounts in your field, list, keep their best posts, retell with a twist | study note | _to be measured_ |
 | 11 | [Wait what did you do?](studies/11-fake-trailer-split-screen.md) | Fake trailer on a split screen: rising number on top, two characters trading quick lines below | study note | _to be measured_ |
+| 12 | [jayantcreates](studies/12-trial-reels-system.md) | Five-step setup ending in trial Reels: post versions to strangers, keep the winner | study note | _to be measured_ |
 
 ## Research: questions about our own Reels
 
