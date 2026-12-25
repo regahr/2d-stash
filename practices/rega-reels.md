@@ -315,3 +315,5 @@ Instagram and Facebook, not even a wide recut: it gets its own film and its own 
 - A tear is one fast rip, never a row of small cuts.
 - A king sounds like a king: give the one big word its own deep voice and a large hall.
 - Run the free price check before telling the client a price. The listed price was higher than the real charge.
+
+Update: LinkedIn is now for technical posts only. Reels stay on Instagram and Facebook.
