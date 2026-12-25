@@ -60,6 +60,7 @@ Rules the flow never skips:
 | 12 | [jayantcreates](studies/12-trial-reels-system.md) | Five-step setup ending in trial Reels: post versions to strangers, keep the winner | study note | _to be measured_ |
 | 13 | [paulaimarketing](studies/13-format-radar.md) | Format radar: score Reels against their own account's normal, find the empty format | study note | _to be measured_ |
 | 14 | [Science in 8bit](studies/14-directed-not-described.md) | Directed beats described: seven direction points written before building | step in the build flow | _to be measured_ |
+| 15 | [ali](studies/15-looks-by-name.md) | Name every look with its real word, never "make it realistic" | check | _to be measured_ |
 
 ## Research: questions about our own Reels
 

@@ -362,3 +362,10 @@ the things (light, objects, words, the fast drop) the full sheet with numbers.
 - **Look at the big stretches close up, at full size.** A neck that stretches too far folds open at the back, and small pictures hide it.
 - **A paid render has a hard cap** that is checked before each step, and six test pictures before the film.
 - **Export the models when the film is done.** Code is not a model: make GLB files, open them again, bend a joint, look.
+
+## Looks by name (check)
+
+Before any Blender film is built, its brief names every look with the real word, and says in plain words what each one
+changes on screen (dust in the air hides the far cliffs; soft shadows put the cars on the ground). "Make it realistic",
+"cinematic" or "pretty" alone fails the check. From [ali's race Reel](https://www.instagram.com/reel/DhVKMwOzeMP/). First
+test: a hiking game in the Halve look, with the word list explained before anything starts.
