@@ -369,3 +369,7 @@ Before any Blender film is built, its brief names every look with the real word,
 changes on screen (dust in the air hides the far cliffs; soft shadows put the cars on the ground). "Make it realistic",
 "cinematic" or "pretty" alone fails the check. From [ali's race Reel](https://www.instagram.com/reel/DhVKMwOzeMP/). First
 test: a hiking game in the Halve look, with the word list explained before anything starts.
+
+Two lists to pick from: [ali's race](https://www.instagram.com/reel/DhVKMwOzeMP/) for desert scenes, and
+[the valley](https://www.instagram.com/reel/DhYAcN0BPSK/) for nature scenes like ours (reel-studies study 17). Kept moves
+from the valley: open on the finished picture before the flat one, and a small 1/10 counter.

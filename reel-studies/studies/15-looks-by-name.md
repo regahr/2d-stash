@@ -14,6 +14,8 @@ richer, so the race is the progress bar. It ends on "Same race, twelve words lat
 real words, each one with what it changes on screen. "Make it realistic", "cinematic" or "pretty" alone means the brief
 is not ready.
 
+**Which scene:** this is the desert list. For nature scenes (mountains, lakes, forests) use [study 17](17-valley-nature-looks.md).
+
 **Used in:** first test, a hiking game in the Halve look (one day, one checkpoint). The words are listed and explained
 first, before anything is built.
 

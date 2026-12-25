@@ -62,6 +62,7 @@ Rules the flow never skips:
 | 14 | [Science in 8bit](studies/14-directed-not-described.md) | Directed beats described: seven direction points written before building | step in the build flow | _to be measured_ |
 | 15 | [ali](studies/15-looks-by-name.md) | Name every look with its real word, never "make it realistic" | check | _to be measured_ |
 | 16 | [Alex Hormozi](studies/16-hooks-times-middles-times-endings.md) | Openings x middles x endings: test them, keep the winner, try to beat it | study note | _not used yet_ |
+| 17 | [Krzysztof Łomonkiewicz](studies/17-valley-nature-looks.md) | Ten named looks for a nature scene; open on the finished picture, count 1/10 | stash | _to be measured_ |
 
 ## Research: questions about our own Reels
 
