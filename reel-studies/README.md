@@ -53,6 +53,7 @@ Rules the flow never skips:
 | 10 | [Bukan Cuma Posting](studies/10-flsr-method.md) | FLSR: find top accounts in your field, list, keep their best posts, retell with a twist | study note | _to be measured_ |
 | 11 | [Wait what did you do?](studies/11-fake-trailer-split-screen.md) | Fake trailer on a split screen: rising number on top, two characters trading quick lines below | study note | _to be measured_ |
 | 12 | [jayantcreates](studies/12-trial-reels-system.md) | Five-step setup ending in trial Reels: post versions to strangers, keep the winner | study note | _to be measured_ |
+| 13 | [paulaimarketing](studies/13-format-radar.md) | Format radar: score Reels against their own account's normal, find the empty format | study note | _to be measured_ |
 
 ## Research: questions about our own Reels
 
