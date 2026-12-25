@@ -297,3 +297,9 @@ Applied in the second rough film; not yet proven on viewers.
 - Friends react to each other. After each joke, trade a short look; when the sky changes, look up.
 - An exit reads when the camera stays and the people leave the picture. A camera that leaves with them looks parked.
 - Check the camera's whole path for leaves and props before drawing the film.
+
+## LinkedIn is its own thing
+
+Instagram and Facebook Reels are not made for LinkedIn. A LinkedIn hook makes people think, then think harder, then
+leaves them amazed. Plain updates, product ads and corny jokes don't belong there. Plan the LinkedIn piece on its own,
+never as a copy.
