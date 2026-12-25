@@ -17,7 +17,22 @@ line = join_bars(take, start=0, bar=1.9835, order=[1, 2, 3, 6, 7], length=9.75) 
 print(holes(line))                                                                               # must be empty
 ```
 
+## One unbroken piece
+
+For a film that should flow: `one_piece.py` takes one stretch of the music, with one planned silence and the last chord after it.
+
+```python
+from fit import load
+from one_piece import one_piece
+bed = one_piece(load("take.mp3"), length=32, start=24.6, stop=26.4, back=29.7, chord=136,
+                swells=[(0, -4), (5, 0), (12, -5), (14, 0)])          # film second, dB: slow swells, no cuts
+```
+
+Choose `start` so that a closing hit of the music itself lands on `stop`. `python3 one_piece.py` runs a test with plain tones.
+
 ## What I learned with it
+
+- Music cut into eight pieces to follow the scenes sounded broken. One piece with slow swells felt right.
 
 - Ask the music maker for one steady piece. Do the timing in code. The tempo comes out as asked, the arrangement doesn't.
 - Speed a beat up by placing single beats closer together. Stretching the sound makes it soft and quieter.

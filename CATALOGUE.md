@@ -268,7 +268,7 @@ Licence: CC BY 4.0
 
 ### Music fit
 
-Beats that speed up and still land on the big moment, bars joined without a gap.  
+Beats that speed up and still land on the big moment, bars joined without a gap, or one unbroken piece with a planned silence.  
 Path: [`rigs/music-fit/`](rigs/music-fit/)  
 Licence: CC BY 4.0
 
@@ -284,6 +284,12 @@ Licence: CC BY 4.0
 
 One sound track from a plain list of sounds and times: a shared room, music that steps back, even loudness.  
 Path: [`rigs/sound-mix/`](rigs/sound-mix/)  
+Licence: CC BY 4.0
+
+### Growl voice
+
+Animal characters: a real voice with a funny growl before and under the words. No voices included.  
+Path: [`rigs/growl-voice/`](rigs/growl-voice/)  
 Licence: CC BY 4.0
 
 ### Clay film

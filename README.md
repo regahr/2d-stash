@@ -25,8 +25,9 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 | `rigs/one-camera/` | One camera over one world, plus the frame-by-frame render loop. |
 | `rigs/painted-2d/` | A whole film engine: people, weather, light, one camera with real depth, slow motion, scene changes, and an 11-second example. |
 | `rigs/clay-film/` | A whole 3D film from code in Blender: one timetable for picture, words and sound, automatic checks, GLB export, and a cloud render with a money cap. |
-| `rigs/music-fit/` | Puts music on a film's clock: beats that speed up and still land, bars joined without a gap. |
+| `rigs/music-fit/` | Puts music on a film's clock: beats that speed up and still land, bars joined without a gap, or one unbroken piece with a planned silence. |
 | `rigs/sound-mix/` | One sound track from a plain list of sounds and times, and a list of free sounds that worked. No sounds included. |
+| `rigs/growl-voice/` | Animal characters: a real voice with a funny growl before and under the words. No voices included. |
 | `previews/` | Preview pictures for the catalogue. |
 | `practices/rega-reels.md` | The playbook: the build flow, story rules, camera and motion, how drawn people must move and hold things, music, and the review loop. Written from what went right and wrong on a real run. |
 | `reel-studies/plans/` | Whole plans of films, with what was right and wrong in them. |

@@ -37,6 +37,7 @@ ONLY=130,480 blender -b --factory-startup --python-exit-code 1 -P film.py -- out
 6. **`cloud/render_on_modal.py`** writes the worst price of a step down before it rents anything, refuses a step that could
    pass the cap, and cancels on every way out. First six pictures, then the film.
 
-`flag.py` draws a plain flag, put your own mark there. No sound, music or fonts are included.
+`flag.py` draws a plain flag, put your own mark there. No sound, music or fonts are included: the growls come from
+[`rigs/growl-voice/`](../growl-voice/), the unbroken music from [`rigs/music-fit/`](../music-fit/).
 
 Licence: CC BY 4.0
