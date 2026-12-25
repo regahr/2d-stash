@@ -323,3 +323,17 @@ Update: LinkedIn is now for technical posts only. Reels stay on Instagram and Fa
 Same idea, same AI: a directed film beats a described one. After the mood, colours and style are picked, write a
 direction sheet with seven points (look and colours; the one moment and when it hits; wind-up, release, settle; fast-move
 frames; where the eye goes and the empty space; the loop; what to avoid), get the OK, then sketch.
+
+## 14. Sound and flow lessons from the dino film (2026-12-25)
+
+- **Music flows in one piece.** Never build the bed from short parts cut to the picture: eight pieces sounded broken. Take one
+  unbroken stretch, shift its start so its own closing hit lands on the planned stop, and shape it only with slow volume swells
+  and soft dips. One planned silence is enough.
+- **Never squeeze one scene's time.** Speeding the acting up in one part and slowing it in another makes that scene feel cut
+  from another film. Every scene plays at the same natural speed; if it is too long, remove an action or give the film more time.
+- **Try the funny robot mumble before buying voices.** With the words on screen, code-made mumbling was funnier to the owner than
+  paid real voices. Let the owner hear the free version as a choice first.
+- **A character that did something gets to speak.** The long-neck eats the CV, swallows, says his line, and then the sign pops
+  up as the last laugh.
+- **A paid render script is tested with a few stills first,** from every part of the film, next to the rough pictures. It showed
+  wrong tree colours and missing objects before the whole film was paid for.
