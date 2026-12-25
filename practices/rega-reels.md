@@ -335,8 +335,11 @@ twice, described against directed, side by side.
   and soft dips. One planned silence is enough.
 - **Never squeeze one scene's time.** Speeding the acting up in one part and slowing it in another makes that scene feel cut
   from another film. Every scene plays at the same natural speed; if it is too long, remove an action or give the film more time.
-- **Try the funny robot mumble before buying voices.** With the words on screen, code-made mumbling was funnier to the owner than
-  paid real voices. Let the owner hear the free version as a choice first.
+- **Animal characters: real voices with a funny growl.** The path was plain real voices (rejected), robot mumble (liked more),
+  then the winner: a real character voice told to growl, one growl before each line, a little under the words, each animal
+  at its own pitch. Use the free mumble only as the stand-in while timing. Check with a
+  speech reader that a sound effect does not turn a word into another one ("on file" was heard as "on fire").
+- **Words on a clay film look like clay:** a round, chunky font with a dark outline, not the clean brand font and a shadow.
 - **A character that did something gets to speak.** The long-neck eats the CV, swallows, says his line, and then the sign pops
   up as the last laugh.
 - **A paid render script is tested with a few stills first,** from every part of the film, next to the rough pictures. It showed
