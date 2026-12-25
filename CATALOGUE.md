@@ -2,7 +2,7 @@
 
 Every asset in the stash, with a preview. Licence terms are in [LICENSE](LICENSE) and the [README](README.md#licence).
 
-[Worlds](#worlds) · [Sprites](#sprites) · [Looks](#looks) · [Parts](#parts) · [Rigs](#rigs) · [Practices](#practices)
+[Worlds](#worlds) · [Models](#models) · [Sprites](#sprites) · [Looks](#looks) · [Parts](#parts) · [Rigs](#rigs) · [Practices](#practices)
 
 ## Worlds
 
@@ -54,6 +54,26 @@ Licence: CC BY 4.0
 
 Family, the empty bowl, the lost battle. For looking back.  
 Path: [`worlds/three-memories/`](worlds/three-memories/)  
+Licence: CC BY 4.0
+
+### The HR park
+
+<a href="worlds/hr-park/"><img src="worlds/hr-park/preview.jpg" width="720" alt="The HR park"></a>
+
+A misty fern park with a desk, a hatchery and a meteor, in 3D. As a GLB, or with its light from the rig.  
+Path: [`worlds/hr-park/`](worlds/hr-park/)  
+Licence: CC BY 4.0
+
+## Models
+
+3D characters and props as GLB files.
+
+### The dinosaur park cast
+
+<a href="models/hr-park/"><img src="models/hr-park/preview.jpg" width="720" alt="The dinosaur park cast"></a>
+
+A T-rex and a long-neck with real skeletons, a raptor, a hatchling, three visitors, a cart, a phone, a CV.  
+Path: [`models/hr-park/`](models/hr-park/)  
 Licence: CC BY 4.0
 
 ## Sprites
@@ -264,6 +284,14 @@ Licence: CC BY 4.0
 
 One sound track from a plain list of sounds and times: a shared room, music that steps back, even loudness.  
 Path: [`rigs/sound-mix/`](rigs/sound-mix/)  
+Licence: CC BY 4.0
+
+### Clay film
+
+<a href="rigs/clay-film/"><img src="rigs/clay-film/preview.jpg" width="720" alt="Clay film"></a>
+
+A whole 3D film from code: one timetable for picture, words and sound, checks, a real render, and a cloud render with a money cap.  
+Path: [`rigs/clay-film/`](rigs/clay-film/)  
 Licence: CC BY 4.0
 
 ## Practices

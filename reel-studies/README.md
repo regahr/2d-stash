@@ -81,6 +81,7 @@ Rules the flow never skips:
 | Film | What to take from it |
 |---|---|
 | [The squire](plans/the-squire.md) | One idea that carries the film, scene changes that go on, and what the plan had wrong |
+| [We'll call you](plans/the-dino-park.md) | One joke told three times and turned around, a table of what could look fake, and what the plan had wrong |
 | [Plan bank](plans/bank/README.md) | Three stories that are planned and not built yet, and what the radar showed |
 
 ## How a study is written

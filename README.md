@@ -9,9 +9,12 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 
 **Want a cinematic 2D film?** Start with [`rigs/painted-2d/`](rigs/painted-2d/), then read [the plan of The squire](reel-studies/plans/the-squire.md).
 
+**Want a 3D clay film?** Start with [`rigs/clay-film/`](rigs/clay-film/), then read [the plan of the dinosaur park](reel-studies/plans/the-dino-park.md).
+
 | Folder | What it holds |
 |---|---|
-| `worlds/` | The places our films happen in, without the people: the pool, the cave land, the night room, the call room, the castle field, three memories. Each with its light, colours and how to make it again. |
+| `worlds/` | The places our films happen in, without the people: the pool, the cave land, the night room, the call room, the castle field, three memories, the HR park. Each with its light, colours and how to make it again. |
+| `models/hr-park/` | 3D characters and props as GLB: a T-rex and a long-neck with real skeletons, a raptor, a hatchling, three visitors, a cart. |
 | `sprites/caveman/` | 45 sprites from the Halve caveman film: Pebble in each pose, old Ula, two friends, the cave, sky and land, the bow drill, ember, smoke, flame, wall marks and rocks. `svg/` keeps each figure's joints as named groups, so it can be animated again; `png/` holds previews; `sheet.html` shows them all; `README.md` lists the pivots. |
 | `sprites/catch-me/` | 42 sprites from the Halve film "Catch me": a dad learning to swim, his strict daughter, the float with its stars, a duck, swimmers and the pool at four times of day. Posed by numbers in Python, so every frame can be drawn alone. |
 | `sprites/squire/` | 18 poses of a young squire, the old knight, a person from behind, a lantern, three banners. Drawn by the painted-2d rig. |
@@ -21,6 +24,7 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 | `parts/diagrams/token-bucket/` | A token-bucket rate limiter as an animated diagram. |
 | `rigs/one-camera/` | One camera over one world, plus the frame-by-frame render loop. |
 | `rigs/painted-2d/` | A whole film engine: people, weather, light, one camera with real depth, slow motion, scene changes, and an 11-second example. |
+| `rigs/clay-film/` | A whole 3D film from code in Blender: one timetable for picture, words and sound, automatic checks, GLB export, and a cloud render with a money cap. |
 | `rigs/music-fit/` | Puts music on a film's clock: beats that speed up and still land, bars joined without a gap. |
 | `rigs/sound-mix/` | One sound track from a plain list of sounds and times, and a list of free sounds that worked. No sounds included. |
 | `previews/` | Preview pictures for the catalogue. |
@@ -36,7 +40,7 @@ and rotate them about their pivots with GSAP. Keep one paused timeline per film 
 
 ## Licence
 
-The sprites, looks, parts, rigs, motion spec and playbook are licensed under
+The sprites, models, worlds, looks, parts, rigs, motion spec and playbook are licensed under
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), full text
 in `LICENSE`. Credit: "regahr, 2d-stash" with a link to this repo.
 

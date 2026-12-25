@@ -348,3 +348,17 @@ the things (light, objects, words, the fast drop) the full sheet with numbers.
 - **A paid render script is tested with a few stills first,** from every part of the film, next to the rough pictures. It showed
   wrong tree colours and missing objects before the whole film was paid for.
 - **End card on a joke film ends with a joke, not the slogan.** The joke takes the slogan's place; the call to action and the logo stay. A callback to an earlier gag beat the shortest line.
+
+## 15. What the biggest plan taught us (the dino film, 2026-12-25)
+
+- **Start from the rig.** A 3D clay film starts at `rigs/clay-film/`, characters at `models/hr-park/`, the place at `worlds/hr-park/`.
+- **One timetable.** Times, poses, camera, words and sound cues live in one file, and everything reads it.
+- **Leave out what we can't do well.** Nobody walks: they ride, and the picture ends at their hips.
+- **One joke as verses, then turned around.** Put the ending in the first picture, tiny, and let it grow.
+- **A stranger's sentence for each moment,** and a new reason to stay before each point where people leave.
+- **A table of what could look fake,** each with a way around it and the cheapest early test.
+- **Code checks before eyes:** is it in view, does it pass through something, does the hand reach, does it jump.
+- **Hands:** put the hand on the thing first, then let the arm reach for the hand.
+- **Look at the big stretches close up, at full size.** A neck that stretches too far folds open at the back, and small pictures hide it.
+- **A paid render has a hard cap** that is checked before each step, and six test pictures before the film.
+- **Export the models when the film is done.** Code is not a model: make GLB files, open them again, bend a joint, look.

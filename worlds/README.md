@@ -10,6 +10,7 @@ The places our films happen in, without the people. Pick a place, change the lig
 | [The call room](call-room/)<br><img src="call-room/preview.png" width="420" alt="the call room, tall and wide"> | light, homely, a bit awkward | day | drawn, canvas |
 | [The castle field](castle-field/)<br><img src="castle-field/preview.jpg" width="420" alt="the castle field in six kinds of weather"> | a long wait outside | rain, sun, fog, morning, moon, storm | drawn, Python |
 | [Three memories](three-memories/)<br><img src="three-memories/preview.jpg" width="420" alt="family, the empty bowl, the lost battle"> | looking back | evening sun, moon, red sun | drawn, Python |
+| [The HR park](hr-park/)<br><img src="hr-park/preview.jpg" width="420" alt="the desk clearing, a corner, the hatchery, the orange sky"> | a cheeky theme park, a bit too quiet | misty day, orange end | 3D, Blender, GLB |
 
 ## Add a world
 
