@@ -281,3 +281,17 @@ Taken into the first moving sketch; not yet proven on viewers.
 - Gemini can hear a mix. Give it the list of sounds with times, ask for a table (time, sound, dB, seconds, how sure), and
   make it prove it listened by naming where the music stops. It samples about 4 frames a second, so check every timing
   note on real frames before moving a sound: here about half were already right.
+
+## 13. Sound-off checks from Gemini on the dino film (2026-12-25)
+
+Applied in the second rough film; not yet proven on viewers.
+
+- Give a person's line its own look (a speech bubble with a tail to the head). The same caption style as the other
+  characters makes viewers credit the wrong speaker when the speaker's back is turned.
+- A phone call needs a visible ring: the phone comes up into view, lit, with small buzz marks, before it goes to the ear.
+- A voice from off screen: heads turn towards it, the words grow as we get nearer, and the speaker is still saying it
+  when they appear.
+- Things people hold stay clear of the joke: a flag is lowered when a face, a badge or an egg is behind it.
+- Friends react to each other. After each joke, trade a short look; when the sky changes, look up.
+- An exit reads when the camera stays and the people leave the picture. A camera that leaves with them looks parked.
+- Check the camera's whole path for leaves and props before drawing the film.
