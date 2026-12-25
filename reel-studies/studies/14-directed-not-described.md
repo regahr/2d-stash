@@ -30,3 +30,7 @@ sentence, and from a full sheet.
 face, because it was free to act. So I made a third one: the person got only what he
 feels, second by second, and the things kept the full sheet. That one won. Direct things in detail, and people by feeling.
 Also: "on twos" is a new drawing every second frame at 60 a second. Every fourth looked jerky.
+
+**What came of it:** the five seconds grew into a whole film, "Mau nanya, Kak", about 36 seconds, posted on 26 December 2026.
+What it taught: feelings for people, numbers for things, arms that never stretch, and a green highlighter instead of a glow,
+because the first person who saw the glow did not know what it meant.
