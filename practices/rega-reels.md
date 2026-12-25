@@ -301,5 +301,5 @@ Applied in the second rough film; not yet proven on viewers.
 ## LinkedIn is its own thing
 
 Instagram and Facebook Reels are not made for LinkedIn. A LinkedIn hook makes people think, then think harder, then
-leaves them amazed. Plain updates, product ads and corny jokes don't belong there. Plan the LinkedIn piece on its own,
-never as a copy.
+leaves them amazed. Plain updates, product ads and corny jokes don't belong there. LinkedIn never gets the same Reel as
+Instagram and Facebook, not even a wide recut: it gets its own film and its own post.
