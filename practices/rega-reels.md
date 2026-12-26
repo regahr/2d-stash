@@ -373,3 +373,6 @@ test: a hiking game in the Halve look, with the word list explained before anyth
 Two lists to pick from: [ali's race](https://www.instagram.com/reel/DhVKMwOzeMP/) for desert scenes, and
 [the valley](https://www.instagram.com/reel/DhYAcN0BPSK/) for nature scenes like ours (reel-studies study 17). Kept moves
 from the valley: open on the finished picture before the flat one, and a small 1/10 counter.
+
+Third list: [the miniature train station](https://www.instagram.com/reel/DhX2wiPxMat/) for clay and toy scenes (reel-studies
+study 18). Moves kept: before/after split opening, a hand-drawn circle and arrow on each change, the tabletop blur.
