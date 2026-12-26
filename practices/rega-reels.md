@@ -409,5 +409,7 @@ From an outside review, each note compared with our own pictures.
   Go through the whole film for moments where the line and the picture say opposite things. Never offer them apart.
 - **Captions come from the three story skills:** one by `rega-viral`, one by `rega-story`, one by
   `rega-viral-story`. The voice rules stay on top.
+- **AI label on Instagram and on Facebook**: a Reel with an AI voice gets it on both. Read
+  both back after scheduling. Drawn pictures alone don't need it.
 - **How to read a review like this:** put every note next to the real pictures first. Three notes were wrong (one named a sign
   that was a grey stone), but a wrong note can still show what confuses a viewer.
