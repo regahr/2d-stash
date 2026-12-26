@@ -376,3 +376,5 @@ from the valley: open on the finished picture before the flat one, and a small 1
 
 Third list: [the miniature train station](https://www.instagram.com/reel/DhX2wiPxMat/) for clay and toy scenes (reel-studies
 study 18). Moves kept: before/after split opening, a hand-drawn circle and arrow on each change, the tabletop blur.
+
+How to choose between the three lists, and where they clash: reel-studies/choosing-looks.md.
