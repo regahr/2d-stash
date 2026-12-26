@@ -384,3 +384,24 @@ Third list: [the miniature train station](https://www.instagram.com/reel/DhX2wiP
 study 18). Moves kept: before/after split opening, a hand-drawn circle and arrow on each change, the tabletop blur.
 
 How to choose between the three lists, and where they clash: reel-studies/choosing-looks.md.
+
+## 17. Lessons from the hiking film (2026-12-26)
+
+From an outside review, each note compared with our own pictures.
+
+- **A failed try must look like hard work.** Push, slow down, shake, almost there, stop, then fall back with weight and a
+  sound. A quick fall-back read as a glitch, not as a joke.
+- **Build the world past the edge of the picture.** Check the camera's whole path for places where a mountain, a trail, a tree
+  trunk or the ground just stops. Slopes run down out of sight, with mist and a dark ridge behind.
+- **What passes the camera slides past.** A blurred edge crosses from one side to the other, with the old scene ahead of it
+  and the new one behind. A rock that fills the whole picture, even for a blink, reads as a broken render.
+- **A trip starts at the foot.** The toe sticks first, the body is thrown over it, and the hat lifts from its front edge and
+  tumbles. What he lands on gives a little.
+- **A slide stays on top of the ground:** a dark shadow under the body, mud thrown behind, nothing sinks into the slope.
+- **Weather and light fade.** Rain that stops in under half a second reads as a switch.
+- **Small things settle.** A hat bounces, rocks and lies flat, never on its edge. Every touch gets its own small sound.
+- **The last card stands complete for 3 seconds and nothing else moves.** We had this rule in part 5 and still missed it: put
+  it in the timetable as a check. Drinking or waving happens before the card.
+- **Keep doing:** music off and one long look at us after the big fall; one small sign that starts open and comes back ticked.
+- **How to read a review like this:** put every note next to the real pictures first. Three notes were wrong (one named a sign
+  that was a grey stone), but a wrong note can still show what confuses a viewer.
