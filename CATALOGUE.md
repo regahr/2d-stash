@@ -64,6 +64,14 @@ A misty fern park with a desk, a hatchery and a meteor, in 3D. As a GLB, or with
 Path: [`worlds/hr-park/`](worlds/hr-park/)  
 Licence: CC BY 4.0
 
+### The autumn mountain
+
+<a href="worlds/autumn-mountain/"><img src="worlds/autumn-mountain/preview.jpg" width="720" alt="The autumn mountain"></a>
+
+Lake shore, golden woods, a log over a gap, a storm ridge, a lantern path and a night camp, all under one mountain, in 3D.  
+Path: [`worlds/autumn-mountain/`](worlds/autumn-mountain/)  
+Licence: CC BY 4.0
+
 ## Models
 
 3D characters and props as GLB files.
@@ -74,6 +82,14 @@ Licence: CC BY 4.0
 
 A T-rex and a long-neck with real skeletons, a raptor, a hatchling, three visitors, a cart, a phone, a CV.  
 Path: [`models/hr-park/`](models/hr-park/)  
+Licence: CC BY 4.0
+
+### The hike
+
+<a href="models/hiking/"><img src="models/hiking/preview.jpg" width="720" alt="The hiker and his things"></a>
+
+A hiker in named parts, hat, backpack, mug, snail, trail lantern (model by Rega), campfire, log bridge, ledge, rock, tree, bush.  
+Path: [`models/hiking/`](models/hiking/)  
 Licence: CC BY 4.0
 
 ## Sprites
@@ -298,6 +314,14 @@ Licence: CC BY 4.0
 
 A whole 3D film from code: one timetable for picture, words and sound, checks, a real render, and a cloud render with a money cap.  
 Path: [`rigs/clay-film/`](rigs/clay-film/)  
+Licence: CC BY 4.0
+
+### Clay hike
+
+<a href="rigs/clay-hike/"><img src="rigs/clay-hike/preview.jpg" width="720" alt="Clay hike"></a>
+
+A walking film from code in Blender: planted boots, slide, get-up, hat, lanterns, rain, glow, words per language.  
+Path: [`rigs/clay-hike/`](rigs/clay-hike/)  
 Licence: CC BY 4.0
 
 ## Practices
