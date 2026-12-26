@@ -24,4 +24,8 @@ before/after split opening, the hand-drawn circle and arrow on each change, the 
 
 **Used in:** the hiking game: its asset list names which look each asset is built with.
 
+**Used in the hiking film:** procedural noise, a soft face light, bump, instance scattering, roughness variation, practical
+lights (lanterns and fire), bloom and colour grade. No refraction, no volume steam, no tabletop blur. Not yet proven on
+viewers.
+
 **Worked?** _to be measured_

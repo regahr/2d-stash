@@ -19,4 +19,8 @@ is not ready.
 **Used in:** first test, a hiking game in the Halve look (one day, one checkpoint). The words are listed and explained
 first, before anything is built.
 
+**Used in the hiking film:** ground texture, cracks in the rocks, rust apart from chrome (as dull steel cup and wet mud), dark
+gaps, soft shadows, water, rim light, glowing fire and film colour. Not light through the flag; dust in the air only faked.
+Not yet proven on viewers.
+
 **Worked?** _to be measured_

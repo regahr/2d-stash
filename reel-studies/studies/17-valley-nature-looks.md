@@ -24,4 +24,7 @@ reuse: open on the finished picture before the flat one, and a small 1/10 counte
 
 **Used in:** the hiking game word list.
 
+**Used in the hiking film:** displacement, procedural textures, instancing, soft shadows, a mirror lake, emissive and bloom.
+Foliage was real geometry and mist was flat sheets, not the named methods. Not yet proven on viewers.
+
 **Worked?** _to be measured_

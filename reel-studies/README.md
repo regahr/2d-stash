@@ -83,11 +83,13 @@ Rules the flow never skips:
 | 08 | [Is the free tool Cinetic worth it?](research/08-cinetic-tool.md) | Yes for small jobs. It doesn't make a film by itself. |
 | 09 | [What makes the music in a "never give up" Reel work?](research/09-music-for-the-squire.md) | At the lowest moment the bass goes and the tune stays. Get the style word from an ear, not from numbers. |
 | 10 | [When do I post for the UK, Europe and the Middle East?](research/10-when-to-post-for-europe.md) | 6 pm in London, 1 am in Jakarta. Every day is fine. |
+| 11 | [Which named look did what in the hiking film?](research/11-looks-by-asset-hiking.md) | Most of the 18 looks went in. Not yet proven on viewers. |
 
 ## Plans
 
 | Film | What to take from it |
 |---|---|
+| [The hike](plans/the-hike.md) | One joke that needs no word, the film as built second by second, and what had to be drawn again |
 | [The squire](plans/the-squire.md) | One idea that carries the film, scene changes that go on, and what the plan had wrong |
 | [We'll call you](plans/the-dino-park.md) | One joke told three times and turned around, a table of what could look fake, and what the plan had wrong |
 | [Plan bank](plans/bank/README.md) | Three stories that are planned and not built yet, and what the radar showed |
