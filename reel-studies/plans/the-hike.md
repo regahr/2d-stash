@@ -86,8 +86,7 @@ Three notes were wrong. A wrong note can still show what confuses a viewer.
 - Three rough films before the first full-size one. The get-up failed twice and the rock join three times in small tests.
 - One full-size film, then four rounds of partial redraws: the arms at the fire, two lamp blinks, four places from the
   review, and the boots on the rock.
-- About 11 dollars of rented graphics cards in all, counted high, including the look tests and stills. A full-size picture
-  took about 2 seconds.
+- A full-size picture took about 2 seconds on a rented graphics card.
 - Covers took two rounds and captions three: a cover is picture and line as one package.
 
 ## Next time
