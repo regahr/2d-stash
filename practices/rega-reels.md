@@ -405,5 +405,7 @@ From an outside review, each note compared with our own pictures.
 - **Keep doing:** music off and one long look at us after the big fall; one small sign that starts open and comes back ticked.
 - **Cover words go through `rega-viral` first**: check each one for delay, confusion, somebody
   else's problem and no interest, and let the words say the opposite of the picture. Then show 5 with one pick.
+- **A cover is one package: picture and line are chosen together**.
+  Go through the whole film for moments where the line and the picture say opposite things. Never offer them apart.
 - **How to read a review like this:** put every note next to the real pictures first. Three notes were wrong (one named a sign
   that was a grey stone), but a wrong note can still show what confuses a viewer.
