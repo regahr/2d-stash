@@ -1,0 +1,1038 @@
+{
+ "film": "Still done",
+ "seconds": 30.0,
+ "pictures": 900,
+ "pictures_a_second": 30,
+ "beats_a_minute": 120,
+ "size": [
+  1080,
+  1920
+ ],
+ "versions": [
+  "English, 2 AM lane",
+  "Bahasa Indonesia, 7 PM lane"
+ ],
+ "note": "Must agree with plan.md. Check: python3 check_plan.py. Camera, steps, slide and word boxes as numbers: shots.py.",
+ "camera_states": {
+  "close": "Close at flag 1, backing up a little as he comes through",
+  "lead": "Backs up the hill in front of him, his face stays in one place on the picture",
+  "open_out": "Starts close, then draws back until the drop shows",
+  "ledge": "Stands still on the ledge",
+  "peek": "Leans over the edge after him",
+  "chase": "Rides down the same line behind him",
+  "arrive": "Comes to rest at flag 1, the first picture again, a little wider",
+  "camp_lock": "Eases back until 17.25, then locked",
+  "tilt": "Looks up from the lake to the mountain while sinking to his height",
+  "wait": "Locked. It waits, like the flag",
+  "glide_back": "Glides back and opens while the ball climbs",
+  "still": "Dead still"
+ },
+ "light_states": {
+  "L1": "gold morning, sun behind him",
+  "L2": "pale, a cloud over the sun",
+  "L3": "grey-teal storm",
+  "L4": "the storm turns into evening",
+  "L5": "amber evening, low sun from the left",
+  "L6": "dusk, the fire is the main light"
+ },
+ "sign_states": {
+  "open": "the ball is a hollow ring, \"DAY 1\"",
+  "done": "the ball is full, with a tick, \"DAY 1 DONE\"",
+  "ball": "no words, nothing laid over the picture: the real lime ball on its pole, a soft light in the storm",
+  "still": "one word squeezes in, \"DAY 1 STILL DONE\"",
+  "climb": "the ball leaves flag 1 and passes flag 2, 3, 4, 5 and on",
+  "mark": "the ball is the Halve mark"
+ },
+ "looks": {
+  "clay-dents": "Clay dents",
+  "ground-texture": "Ground texture",
+  "rock-cracks": "Cracks in the rocks",
+  "dull-shiny": "Dull next to shiny",
+  "dark-gaps": "Dark gaps",
+  "soft-shadows": "Soft shadows",
+  "light-through": "Light through the flag",
+  "mirror-water": "Mirror water",
+  "water-ripples": "Water ripples",
+  "rim-light": "Rim light",
+  "dust-air": "Dust in the air",
+  "glowing-fire": "Glowing fire",
+  "film-colour": "Film colour",
+  "low-sun": "Low sun",
+  "far-haze": "Hills fading far away",
+  "blurry-back": "Blurry background",
+  "move-blur": "Movement blur",
+  "many-plants": "Grass and small plants"
+ },
+ "beats": [
+  {
+   "id": "B01",
+   "name": "Curtain",
+   "start": 0.0,
+   "end": 1.5,
+   "camera": "close",
+   "light": "L1",
+   "sign": "open, done from 1.00",
+   "looks": [
+    "light-through",
+    "dust-air",
+    "rim-light",
+    "blurry-back",
+    "clay-dents"
+   ],
+   "lines": [],
+   "words": [
+    "S1",
+    "S2"
+   ],
+   "cues": [
+    "amb_woods",
+    "cloth_pull",
+    "done_bell",
+    "cloth_flap"
+   ]
+  },
+  {
+   "id": "B02",
+   "name": "Walks past",
+   "start": 1.5,
+   "end": 4.0,
+   "camera": "lead",
+   "light": "L1, L2 from 3.00",
+   "sign": "done, ball from 3.80",
+   "looks": [
+    "many-plants",
+    "far-haze",
+    "soft-shadows"
+   ],
+   "lines": [
+    "V1"
+   ],
+   "words": [
+    "S2",
+    "V1"
+   ],
+   "cues": [
+    "steps_grass",
+    "shade_air",
+    "gust_1"
+   ]
+  },
+  {
+   "id": "B03",
+   "name": "Higher",
+   "start": 4.0,
+   "end": 5.5,
+   "camera": "lead",
+   "light": "L2",
+   "sign": "ball",
+   "looks": [
+    "many-plants",
+    "move-blur",
+    "film-colour"
+   ],
+   "lines": [],
+   "words": [],
+   "cues": [
+    "leaf_tap",
+    "drops_first",
+    "gust_2",
+    "thunder"
+   ]
+  },
+  {
+   "id": "B04",
+   "name": "Too high",
+   "start": 5.5,
+   "end": 7.0,
+   "camera": "open_out",
+   "light": "L3",
+   "sign": "ball",
+   "looks": [
+    "rim-light",
+    "water-ripples",
+    "move-blur"
+   ],
+   "lines": [],
+   "words": [],
+   "cues": [
+    "rain_bed",
+    "step_mud_1",
+    "step_mud_2"
+   ]
+  },
+  {
+   "id": "B05",
+   "name": "The stone",
+   "start": 7.0,
+   "end": 8.5,
+   "camera": "ledge",
+   "light": "L3",
+   "sign": "ball, one blink at 8.40",
+   "looks": [
+    "rock-cracks",
+    "blurry-back"
+   ],
+   "lines": [],
+   "words": [],
+   "cues": [
+    "hand_rock",
+    "rock_crack",
+    "stone_roll",
+    "stone_land"
+   ]
+  },
+  {
+   "id": "B06",
+   "name": "One more step",
+   "start": 8.5,
+   "end": 9.5,
+   "camera": "ledge",
+   "light": "L3",
+   "sign": "ball",
+   "looks": [
+    "dull-shiny",
+    "ground-texture"
+   ],
+   "lines": [
+    "V2"
+   ],
+   "words": [
+    "V2"
+   ],
+   "cues": [
+    "step_mud_3"
+   ]
+  },
+  {
+   "id": "B07",
+   "name": "The crack",
+   "start": 9.5,
+   "end": 10.5,
+   "camera": "ledge",
+   "light": "L3",
+   "sign": "ball",
+   "looks": [
+    "dark-gaps"
+   ],
+   "lines": [],
+   "words": [
+    "V2"
+   ],
+   "cues": [
+    "mud_crack",
+    "mud_sag"
+   ]
+  },
+  {
+   "id": "B08",
+   "name": "Gone",
+   "start": 10.5,
+   "end": 11.5,
+   "camera": "peek",
+   "light": "L3",
+   "sign": "ball",
+   "looks": [
+    "move-blur"
+   ],
+   "lines": [
+    "V3"
+   ],
+   "words": [
+    "V3"
+   ],
+   "cues": [
+    "mud_go",
+    "slide_bed",
+    "hat_whip"
+   ]
+  },
+  {
+   "id": "B09",
+   "name": "The slide",
+   "start": 11.5,
+   "end": 14.0,
+   "camera": "chase",
+   "light": "L3",
+   "sign": "ball",
+   "looks": [
+    "move-blur",
+    "clay-dents"
+   ],
+   "lines": [],
+   "words": [],
+   "cues": [
+    "air_time",
+    "thud"
+   ]
+  },
+  {
+   "id": "B10",
+   "name": "The heap",
+   "start": 14.0,
+   "end": 15.0,
+   "camera": "arrive",
+   "light": "L3",
+   "sign": "ball",
+   "looks": [
+    "move-blur"
+   ],
+   "lines": [],
+   "words": [],
+   "cues": [
+    "heap_burst",
+    "leaves_fall"
+   ]
+  },
+  {
+   "id": "B11",
+   "name": "Still done",
+   "start": 15.0,
+   "end": 16.75,
+   "camera": "arrive",
+   "light": "L3",
+   "sign": "done from 15.25, still from 15.75",
+   "looks": [
+    "blurry-back"
+   ],
+   "lines": [],
+   "words": [
+    "S3",
+    "S4"
+   ],
+   "cues": [
+    "hat_tok",
+    "done_bell_2",
+    "still_pop"
+   ]
+  },
+  {
+   "id": "B12",
+   "name": "The day turns",
+   "start": 16.75,
+   "end": 18.75,
+   "camera": "camp_lock",
+   "light": "L4",
+   "sign": "still, ball from 18.60",
+   "looks": [
+    "low-sun",
+    "soft-shadows",
+    "glowing-fire",
+    "film-colour"
+   ],
+   "lines": [],
+   "words": [
+    "S4"
+   ],
+   "cues": [
+    "day_air",
+    "bag_down",
+    "tinder",
+    "fire_catch",
+    "fire_bed",
+    "evening_bed"
+   ]
+  },
+  {
+   "id": "B13",
+   "name": "In the water",
+   "start": 18.75,
+   "end": 20.0,
+   "camera": "camp_lock",
+   "light": "L5",
+   "sign": "ball",
+   "looks": [
+    "water-ripples",
+    "mirror-water"
+   ],
+   "lines": [],
+   "words": [],
+   "cues": [
+    "water_calm"
+   ]
+  },
+  {
+   "id": "B14",
+   "name": "The mountain",
+   "start": 20.0,
+   "end": 21.75,
+   "camera": "tilt",
+   "light": "L5",
+   "sign": "ball",
+   "looks": [
+    "far-haze",
+    "low-sun"
+   ],
+   "lines": [],
+   "words": [],
+   "cues": [
+    "clouds_open"
+   ]
+  },
+  {
+   "id": "B15",
+   "name": "Again?",
+   "start": 21.75,
+   "end": 22.75,
+   "camera": "wait",
+   "light": "L5",
+   "sign": "ball",
+   "looks": [
+    "glowing-fire"
+   ],
+   "lines": [],
+   "words": [],
+   "cues": [
+    "get_up"
+   ]
+  },
+  {
+   "id": "B16",
+   "name": "Enough",
+   "start": 22.75,
+   "end": 25.0,
+   "camera": "wait",
+   "light": "L5",
+   "sign": "ball",
+   "looks": [
+    "dull-shiny",
+    "glowing-fire"
+   ],
+   "lines": [
+    "V4"
+   ],
+   "words": [
+    "V4"
+   ],
+   "cues": [
+    "sit_back"
+   ]
+  },
+  {
+   "id": "B17",
+   "name": "The days",
+   "start": 25.0,
+   "end": 27.0,
+   "camera": "glide_back",
+   "light": "L6",
+   "sign": "climb",
+   "looks": [
+    "light-through"
+   ],
+   "lines": [],
+   "words": [
+    "V4"
+   ],
+   "cues": [
+    "cup_pole",
+    "climb_notes"
+   ]
+  },
+  {
+   "id": "B18",
+   "name": "Halve",
+   "start": 27.0,
+   "end": 30.0,
+   "camera": "still",
+   "light": "L6",
+   "sign": "mark",
+   "looks": [
+    "film-colour",
+    "glowing-fire"
+   ],
+   "lines": [],
+   "words": [
+    "E1",
+    "E2"
+   ],
+   "cues": [
+    "logo_note"
+   ]
+  }
+ ],
+ "lines": {
+  "V1": {
+   "window": [
+    1.5,
+    3.85
+   ],
+   "en": {
+    "start": 1.5,
+    "say": "Hm. What's behind that hill?",
+    "characters": 28
+   },
+   "id": {
+    "start": 1.5,
+    "say": "Ada apa ya di balik bukit?",
+    "characters": 26
+   }
+  },
+  "V2": {
+   "window": [
+    8.6,
+    9.5
+   ],
+   "en": {
+    "start": 8.6,
+    "say": "One more step.",
+    "characters": 14
+   },
+   "id": {
+    "start": 8.6,
+    "say": "Dikit lagi.",
+    "characters": 11
+   }
+  },
+  "V3": {
+   "window": [
+    10.55,
+    12.9
+   ],
+   "en": {
+    "start": 10.55,
+    "say": "No, no, no, nooo!",
+    "characters": 17
+   },
+   "id": {
+    "start": 10.55,
+    "say": "Eh, eh, eh, eeeh!",
+    "characters": 17
+   }
+  },
+  "V4": {
+   "window": [
+    22.75,
+    25.0
+   ],
+   "en": {
+    "start": 23.3,
+    "say": "That'll do for today.",
+    "characters": 21
+   },
+   "id": {
+    "start": 23.3,
+    "say": "Segini dulu, deh.",
+    "characters": 17
+   }
+  }
+ },
+ "words": [
+  {
+   "id": "S1",
+   "start": 0.0,
+   "end": 1.0,
+   "en": "DAY 1",
+   "bahasa": "HARI 1",
+   "box": [560, 282, 1015, 378],
+   "letter_px": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 1.0,
+   "end": 3.8,
+   "en": "DAY 1 DONE",
+   "bahasa": "HARI 1 BERES",
+   "box": [560, 282, 1015, 378],
+   "letter_px": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "V1",
+   "start": 1.5,
+   "end": 3.85,
+   "en": "What's behind that hill?",
+   "bahasa": "Ada apa ya di balik bukit?",
+   "box": [60, 1575, 1020, 1665],
+   "letter_px": [84, 78]
+  },
+  {
+   "id": "V2",
+   "start": 8.6,
+   "end": 10.05,
+   "en": "One more step.",
+   "bahasa": "Dikit lagi.",
+   "box": [
+    100,
+    288,
+    980,
+    378
+   ],
+   "letter_px": [
+    84,
+    84
+   ]
+  },
+  {
+   "id": "V3",
+   "start": 10.55,
+   "end": 11.5,
+   "en": "No, no,|no, nooo!",
+   "bahasa": "Eh, eh,|eh, eeeh!",
+   "box": [
+    100,
+    288,
+    980,
+    551
+   ],
+   "letter_px": [
+    124,
+    124
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 15.25,
+   "end": 15.75,
+   "en": "DAY 1 DONE",
+   "bahasa": "HARI 1 BERES",
+   "box": [
+    225,
+    300,
+    1010,
+    396
+   ],
+   "letter_px": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 15.75,
+   "end": 18.6,
+   "en": "DAY 1 STILL DONE",
+   "bahasa": "HARI 1 MASIH BERES",
+   "box": [
+    225,
+    300,
+    1010,
+    396
+   ],
+   "letter_px": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "V4",
+   "start": 23.4,
+   "end": 25.6,
+   "en": "That'll do|for today.",
+   "bahasa": "Segini|dulu, deh.",
+   "box": [565, 985, 1050, 1162],
+   "letter_px": [80, 70]
+  },
+  {
+   "id": "E1",
+   "start": 27.35,
+   "end": 30.0,
+   "en": "Hard goals,|cut into days.",
+   "bahasa": "Gunungnya gede,|naiknya dicicil.",
+   "box": [65, 362, 1015, 566],
+   "letter_px": [84, 80]
+  },
+  {
+   "id": "E2",
+   "start": 27.8,
+   "end": 30.0,
+   "en": "learnhalve.com",
+   "bahasa": "learnhalve.com",
+   "box": [65, 600, 1015, 652],
+   "letter_px": [48, 48]
+  }
+ ],
+ "cues": [
+  {
+   "id": "amb_woods",
+   "start": 0.0,
+   "end": 5.5,
+   "seen": "the woods in the morning",
+   "sound": "a few birds, leaves, light air",
+   "source": "stash room/r5_morning_air.wav to start, then a longer CC0 woodland bed (find)"
+  },
+  {
+   "id": "cloth_pull",
+   "start": 0.05,
+   "end": 0.8,
+   "seen": "he pulls the flag aside",
+   "sound": "heavy cloth",
+   "source": "stash cloth-and-body/r_cloth_e.wav"
+  },
+  {
+   "id": "done_bell",
+   "start": 1.0,
+   "end": 1.0,
+   "seen": "the sign fills",
+   "sound": "one small soft bell",
+   "source": "stash ui/r6_text_chime.wav"
+  },
+  {
+   "id": "cloth_flap",
+   "start": 1.1,
+   "end": 1.6,
+   "seen": "the flag falls back behind him",
+   "sound": "two cloth beats",
+   "source": "stash cloth-and-body/r_cloth_d.wav"
+  },
+  {
+   "id": "steps_grass",
+   "start": 1.5,
+   "end": 5.5,
+   "seen": "he walks, a step on every beat",
+   "sound": "soft steps, 120 a minute, cup ticking on the bag",
+   "source": "stash steps/r_steps_exit.wav, cut into single steps"
+  },
+  {
+   "id": "shade_air",
+   "start": 3.0,
+   "end": 3.7,
+   "seen": "the shadow of a cloud slides over him",
+   "sound": "low soft air",
+   "source": "stash air-and-whoosh/r3_door_air.wav"
+  },
+  {
+   "id": "gust_1",
+   "start": 3.7,
+   "end": 4.4,
+   "seen": "leaves cover the picture, loudest at 4.00",
+   "sound": "rising wind with dry leaves",
+   "source": "stash air-and-whoosh/r3_slide_whoosh.wav with paper/r_tinder_slide.wav"
+  },
+  {
+   "id": "leaf_tap",
+   "start": 4.5,
+   "end": 4.5,
+   "seen": "a leaf lands on his hat",
+   "sound": "a very light tap",
+   "source": "stash paper/r3_paper.wav"
+  },
+  {
+   "id": "drops_first",
+   "start": 4.95,
+   "end": 5.3,
+   "seen": "three drops hit the hat",
+   "sound": "three soft taps on felt",
+   "source": "CC0 (find), or stash ui/r3_tap_1.wav pitched up"
+  },
+  {
+   "id": "gust_2",
+   "start": 5.2,
+   "end": 5.9,
+   "seen": "leaves and rain cover the picture, loudest at 5.50",
+   "sound": "harder wind, wetter leaves",
+   "source": "second take of gust_1, never the same file"
+  },
+  {
+   "id": "thunder",
+   "start": 5.3,
+   "end": 7.5,
+   "seen": "the light goes grey",
+   "sound": "near thunder, long tail",
+   "source": "Freesound 574412, CC0 (2d-stash rigs/sound-mix/free-sounds.md)"
+  },
+  {
+   "id": "rain_bed",
+   "start": 5.5,
+   "end": 17.25,
+   "seen": "rain",
+   "sound": "rain in a field, two different minutes left and right",
+   "source": "Freesound 200270, CC0 (same list)"
+  },
+  {
+   "id": "step_mud_1",
+   "start": 6.1,
+   "end": 6.1,
+   "seen": "heavy step",
+   "sound": "wet boot",
+   "source": "Freesound 508179, CC0 (same list)"
+  },
+  {
+   "id": "step_mud_2",
+   "start": 6.9,
+   "end": 6.9,
+   "seen": "heavy step",
+   "sound": "wet boot, other take",
+   "source": "Freesound 376809, CC0 (same list)"
+  },
+  {
+   "id": "hand_rock",
+   "start": 7.0,
+   "end": 7.0,
+   "seen": "his hand meets the rock",
+   "sound": "a palm on stone",
+   "source": "stash stone/r_palm_stone_tap.wav"
+  },
+  {
+   "id": "rock_crack",
+   "start": 7.15,
+   "end": 7.4,
+   "seen": "the corner breaks off",
+   "sound": "one dry crack, small grit",
+   "source": "stash stone/r_carve_close_a.wav with r6_stone_set.wav"
+  },
+  {
+   "id": "stone_roll",
+   "start": 7.45,
+   "end": 8.3,
+   "seen": "the stone jumps down the hill",
+   "sound": "four knocks, each further away",
+   "source": "stash stone/r6_stone_set.wav, four times, duller each time"
+  },
+  {
+   "id": "stone_land",
+   "start": 8.4,
+   "end": 8.4,
+   "seen": "a puff of leaves far below",
+   "sound": "tiny, late, far",
+   "source": "stash paper/r_tinder_slide.wav, filtered"
+  },
+  {
+   "id": "step_mud_3",
+   "start": 9.2,
+   "end": 9.2,
+   "seen": "the last step",
+   "sound": "wet boot, deeper",
+   "source": "Freesound 508179, lower"
+  },
+  {
+   "id": "mud_crack",
+   "start": 9.5,
+   "end": 9.8,
+   "seen": "the ground opens",
+   "sound": "a slow wet tear",
+   "source": "CC0 (find)"
+  },
+  {
+   "id": "mud_sag",
+   "start": 9.7,
+   "end": 9.95,
+   "seen": "the piece drops a hand deep",
+   "sound": "a low soft thump",
+   "source": "code low thump under Freesound 376809"
+  },
+  {
+   "id": "mud_go",
+   "start": 10.5,
+   "end": 10.9,
+   "seen": "the ground leaves",
+   "sound": "a big wet slap, then rumble",
+   "source": "CC0 (find) over a code low thump"
+  },
+  {
+   "id": "slide_bed",
+   "start": 10.6,
+   "end": 14.0,
+   "seen": "he slides",
+   "sound": "mud rushing, the cup rattling",
+   "source": "Freesound 376809 looped, stash ui/r3_clink.wav five times"
+  },
+  {
+   "id": "hat_whip",
+   "start": 11.05,
+   "end": 11.4,
+   "seen": "the wind takes the hat",
+   "sound": "a flick of cloth going up",
+   "source": "stash cloth-and-body/r_cloth_c.wav with air-and-whoosh/r3_air_brush.wav"
+  },
+  {
+   "id": "air_time",
+   "start": 12.06,
+   "end": 12.34,
+   "seen": "a short hop off a lip of mud on the bench",
+   "sound": "the mud stops, only air",
+   "source": "stash air-and-whoosh/r3_air_out.wav; slide_bed out for this moment"
+  },
+  {
+   "id": "thud",
+   "start": 12.34,
+   "end": 12.34,
+   "seen": "he lands on his bag",
+   "sound": "soft and round, nothing hard",
+   "source": "stash wood-and-drill/r5_logo_thud.wav"
+  },
+  {
+   "id": "heap_burst",
+   "start": 14.0,
+   "end": 14.5,
+   "seen": "he goes into the leaves",
+   "sound": "a big dry poof",
+   "source": "stash paper/r_tinder_slide.wav, three layers, over a soft thump"
+  },
+  {
+   "id": "leaves_fall",
+   "start": 14.2,
+   "end": 15.0,
+   "seen": "leaves come down",
+   "sound": "sparse ticks, getting fewer",
+   "source": "stash paper/r3_paper.wav, tiny pieces"
+  },
+  {
+   "id": "hat_tok",
+   "start": 15.0,
+   "end": 15.0,
+   "seen": "the hat lands on the flag pole",
+   "sound": "one wooden tock",
+   "source": "stash ui/r3_tap_2.wav"
+  },
+  {
+   "id": "done_bell_2",
+   "start": 15.25,
+   "end": 15.25,
+   "seen": "the same sign opens again",
+   "sound": "the same bell as at 1.00",
+   "source": "stash ui/r6_text_chime.wav"
+  },
+  {
+   "id": "still_pop",
+   "start": 15.75,
+   "end": 15.75,
+   "seen": "STILL squeezes in",
+   "sound": "a small pop",
+   "source": "stash ui/r3_pop_1.wav"
+  },
+  {
+   "id": "day_air",
+   "start": 16.75,
+   "end": 18.75,
+   "seen": "the light runs to evening",
+   "sound": "birds fade into evening air",
+   "source": "stash room/r5_air_daynight.wav"
+  },
+  {
+   "id": "bag_down",
+   "start": 17.27,
+   "end": 17.27,
+   "seen": "the bag is off",
+   "sound": "leather and cloth",
+   "source": "stash cloth-and-body/r5_hide_squat.wav"
+  },
+  {
+   "id": "tinder",
+   "start": 17.77,
+   "end": 18.05,
+   "seen": "he crouches at the wood",
+   "sound": "dry twigs",
+   "source": "stash paper/r_tinder_slide.wav"
+  },
+  {
+   "id": "fire_catch",
+   "start": 18.05,
+   "end": 18.6,
+   "seen": "the fire catches",
+   "sound": "tinder catching",
+   "source": "stash fire/r5_catch.wav"
+  },
+  {
+   "id": "fire_bed",
+   "start": 18.27,
+   "end": 30.0,
+   "seen": "the fire burns",
+   "sound": "a small fire",
+   "source": "stash fire/r_fire_bed.wav, looped with overlap"
+  },
+  {
+   "id": "evening_bed",
+   "start": 18.5,
+   "end": 30.0,
+   "seen": "evening",
+   "sound": "crickets, very low",
+   "source": "Freesound 175020, CC0 (same list)"
+  },
+  {
+   "id": "water_calm",
+   "start": 18.9,
+   "end": 19.4,
+   "seen": "the rings on the lake die",
+   "sound": "two small laps, then none",
+   "source": "CC0 (find)"
+  },
+  {
+   "id": "clouds_open",
+   "start": 20.0,
+   "end": 21.5,
+   "seen": "the clouds open",
+   "sound": "a deep warm swell",
+   "source": "stash air-and-whoosh/r6_morph_swell.wav"
+  },
+  {
+   "id": "get_up",
+   "start": 21.9,
+   "end": 22.3,
+   "seen": "he starts to get up",
+   "sound": "cloth, a boot on small stones",
+   "source": "stash cloth-and-body/r6_cloth_stretch.wav"
+  },
+  {
+   "id": "sit_back",
+   "start": 22.95,
+   "end": 22.95,
+   "seen": "he drops back down",
+   "sound": "one soft thump",
+   "source": "stash cloth-and-body/r6_pivot.wav"
+  },
+  {
+   "id": "cup_pole",
+   "start": 25.0,
+   "end": 25.0,
+   "seen": "his cup touches the flag pole",
+   "sound": "steel on wood, short and clear",
+   "source": "CC0 enamel mug (find); stash ui/r3_clink.wav until then"
+  },
+  {
+   "id": "climb_notes",
+   "start": 25.25,
+   "end": 26.66,
+   "seen": "the ball passes nine flags",
+   "sound": "nine rising notes in the key of the music",
+   "source": "kalimba, CC0 single notes, tuned in code; or written into the music"
+  },
+  {
+   "id": "logo_note",
+   "start": 27.0,
+   "end": 27.0,
+   "seen": "the ball is the mark",
+   "sound": "the last warm note of the music",
+   "source": "the music, with stash wood-and-drill/r5_logo_thud.wav very low"
+  }
+ ],
+ "music": {
+  "form": "one unbroken piece",
+  "planned_stop": [
+   10.0,
+   10.5
+  ],
+  "dips": [
+   [
+    1.5,
+    3.85
+   ],
+   [
+    8.6,
+    9.5
+   ],
+   [
+    14.5,
+    16.75
+   ],
+   [
+    22.75,
+    25.0
+   ]
+  ],
+  "hits": [
+   1.0,
+   4.0,
+   5.5,
+   10.5,
+   14.0,
+   15.0,
+   20.0,
+   25.0,
+   27.0
+  ]
+ }
+}

@@ -41,3 +41,5 @@ ONLY=130,480 blender -b --factory-startup --python-exit-code 1 -P film.py -- out
 [`rigs/growl-voice/`](../growl-voice/), the unbroken music from [`rigs/music-fit/`](../music-fit/).
 
 Licence: CC BY 4.0
+
+A second clay film engine, for walking: [`rigs/clay-hike/`](../clay-hike/).
