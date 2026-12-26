@@ -309,3 +309,9 @@ Licence: CC BY 4.0
 How to make a short promo film: flow, story, camera, people, sound, review.  
 Path: [`practices/rega-reels.md`](practices/rega-reels.md)  
 Licence: CC BY 4.0
+
+### Story skills
+
+Three Claude skills that check a Reel's opening, its story and its ending.  
+Path: [`practices/story-skills/`](practices/story-skills/)  
+Licence: MIT, based on content-skills by Artem Novitckii

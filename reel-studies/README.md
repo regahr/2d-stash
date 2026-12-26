@@ -16,7 +16,10 @@ flowchart TD
     E -- "no" --> D
     E -- "yes" --> F{"I pick one"}
     F --> F1["Mood, colours and style<br/>(I pick from pictures)"]
-    F1 --> F2["Direction sheet<br/>look, the one moment, wind-up and release,<br/>fast-move frames, where the eye goes, loop, what to avoid"]
+    F1 --> S["Story check<br/>rega-viral-story: opening, every moment,<br/>does the ending pay the opening?"]
+    S --> S1{"My OK on the story"}
+    S1 -- "fix" --> S
+    S1 -- "ok" --> F2["Direction sheet<br/>look, the one moment, wind-up and release,<br/>fast-move frames, where the eye goes, loop, what to avoid"]
     F2 --> F3{"My OK on the direction"}
     F3 -- "fix" --> F2
     F3 -- "ok" --> G["Rough moving sketch<br/>(drawn in code, renders in seconds)"]
@@ -36,6 +39,7 @@ flowchart TD
 
 Rules the flow never skips:
 - No building before I like the story. A rough moving sketch comes before any finished picture.
+- No direction sheet before the story passed [the story check](../practices/story-skills/README.md) and I OK it.
 - No sketch before the direction sheet is written and I OK it. Same idea, directed beats described.
 - Nothing paid (voices, music) without the cost told first and my yes.
 - Nothing goes out without my yes on the film, the cover and the caption.

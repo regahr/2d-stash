@@ -30,6 +30,7 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 | `rigs/growl-voice/` | Animal characters: a real voice with a funny growl before and under the words. No voices included. |
 | `previews/` | Preview pictures for the catalogue. |
 | `practices/rega-reels.md` | The playbook: the build flow, story rules, camera and motion, how drawn people must move and hold things, music, and the review loop. Written from what went right and wrong on a real run. |
+| `practices/story-skills/` | Three Claude skills that check a Reel's opening, its story, and if the ending pays the opening. Based on Artem Novitckii's content-skills (MIT). |
 | `reel-studies/plans/` | Whole plans of films, with what was right and wrong in them. |
 | `reel-studies/plans/bank/` | Reel stories that are planned and not built yet. |
 | `reel-studies/` | What I learned making Halve Reels: a diagram of the build flow, one study per Reel I learned from, and research on our own Reels' numbers. Each lesson ends as a rule in the playbook. |
@@ -48,5 +49,8 @@ in `LICENSE`. Credit: "regahr, 2d-stash" with a link to this repo.
 The Halve name and logo are not covered by this licence, and neither is `looks/halve/door-fold/`, which is built from
 the logo. They are included only so the looks are complete; all rights reserved.
 
-No music, fonts or third-party code are included. The films these sprites come from used "Small Steps" by Lee Rosevere
+`practices/story-skills/` is based on [content-skills](https://github.com/artemnovitckii/content-skills) by Artem Novitckii and
+stays under the MIT licence in its folders.
+
+No music, fonts or other third-party code are included. The films these sprites come from used "Small Steps" by Lee Rosevere
 (CC BY 4.0, Free Music Archive), the Geist font (SIL OFL), GSAP and three.js, each under its own licence.

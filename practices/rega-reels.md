@@ -318,6 +318,12 @@ Instagram and Facebook, not even a wide recut: it gets its own film and its own 
 
 Update: LinkedIn is now for technical posts only. Reels stay on Instagram and Facebook.
 
+## Story check before the direction sheet
+
+After the mood, colours and style are picked, write the story with [`rega-viral-story`](story-skills/rega-viral-story/SKILL.md).
+It checks the opening, then every moment after it, then if the ending pays what the opening promised. Rega picks the story.
+The direction sheet comes after and never changes it. Not proven on viewers yet: note after each Reel if it helped.
+
 ## Direction sheet before the sketch
 
 Same idea, same AI: a directed film beats a described one. After the mood, colours and style are picked, write a
