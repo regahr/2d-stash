@@ -107,7 +107,10 @@ Where the film answers it:
 
 4. Give one pick and why, in one or two plain sentences.
 
-This skill writes no captions. Cover words: [the playbook](../../rega-reels.md), "Voice and hook".
+Captions of a Reel use this skill too. Give three: one by `rega-viral` (the first line does the
+stopping, before "more": A against B, the viewer sees themselves, no banned opener), one by `rega-story` (small beats with but and
+therefore), one by `rega-viral-story` (the first line makes a promise and the caption keeps it).
+Cover words: [the playbook](../../rega-reels.md), "Voice and hook".
 
 ## Mode 2: Check
 
