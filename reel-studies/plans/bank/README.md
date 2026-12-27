@@ -19,6 +19,11 @@ story, not the look.
 | Look | Good for |
 |---|---|
 | [Loud comic](look-loud-comic.md) | a joke that hits at once |
+| [ID photo, then photo booth](look-foto-ktp.md) | a photo or a first impression, played for a laugh |
+| [Photocopy, then highlighter](look-fotokopi.md) | campus, exams, forms |
+| [Scared, then warm](look-scared-then-warm.md) | a fear that is bigger in the head than in the room (used once) |
+
+The stills all use [the same test scene](look-test-scene.md).
 
 ## What the radar showed
 
