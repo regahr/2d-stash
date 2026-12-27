@@ -1,0 +1,4 @@
+[
+ {"picture": "../../worlds/es-teh-cart/shade.svg", "line": "H-3. Still fine.", "box": "top", "out": "out/cover-1.jpg"},
+ {"picture": "../../worlds/es-teh-cart/shade.svg", "line": "Just buying iced tea", "box": "bottom", "shift": -170, "out": "out/cover-2.jpg"}
+]

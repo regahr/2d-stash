@@ -72,6 +72,14 @@ Lake shore, golden woods, a log over a gap, a storm ridge, a lantern path and a 
 Path: [`worlds/autumn-mountain/`](worlds/autumn-mountain/)  
 Licence: CC BY 4.0
 
+### The ice tea cart
+
+<a href="worlds/es-teh-cart/"><img src="worlds/es-teh-cart/preview.png" width="720" alt="The ice tea cart"></a>
+
+A hot street that turns into cool shade when an umbrella cart rolls in.  
+Path: [`worlds/es-teh-cart/`](worlds/es-teh-cart/)  
+Licence: CC BY 4.0
+
 ## Models
 
 3D characters and props as GLB files.
@@ -178,6 +186,14 @@ Some are pale or dark on a clear ground (smoke, night layers); open the file if 
 
 18 poses and six other drawings, made by the painted-2d rig.  
 Path: [`sprites/squire/`](sprites/squire/)  
+Licence: CC BY 4.0
+
+### The ice tea film: a student and an iced tea seller
+
+<a href="sprites/es-teh/"><img src="previews/es-teh.png" width="720" alt="The ice tea sprites"></a>
+
+41 sprites: two people in their moods and arm poses, thesis, day notes, word boards, ice, pick, glasses, speech bubbles. SVG with named groups and PNG previews.  
+Path: [`sprites/es-teh/`](sprites/es-teh/) (see the [pivots](sprites/es-teh/README.md))  
 Licence: CC BY 4.0
 
 ## Looks
@@ -322,6 +338,36 @@ Licence: CC BY 4.0
 
 A walking film from code in Blender: planted boots, slide, get-up, hat, lanterns, rain, glow, words per language.  
 Path: [`rigs/clay-hike/`](rigs/clay-hike/)  
+Licence: CC BY 4.0
+
+### Word boards
+
+<a href="rigs/word-boards/"><img src="rigs/word-boards/preview.jpg" width="720" alt="Word boards"></a>
+
+Words leave a mouth, grow, land as boards on a head, the hair goes flat, a knock breaks one.  
+Path: [`rigs/word-boards/`](rigs/word-boards/)  
+Licence: CC BY 4.0
+
+### Voice fit
+
+Fits a finished animation to new voices with one time map, and cuts takes at quiet points. The example makes its own beeps.  
+Path: [`rigs/voice-fit/`](rigs/voice-fit/)  
+Licence: CC BY 4.0
+
+### Voice picker
+
+<a href="rigs/voice-picker/"><img src="rigs/voice-picker/preview.png" width="720" alt="Voice picker"></a>
+
+Takes side by side on one page, with one button to hear them together with the music. The example uses plain tones.  
+Path: [`rigs/voice-picker/`](rigs/voice-picker/)  
+Licence: CC BY 4.0
+
+### Film cover
+
+<a href="rigs/film-cover/"><img src="rigs/film-cover/preview.jpg" width="720" alt="Film cover"></a>
+
+One picture and one line as a cover, inside the profile grid crop.  
+Path: [`rigs/film-cover/`](rigs/film-cover/)  
 Licence: CC BY 4.0
 
 ## Practices

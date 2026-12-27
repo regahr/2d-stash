@@ -92,6 +92,7 @@ Rules the flow never skips:
 | [The hike](plans/the-hike.md) | One joke that needs no word, the film as built second by second, and what had to be drawn again |
 | [The squire](plans/the-squire.md) | One idea that carries the film, scene changes that go on, and what the plan had wrong |
 | [We'll call you](plans/the-dino-park.md) | One joke told three times and turned around, a table of what could look fake, and what the plan had wrong |
+| [The ice tea](plans/the-ice-tea.md) | A title too big to say, drawn as ice too big for a glass: beats, lines, sound, what went wrong, and two review prompts to fill in |
 | [Plan bank](plans/bank/README.md) | Three stories that are planned and not built yet, and what the radar showed |
 
 ## How a study is written
