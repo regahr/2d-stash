@@ -80,6 +80,14 @@ A hot street that turns into cool shade when an umbrella cart rolls in.
 Path: [`worlds/es-teh-cart/`](worlds/es-teh-cart/)  
 Licence: CC BY 4.0
 
+### The braid bathroom and the school photo
+
+<a href="worlds/picture-day-bathroom/"><img src="worlds/picture-day-bathroom/preview.png" width="720" alt="The bathroom on three days and the school photo"></a>
+
+A tiled bathroom with a counter on three days, from hot red to calm blue, and a school photo backdrop.  
+Path: [`worlds/picture-day-bathroom/`](worlds/picture-day-bathroom/)  
+Licence: CC BY 4.0
+
 ## Models
 
 3D characters and props as GLB files.
@@ -194,6 +202,14 @@ Licence: CC BY 4.0
 
 41 sprites: two people in their moods and arm poses, thesis, day notes, word boards, ice, pick, glasses, speech bubbles. SVG with named groups and PNG previews.  
 Path: [`sprites/es-teh/`](sprites/es-teh/) (see the [pivots](sprites/es-teh/README.md))  
+Licence: CC BY 4.0
+
+### The braid film: a dad, his daughter, her hair
+
+<a href="sprites/picture-day/"><img src="previews/picture-day.png" width="720" alt="The braid film sprites"></a>
+
+35 sprites: a bearded dad in three poses, his daughter with her hair in every state, braids, strings, a dog with a braid, bathroom things, a school photo print. SVG with named groups and PNG previews.  
+Path: [`sprites/picture-day/`](sprites/picture-day/) (see the [pivots](sprites/picture-day/README.md))  
 Licence: CC BY 4.0
 
 ## Looks
@@ -368,6 +384,14 @@ Licence: CC BY 4.0
 
 One picture and one line as a cover, inside the profile grid crop.  
 Path: [`rigs/film-cover/`](rigs/film-cover/)  
+Licence: CC BY 4.0
+
+### Photo flash
+
+<a href="rigs/photo-flash/"><img src="rigs/photo-flash/preview.png" width="720" alt="A print lands with a camera flash"></a>
+
+A photo lands with a camera flash, holds still, and a second print can drop on top.  
+Path: [`rigs/photo-flash/`](rigs/photo-flash/)  
 Licence: CC BY 4.0
 
 ## Practices
