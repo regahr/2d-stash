@@ -428,3 +428,19 @@ Two films are few, so treat these as good bets, not proof. I picked all five.
   Freeze's 26 seconds: it held people best.
 - **Keep my ear and voice.** I cut what feels forced, write the punchline and speak the line that sounds wrong.
 - **Still unsolved:** people enjoy the film and leave. Halve inside the story did not bring followers.
+
+## 19. Lessons from the ice tea film (2026-12-27)
+
+No viewer numbers yet: they come after it is live.
+
+- **No American joke in Bahasa words**. Pick one
+  real thing people here say or do, not pieces of several ideas.
+- **Say it the easy way.** I took the plain wording from the review over my own line. Put every line through the review's naturalness list before the picture is final.
+- **A thought floating over a head is only for the viewer**. Nobody in the film looks at it or reacts to it.
+- **Follow all the written notes, copy nothing extra**. A note left out on purpose is named, with the reason, before I ask.
+- **Let the review hear the first voices.** Our first Gemini prompt told it to skip the voices, so the voices were made, fitted and
+  then partly made again. Ask it for acting directions per line before spending credits.
+- **Quote the price of the exact text, directions included.** The acting directions are charged too: told 920, paid about 1,414.
+- **Voices by ear, one page:** old next to new, one press to hear the talk with the music. I could pick every time without a question.
+- **New voices make a film longer.** Natural pace plus laugh pauses took this one from 41 to 47 seconds. Plan the length after the voices.
+- **Free sound search has a small daily limit** (about 10 new searches on 2026-12-27). Search for the real sounds early, not on the last day.
