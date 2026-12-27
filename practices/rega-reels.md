@@ -413,3 +413,18 @@ From an outside review, each note compared with our own pictures.
   both back after scheduling. Drawn pictures alone don't need it.
 - **How to read a review like this:** put every note next to the real pictures first. Three notes were wrong (one named a sign
   that was a grey stone), but a wrong note can still show what confuses a viewer.
+
+## 18. What "Tanya senior" and "Freeze" have in common (2026-12-27)
+
+Two films are few, so treat these as good bets, not proof. I picked all five.
+
+- **Start from a sentence people have already heard,** in a Reel that already won. Retell it our way. "Mau nanya, Kak" did
+  this with a "masa gini aja ga bisa" Reel, and it's the only film of ours that people sent around.
+- **One small embarrassing moment.** A clear, worried face in the first second, and words that name the moment. The weak films
+  opened on a phone, a logo, people's backs or a figure without a face.
+- **Be kind to the person in trouble.** Before building, ask: who would I send this to, and what would it say about them?
+  "This is us" gets sent. "You lie on your CV" gets a laugh and stays there.
+- **Open like Freeze, end like Mau nanya, Kak.** Somebody talks right away, help comes early, the end is warm. Keep it near
+  Freeze's 26 seconds: it held people best.
+- **Keep my ear and voice.** I cut what feels forced, write the punchline and speak the line that sounds wrong.
+- **Still unsolved:** people enjoy the film and leave. Halve inside the story did not bring followers.
