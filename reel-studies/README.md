@@ -94,6 +94,7 @@ Rules the flow never skips:
 | [We'll call you](plans/the-dino-park.md) | One joke told three times and turned around, a table of what could look fake, and what the plan had wrong |
 | [The ice tea](plans/the-ice-tea.md) | A title too big to say, drawn as ice too big for a glass: beats, lines, sound, what went wrong, and two review prompts to fill in |
 | [Picture Day](plans/picture-day.md) | A dad learns to braid before the school photo: beats, lines, timing, sound plan, caption, and the two looks that were rejected first |
+| [The angkot](plans/the-angkot.md) | A soft voice as clay words that a rooster eats: beats, lines, sound, and why the film had to be finished twice |
 | [Plan bank](plans/bank/README.md) | Three stories that are planned and not built yet, and what the radar showed |
 
 ## How a study is written

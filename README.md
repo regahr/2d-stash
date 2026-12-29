@@ -19,13 +19,16 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 **Want a parent and a child, three days and a school photo?** Start with [`sprites/picture-day/`](sprites/picture-day/), then read
 [the plan of Picture Day](reel-studies/plans/picture-day.md).
 
+**Want a talking comedy in one small place, where a rooster eats the words?** Start with [`rigs/clay-angkot/`](rigs/clay-angkot/).
+
 <a href="rigs/clay-hike/"><img src="rigs/clay-hike/preview.jpg" width="540" alt="six scenes of the hiking film"></a>
 
 | Folder | What it holds |
 |---|---|
-| `worlds/` | The places our films happen in, without the people: the pool, the cave land, the night room, the call room, the castle field, three memories, the HR park, the autumn mountain, the ice tea cart, the braid bathroom. Each with its light, colours and how to make it again. |
+| `worlds/` | The places our films happen in, without the people: the pool, the cave land, the night room, the call room, the castle field, three memories, the HR park, the autumn mountain, the ice tea cart, the braid bathroom, the angkot. Each with its light, colours and how to make it again. |
 | `models/hr-park/` | 3D characters and props as GLB: a T-rex and a long-neck with real skeletons, a raptor, a hatchling, three visitors, a cart. |
 | `models/hiking/` | A hiker in named parts, his hat, bag, mug, a snail, the trail lantern (model by Rega), a campfire, a log bridge, trees and rocks, as GLB. |
+| `models/angkot/` | A student, an old man, a driver and a rooster in named parts, their bag and backpack, the minibus cabin, a road sign, a tree and a house, as GLB. |
 | `sprites/caveman/` | 45 sprites from the Halve caveman film: Pebble in each pose, old Ula, two friends, the cave, sky and land, the bow drill, ember, smoke, flame, wall marks and rocks. `svg/` keeps each figure's joints as named groups, so it can be animated again; `png/` holds previews; `sheet.html` shows them all; `README.md` lists the pivots. |
 | `sprites/catch-me/` | 42 sprites from the Halve film "Catch me": a dad learning to swim, his strict daughter, the float with its stars, a duck, swimmers and the pool at four times of day. Posed by numbers in Python, so every frame can be drawn alone. |
 | `sprites/es-teh/` | 41 sprites from the ice tea film: a student and an iced tea seller in their moods and arm poses, his thesis, day notes, word boards, ice, ice pick, glasses and speech bubbles. |
@@ -39,6 +42,7 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 | `rigs/painted-2d/` | A whole film engine: people, weather, light, one camera with real depth, slow motion, scene changes, and an 11-second example. |
 | `rigs/clay-film/` | A whole 3D film from code in Blender: one timetable for picture, words and sound, automatic checks, GLB export, and a cloud render with a money cap. |
 | `rigs/clay-hike/` | A walking film engine in Blender: planted boots on slopes, a slide, getting up, a hat with its own life, lanterns that shrink with distance, rain, glow and words per language, with five checks. |
+| `rigs/clay-angkot/` | A talking film engine in Blender: faces, batik, a rooster, words as clay objects that fall and get eaten, a looping street, and checks. No voices or fonts included. |
 | `rigs/music-fit/` | Puts music on a film's clock: beats that speed up and still land, bars joined without a gap, or one unbroken piece with a planned silence. |
 | `rigs/sound-mix/` | One sound track from a plain list of sounds and times, and a list of free sounds that worked. No sounds included. |
 | `rigs/growl-voice/` | Animal characters: a real voice with a funny growl before and under the words. No voices included. |

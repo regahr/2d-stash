@@ -88,6 +88,14 @@ A tiled bathroom with a counter on three days, from hot red to calm blue, and a 
 Path: [`worlds/picture-day-bathroom/`](worlds/picture-day-bathroom/)  
 Licence: CC BY 4.0
 
+### The angkot
+
+<a href="worlds/angkot/"><img src="worlds/angkot/preview.jpg" width="360" alt="The inside of an angkot"></a>
+
+The inside of an Indonesian minibus with the street looping behind it, warm and teal, in 3D.  
+Path: [`worlds/angkot/`](worlds/angkot/)  
+Licence: CC BY 4.0
+
 ## Models
 
 3D characters and props as GLB files.
@@ -106,6 +114,14 @@ Licence: CC BY 4.0
 
 A hiker in named parts, hat, backpack, mug, snail, trail lantern (model by Rega), campfire, log bridge, ledge, rock, tree, bush.  
 Path: [`models/hiking/`](models/hiking/)  
+Licence: CC BY 4.0
+
+### The angkot cast
+
+<a href="models/angkot/"><img src="models/angkot/preview.jpg" width="720" alt="The angkot cast and props"></a>
+
+A student, an old man with a peci and batik, a driver, a rooster and his striped bag, the backpack, seat, hand ring, the whole cabin, a road sign, a tree, a house.  
+Path: [`models/angkot/`](models/angkot/)  
 Licence: CC BY 4.0
 
 ## Sprites
@@ -354,6 +370,14 @@ Licence: CC BY 4.0
 
 A walking film from code in Blender: planted boots, slide, get-up, hat, lanterns, rain, glow, words per language.  
 Path: [`rigs/clay-hike/`](rigs/clay-hike/)  
+Licence: CC BY 4.0
+
+### Clay angkot
+
+<a href="rigs/clay-angkot/"><img src="rigs/clay-angkot/preview.jpg" width="720" alt="Clay angkot"></a>
+
+A talking film in one minibus, from code in Blender: faces, a rooster, words as clay objects that get eaten, a looping street, checks.  
+Path: [`rigs/clay-angkot/`](rigs/clay-angkot/)  
 Licence: CC BY 4.0
 
 ### Word boards

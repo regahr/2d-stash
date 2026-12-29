@@ -444,3 +444,20 @@ No viewer numbers yet: they come after it is live.
 - **Voices by ear, one page:** old next to new, one press to hear the talk with the music. I could pick every time without a question.
 - **New voices make a film longer.** Natural pace plus laugh pauses took this one from 41 to 47 seconds. Plan the length after the voices.
 - **Free sound search has a small daily limit** (about 10 new searches on 2026-12-27). Search for the real sounds early, not on the last day.
+
+## 20. Lessons from the angkot film (2026-12-29)
+
+No viewer numbers yet: they come after it is live. I had this film made twice.
+
+- **"You choose" hands over the pick, never the step.** The builder read "I don't need to interfere" as leave to skip the moments where I see mood, look, hands, sketch and still. The film came out far from my saved looks and was finished a second time.
+- **Put one finished still next to the saved looks before the full render.** Tick each look by name, colour grading too. Our looks were in the plan and got lost on the way to the build, and nobody compared.
+- **The joke is a choice at the start.** A film without one is tested on whether the feeling lands, not on whether somebody smiled.
+- **Hands before the film.** Draw a ControlNet guide from our own pose, compare, then look at every hand close up. The open palm was wrong in the finished film, so all three days had to be rendered again.
+- **The first line is tested inside the real mix.** The softest take was picked by its numbers. It was too slow and hard to hear. Cut a few takes, put each into the mix, and let speech-to-text read the first seconds. The startled, quick take was the clearest.
+- **Colour grading is a step of its own after the render.** It costs no new render, so there is never a reason to leave it out.
+- **Put the same person from every scene side by side.** The old man's skin is brown on two days and almost pink on the other two, because of the light. It was seen only in the finished film, and I took the film as it was.
+- **Mark an invented situation as invented.** Nothing in our files proved that people are shy to call out their stop. Start from a real Reel or sentence with a link, or say that it is a guess.
+- **Say what is weak in the same message as the film.** The first version went out without a word about the skipped steps.
+- **A render on rented machines stops when the window that started it closes.** Pictures already drawn are safe. Write the command that goes on into the handoff before starting. After that, going on took one command.
+- **Let the graphics card also clean the noise.** In Blender: `cycles.denoising_use_gpu = True`. One picture took about 3 seconds in place of 13.5.
+
