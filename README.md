@@ -19,6 +19,8 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 **Want a parent and a child, three days and a school photo?** Start with [`sprites/picture-day/`](sprites/picture-day/), then read
 [the plan of Picture Day](reel-studies/plans/picture-day.md).
 
+**Want to show an app, with its real screens?** Start with [`rigs/app-demo/`](rigs/app-demo/), then read [the plan of the tutor film](reel-studies/plans/the-tutor.md).
+
 **Want a talking comedy in one small place, where a rooster eats the words?** Start with [`rigs/clay-angkot/`](rigs/clay-angkot/).
 
 <a href="rigs/clay-hike/"><img src="rigs/clay-hike/preview.jpg" width="540" alt="six scenes of the hiking film"></a>
@@ -43,6 +45,7 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 | `rigs/clay-film/` | A whole 3D film from code in Blender: one timetable for picture, words and sound, automatic checks, GLB export, and a cloud render with a money cap. |
 | `rigs/clay-hike/` | A walking film engine in Blender: planted boots on slopes, a slide, getting up, a hat with its own life, lanterns that shrink with distance, rain, glow and words per language, with five checks. |
 | `rigs/clay-angkot/` | A talking film engine in Blender: faces, batik, a rooster, words as clay objects that fall and get eaten, a looping street, and checks. No voices or fonts included. |
+| `rigs/app-demo/` | A wide product film from true screenshots: a model scene with a travelling camera, the brief for several workers at once, and scripts that cut a song to the film. No screenshots, logo, song or voices included. |
 | `rigs/music-fit/` | Puts music on a film's clock: beats that speed up and still land, bars joined without a gap, or one unbroken piece with a planned silence. |
 | `rigs/sound-mix/` | One sound track from a plain list of sounds and times, and a list of free sounds that worked. No sounds included. |
 | `rigs/growl-voice/` | Animal characters: a real voice with a funny growl before and under the words. No voices included. |
