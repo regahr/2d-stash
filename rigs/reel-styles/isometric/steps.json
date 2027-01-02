@@ -1,0 +1,22 @@
+{
+ "name": "Tiny cut-open room",
+ "say": "A little dollhouse room seen from above, good for showing a place.",
+ "steps": [
+  {
+   "title": "Draw the empty room",
+   "line": "Thin lines on a floor grid."
+  },
+  {
+   "title": "Build it in grey",
+   "line": "Solid blocks and simple figures."
+  },
+  {
+   "title": "Paint every side",
+   "line": "Each face gets its own colour."
+  },
+  {
+   "title": "Let the light in",
+   "line": "Soft shadows, sun patch and backdrop."
+  }
+ ]
+}

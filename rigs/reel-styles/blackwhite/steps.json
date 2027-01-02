@@ -1,0 +1,59 @@
+{
+ "name": "Black and white shapes",
+ "say": "Pure black and white with no lines and no grey; good for sport, speed and one strong idea.",
+ "like": [
+  509
+ ],
+ "steps": [
+  {
+   "title": "Cut black shapes",
+   "line": "Only solid black on white.",
+   "what": "The man, cat, desk and cup are cut as flat black shapes.",
+   "why": "A strong outline tells what each thing is.",
+   "right": "Each outline is simple and sharp."
+  },
+  {
+   "title": "Cut white holes",
+   "line": "Faces appear as holes in the black.",
+   "what": "Eyes, mouth, brows and stripes are cut out in white, with thin gaps where shapes meet.",
+   "why": "The gaps keep one black shape apart from another.",
+   "right": "Eyes and mouth alone show the feeling."
+  },
+  {
+   "title": "Throw the coffee",
+   "line": "One wide splash and a few drops.",
+   "what": "The coffee stands up out of the cup as one solid shape, with round drops above it.",
+   "why": "A big simple splash is read in an instant.",
+   "right": "As wide as the cup, with bumps of different height. A thin curl read as a hook."
+  },
+  {
+   "title": "Swap across a line",
+   "line": "Past the line, black turns white.",
+   "what": "A slanted line splits the picture. On one side black and white are swapped.",
+   "why": "The swap makes a flat picture bold.",
+   "right": "Faces stay readable where the line crosses them."
+  },
+  {
+   "title": "Swing the line",
+   "line": "The spill throws the line across.",
+   "what": "When the cup tips, the line swings over and rocks back to rest.",
+   "why": "The whole picture reacts to the accident.",
+   "right": "The line swings fast, then settles.",
+   "at": 2.3,
+   "pics": [
+    {
+     "file": "step-5a.png",
+     "say": "Before the spill"
+    },
+    {
+     "file": "step-5b.png",
+     "say": "Line thrown over"
+    },
+    {
+     "file": "step-5.png",
+     "say": "The finished picture"
+    }
+   ]
+  }
+ ]
+}

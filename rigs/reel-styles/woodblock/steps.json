@@ -1,0 +1,69 @@
+{
+ "name": "Old Japanese print",
+ "say": "Dark brush outlines, soft fades and paper grain, for journeys, rain and calm stories.",
+ "like": [
+  305
+ ],
+ "steps": [
+  {
+   "title": "Cut the black lines",
+   "line": "Brush lines that swell and thin",
+   "what": "Every shape gets one outline that is thicker in some places and thinner in others, as if a brush drew it.",
+   "why": "The changing line makes flat shapes feel round and alive.",
+   "right": "The face uses very fine lines and the big things use heavy ones."
+  },
+  {
+   "title": "Lay flat colours",
+   "line": "Indigo, red and a few others",
+   "what": "Each area is filled with one flat colour.",
+   "why": "A small set of colours keeps the picture calm and easy to read.",
+   "right": "There is no shading at all yet."
+  },
+  {
+   "title": "Wipe soft fades",
+   "line": "Dark sky melts into pale paper",
+   "what": "The sky, the window, the floor and the desk get a smooth change from one colour to another.",
+   "why": "The fades give depth without any shadows.",
+   "right": "The top of the sky is deepest and melts down into a pale wall."
+  },
+  {
+   "title": "Add small patterns",
+   "line": "Waves on wall, flowers on shirt",
+   "what": "Rows of half circles are laid on the wall band and the cup, and round flower marks on the shirt.",
+   "why": "The patterns set the place and time of the style.",
+   "right": "The patterns sit only on a few things, so the faces stay quiet."
+  },
+  {
+   "title": "Print black on top",
+   "line": "The lines go over the colour",
+   "what": "The black outlines are printed last, a tiny bit off from the colours.",
+   "why": "The small miss looks like printing by hand.",
+   "right": "A thin edge of colour peeks out beside some lines."
+  },
+  {
+   "title": "Curl the wave",
+   "line": "Held poses while the wave curls",
+   "what": "The picture holds each pose, and the spilled coffee rises and curls over like a wave in a few stages.",
+   "why": "The slow curl lets the eye enjoy the shape of the spill.",
+   "right": "The wave starts small at the cup and ends with white claws at its tip.",
+   "pics": [
+    {
+     "file": "step-6a.png",
+     "say": "The wave rises"
+    },
+    {
+     "file": "step-6b.png",
+     "say": "The wave curls over"
+    }
+   ],
+   "at": 2.4
+  },
+  {
+   "title": "Press onto paper",
+   "line": "Paper threads and wood in sky",
+   "what": "Paper texture goes over everything, and the grain of the wooden block shows in the sky.",
+   "why": "It turns a clean drawing into an old print.",
+   "right": "The grain shows only in the sky. At first it was also on the laptop and looked like shine on glass."
+  }
+ ]
+}

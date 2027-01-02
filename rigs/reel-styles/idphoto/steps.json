@@ -1,0 +1,22 @@
+{
+ "name": "Glossy ID photo, then booth strip",
+ "say": "Smooth studio print on a flat blue wall, good for first impressions and friend stories.",
+ "steps": [
+  {
+   "title": "Cut the flat shapes",
+   "line": "Plain colour shapes on a blue wall."
+  },
+  {
+   "title": "Airbrush the roundness",
+   "line": "Soft light and dark make smooth faces."
+  },
+  {
+   "title": "Add the studio light",
+   "line": "Sharp shadow on the wall, shiny eyes."
+  },
+  {
+   "title": "Flash and print it",
+   "line": "White border and a photo booth strip."
+  }
+ ]
+}

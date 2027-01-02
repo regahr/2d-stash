@@ -1,0 +1,22 @@
+{
+ "name": "Big-head web comic",
+ "say": "Huge head, tiny body, plain grey room; good for quick everyday jokes.",
+ "steps": [
+  {
+   "title": "Block the big shapes",
+   "line": "Huge head, small body, one cat"
+  },
+  {
+   "title": "Lay flat colour",
+   "line": "Few colours, nothing shaded"
+  },
+  {
+   "title": "Draw lines and faces",
+   "line": "Thin black lines carry the joke"
+  },
+  {
+   "title": "Blur the room",
+   "line": "Soft grey room, figures stand out"
+  }
+ ]
+}

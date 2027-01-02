@@ -1,0 +1,22 @@
+{
+ "name": "Marker drawing",
+ "say": "Looks hand drawn under a warm lamp, good for cosy personal stories.",
+ "steps": [
+  {
+   "title": "Draw the pen lines",
+   "line": "Thick, slightly shaky lines on plain paper."
+  },
+  {
+   "title": "Colour it in",
+   "line": "Flat colour goes inside every line."
+  },
+  {
+   "title": "Shade the shapes",
+   "line": "Soft shadows and golden edges make them round."
+  },
+  {
+   "title": "Switch on the lamp",
+   "line": "Warm light, dust and dark corners."
+  }
+ ]
+}

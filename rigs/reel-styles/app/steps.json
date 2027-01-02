@@ -1,0 +1,22 @@
+{
+ "name": "App screens on a phone",
+ "say": "Shows a real-looking app on a phone, good for showing how a product works.",
+ "steps": [
+  {
+   "title": "Start an empty screen",
+   "line": "A flat chat screen with nothing said yet."
+  },
+  {
+   "title": "Fill it, add phone",
+   "line": "Messages and a picture appear, inside a phone."
+  },
+  {
+   "title": "Go close and tap",
+   "line": "The camera moves in as Send is pressed."
+  },
+  {
+   "title": "Add the light",
+   "line": "Dark room, soft glow and a slight tilt."
+  }
+ ]
+}

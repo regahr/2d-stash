@@ -1,0 +1,22 @@
+{
+ "name": "Cartoon in a real place",
+ "say": "Cartoon characters in a soft real-looking room, good for brand mascots.",
+ "steps": [
+  {
+   "title": "Ink the characters",
+   "line": "Thick outlines on plain white."
+  },
+  {
+   "title": "Fill flat colour",
+   "line": "Simple colours, no shading yet."
+  },
+  {
+   "title": "Add the real room",
+   "line": "Blurred window, shelves and wooden desk."
+  },
+  {
+   "title": "Match the light",
+   "line": "Window shine and shadows seat them."
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "note": "the row Rega rejected: n to own body, wrist arm+25, same arm coordinates; sizes from the dad rows",
+ "rows": [
+  {
+   "name": "dad-door-right@dad-door",
+   "pose": "dad-door",
+   "hold": "dad-door-right",
+   "who": "dad",
+   "hand": "right",
+   "shoulder": [
+    -228,
+    -1190
+   ],
+   "elbow": [
+    -322,
+    -905
+   ],
+   "wrist": [
+    -352,
+    -640
+   ],
+   "f": -173.5,
+   "n": "to own thigh",
+   "draw": "hang",
+   "why": null
+  },
+  {
+   "name": "dad-door-left@dad-door",
+   "pose": "dad-door",
+   "hold": "dad-door-left",
+   "who": "dad",
+   "hand": "left",
+   "shoulder": [
+    228,
+    -1190
+   ],
+   "elbow": [
+    322,
+    -905
+   ],
+   "wrist": [
+    352,
+    -640
+   ],
+   "f": 173.5,
+   "n": "to own thigh",
+   "draw": "hang",
+   "why": null
+  },
+  {
+   "name": "dad-fork-down@dad-fork-down",
+   "pose": "dad-fork-down",
+   "hold": "dad-fork-down",
+   "who": "dad",
+   "hand": "right",
+   "shoulder": [
+    -228,
+    -1190
+   ],
+   "elbow": [
+    -328,
+    -954
+   ],
+   "wrist": [
+    -180,
+    -944
+   ],
+   "f": 107.9,
+   "n": "down",
+   "draw": "table",
+   "why": null
+  },
+  {
+   "name": "dad-rest@dad-fork-down",
+   "pose": "dad-fork-down",
+   "hold": "dad-rest",
+   "who": "dad",
+   "hand": "left",
+   "shoulder": [
+    228,
+    -1190
+   ],
+   "elbow": [
+    365,
+    -952
+   ],
+   "wrist": [
+    232,
+    -884
+   ],
+   "f": -104.1,
+   "n": "down",
+   "draw": "table",
+   "why": null
+  },
+  {
+   "name": "dad-glasses@dad-glasses",
+   "pose": "dad-glasses",
+   "hold": "dad-glasses",
+   "who": "dad",
+   "hand": "right",
+   "shoulder": [
+    -228,
+    -1190
+   ],
+   "elbow": [
+    -365,
+    -956
+   ],
+   "wrist": [
+    -182,
+    -1012
+   ],
+   "f": 66.0,
+   "n": "to own body",
+   "draw": "pinchback",
+   "why": null
+  },
+  {
+   "name": "dad-rest@dad-glasses",
+   "pose": "dad-glasses",
+   "hold": "dad-rest",
+   "who": "dad",
+   "hand": "left",
+   "shoulder": [
+    228,
+    -1190
+   ],
+   "elbow": [
+    365,
+    -952
+   ],
+   "wrist": [
+    232,
+    -884
+   ],
+   "f": -104.1,
+   "n": "down",
+   "draw": "table",
+   "why": null
+  },
+  {
+   "name": "dad-rest@dad-serves",
+   "pose": "dad-serves",
+   "hold": "dad-rest",
+   "who": "dad",
+   "hand": "left",
+   "shoulder": [
+    228,
+    -1190
+   ],
+   "elbow": [
+    365,
+    -952
+   ],
+   "wrist": [
+    232,
+    -884
+   ],
+   "f": -104.1,
+   "n": "down",
+   "draw": "table",
+   "why": null
+  },
+  {
+   "name": "dad-folded-left@dad-folded",
+   "pose": "dad-folded",
+   "hold": "dad-folded-left",
+   "who": "dad",
+   "hand": "left",
+   "shoulder": [
+    228,
+    -1190
+   ],
+   "elbow": [
+    246,
+    -962
+   ],
+   "wrist": [
+    -66,
+    -1062
+   ],
+   "f": -74,
+   "n": "to own body",
+   "draw": "flat",
+   "why": null
+  },
+  {
+   "name": "dad-folded-right@dad-folded",
+   "pose": "dad-folded",
+   "hold": "dad-folded-right",
+   "who": "dad",
+   "hand": "right",
+   "shoulder": [
+    -228,
+    -1190
+   ],
+   "elbow": [
+    -246,
+    -950
+   ],
+   "wrist": [
+    88,
+    -992
+   ],
+   "f": 66,
+   "n": "to own body",
+   "draw": "flat",
+   "why": null
+  },
+  {
+   "name": "OLD-dad-serves",
+   "pose": "dad-serves",
+   "hold": "dad-serves",
+   "who": "dad",
+   "hand": "right",
+   "shoulder": [
+    -228,
+    -1190
+   ],
+   "elbow": [
+    -440,
+    -1106
+   ],
+   "wrist": [
+    -562,
+    -1034
+   ],
+   "f": -95.5,
+   "n": "to own body",
+   "draw": "serve",
+   "why": null
+  }
+ ]
+}

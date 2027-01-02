@@ -1,0 +1,233 @@
+{
+ "note": "Rega, 2026-12-31: BAD = refused (palm down); the others are the redraws. Sizes come from dinner-rows.json",
+ "rows": [
+  {
+   "name": "BAD-mia-gives",
+   "pose": "mia-gives",
+   "hold": "mia-gives",
+   "who": "mia",
+   "hand": "right",
+   "shoulder": [
+    -80,
+    -640
+   ],
+   "elbow": [
+    -158,
+    -522
+   ],
+   "wrist": [
+    -236,
+    -602
+   ],
+   "f": -74.3,
+   "n": "down",
+   "draw": "pinch",
+   "why": null
+  },
+  {
+   "who": "ben",
+   "hand": "left",
+   "shoulder": [
+    118,
+    -1092
+   ],
+   "n": "down",
+   "draw": "pinch",
+   "why": null,
+   "name": "BAD-ben-takes-piece",
+   "hold": "ben-takes-piece",
+   "elbow": [
+    226,
+    -940
+   ],
+   "wrist": [
+    330,
+    -860
+   ],
+   "f": 127.6
+  },
+  {
+   "who": "ben",
+   "hand": "left",
+   "shoulder": [
+    118,
+    -1092
+   ],
+   "n": "down",
+   "draw": "pinch",
+   "why": null,
+   "name": "BAD-ben-photo",
+   "hold": "ben-photo",
+   "elbow": [
+    250,
+    -1000
+   ],
+   "wrist": [
+    386,
+    -1052
+   ],
+   "f": 69.1
+  },
+  {
+   "name": "ben-takes-piece@close-ben-takes-piece",
+   "pose": "close-ben-takes-piece",
+   "hold": "ben-takes-piece",
+   "who": "ben",
+   "hand": "left",
+   "shoulder": [
+    118,
+    -1092
+   ],
+   "elbow": [
+    226,
+    -940
+   ],
+   "wrist": [
+    330,
+    -860
+   ],
+   "f": 115.6,
+   "n": "to us",
+   "draw": "offer",
+   "why": null
+  },
+  {
+   "name": "ben-photo@close-ben-photo",
+   "pose": "close-ben-photo",
+   "hold": "ben-photo",
+   "who": "ben",
+   "hand": "left",
+   "shoulder": [
+    118,
+    -1092
+   ],
+   "elbow": [
+    250,
+    -1000
+   ],
+   "wrist": [
+    386,
+    -1052
+   ],
+   "f": 77.1,
+   "n": "to us",
+   "draw": "offer",
+   "why": null
+  },
+  {
+   "name": "mia-gives@sketch-10.4s",
+   "pose": "sketch-10.4s",
+   "hold": "mia-gives",
+   "who": "mia",
+   "hand": "right",
+   "shoulder": [
+    -80,
+    -640
+   ],
+   "elbow": [
+    -150,
+    -515
+   ],
+   "wrist": [
+    -140,
+    -565
+   ],
+   "f": -18.7,
+   "n": "to us",
+   "draw": "offer",
+   "why": null
+  },
+  {
+   "name": "mia-gives@sketch-12.1s",
+   "pose": "sketch-12.1s",
+   "hold": "mia-gives",
+   "who": "mia",
+   "hand": "right",
+   "shoulder": [
+    -80,
+    -640
+   ],
+   "elbow": [
+    -170.3,
+    -600.8
+   ],
+   "wrist": [
+    -263.6,
+    -699.6
+   ],
+   "f": -73.4,
+   "n": "to us",
+   "draw": "offer",
+   "why": null
+  },
+  {
+   "name": "ben-takes-piece@sketch-12.9s",
+   "pose": "sketch-12.9s",
+   "hold": "ben-takes-piece",
+   "who": "ben",
+   "hand": "left",
+   "shoulder": [
+    118,
+    -1092
+   ],
+   "elbow": [
+    192,
+    -918
+   ],
+   "wrist": [
+    288,
+    -846
+   ],
+   "f": 114.9,
+   "n": "to us",
+   "draw": "offer",
+   "why": null
+  },
+  {
+   "name": "mia-gives@sketch-12.9s",
+   "pose": "sketch-12.9s",
+   "hold": "mia-gives",
+   "who": "mia",
+   "hand": "right",
+   "shoulder": [
+    -80,
+    -640
+   ],
+   "elbow": [
+    -142,
+    -520
+   ],
+   "wrist": [
+    -184,
+    -616
+   ],
+   "f": -53.6,
+   "n": "to us",
+   "draw": "offer",
+   "why": null
+  },
+  {
+   "name": "ben-takes-piece@sketch-14.5s",
+   "pose": "sketch-14.5s",
+   "hold": "ben-takes-piece",
+   "who": "ben",
+   "hand": "left",
+   "shoulder": [
+    118,
+    -1092
+   ],
+   "elbow": [
+    205,
+    -925
+   ],
+   "wrist": [
+    290,
+    -872
+   ],
+   "f": 109.9,
+   "n": "to us",
+   "draw": "offer",
+   "why": null
+  }
+ ]
+}

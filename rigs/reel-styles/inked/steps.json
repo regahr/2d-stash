@@ -1,0 +1,22 @@
+{
+ "name": "Bold ink cartoon",
+ "say": "Thick black lines and bright colour in a busy room; good for warm home stories.",
+ "steps": [
+  {
+   "title": "Draw the ink lines",
+   "line": "Bold black outlines on plain paper"
+  },
+  {
+   "title": "Fill in the colour",
+   "line": "Bright flat colour in every shape"
+  },
+  {
+   "title": "Fill the room",
+   "line": "Patterns, jars, stickers and faces"
+  },
+  {
+   "title": "Add shadow and grain",
+   "line": "Shadows give depth, grain feels printed"
+  }
+ ]
+}

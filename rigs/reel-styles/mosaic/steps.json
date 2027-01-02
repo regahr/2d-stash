@@ -1,0 +1,66 @@
+{
+ "name": "Little gold tiles",
+ "say": "Faces built from tiny glass and gold tiles; good for kings, legends and big drama.",
+ "like": [
+  15
+ ],
+ "steps": [
+  {
+   "title": "Draw the plan",
+   "line": "Flat colours show where everything goes.",
+   "what": "The figures are laid out as flat colour on bare plaster.",
+   "why": "The drawing must read before it is cut up.",
+   "right": "A calm oval face, a long nose and an upright cat."
+  },
+  {
+   "title": "Cut figures into rows",
+   "line": "Tiles follow the shape of each part.",
+   "what": "Every part is cut into small tiles in rows that run along its edge, with dark lines between.",
+   "why": "Rows that curve with the shape make it look round.",
+   "right": "Rows follow cheeks, arms and tail."
+  },
+  {
+   "title": "Lay the gold ground",
+   "line": "Gold wall, blue window, red stone below.",
+   "what": "The background is filled with gold tiles, a window, a floor pattern and a border.",
+   "why": "The rich ground makes a small joke feel like a legend.",
+   "right": "Background rows are calm and nearly straight."
+  },
+  {
+   "title": "Flow gold around them",
+   "line": "Two gold rows follow each outline.",
+   "what": "Extra rows of gold run round the man and the cat.",
+   "why": "The figures stand out from the gold wall.",
+   "right": "The rows bend with the outline, then give way to straight rows."
+  },
+  {
+   "title": "Set eyes in glass",
+   "line": "Whole cut pieces make eyes and mouth.",
+   "what": "Eyes, lips, nose line and whiskers are set as smooth cut glass.",
+   "why": "Smooth pieces among small tiles hold the gaze.",
+   "right": "Big almond eyes with dark rims."
+  },
+  {
+   "title": "Drop loose tiles",
+   "line": "The coffee falls as brown tiles.",
+   "what": "The coffee breaks into loose tiles with pale edges.",
+   "why": "The spill belongs to the same craft as the rest.",
+   "right": "Each tile is big enough to see on a phone. Small dark ones were lost on the gold."
+  },
+  {
+   "title": "Tilt every tile",
+   "line": "Each tile catches light its own way.",
+   "what": "Every tile gets a rounded edge and a slightly different lean.",
+   "why": "The wall starts to sparkle like real glass.",
+   "right": "Neighbouring tiles differ a little in brightness."
+  },
+  {
+   "title": "Let glints run",
+   "line": "A band of light sweeps the gold.",
+   "what": "A warm light is added, and in the film a glint runs across the wall while the figures move in small steps.",
+   "why": "The gold looks alive even when nothing moves.",
+   "right": "Tiles flash and fade but never slide.",
+   "at": 2.3
+  }
+ ]
+}

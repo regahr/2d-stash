@@ -1,0 +1,76 @@
+{
+ "name": "Tiny cute people",
+ "say": "Very big head, tiny body and candy colours, good for light everyday jokes.",
+ "like": [
+  592
+ ],
+ "steps": [
+  {
+   "title": "Stack big round shapes",
+   "line": "A huge head on a tiny body.",
+   "what": "The man and the cat are built from circles and soft shapes, with heads far bigger than the bodies.",
+   "why": "Big heads read like babies and feel cute at once.",
+   "right": "Right when the head is about as tall as the body and legs together."
+  },
+  {
+   "title": "Pour candy colours",
+   "line": "Soft pink, mint, lilac and lemon.",
+   "what": "Every shape gets a soft sweet colour.",
+   "why": "Gentle colours keep even a spill feeling friendly.",
+   "right": "Right when nothing looks dark or harsh."
+  },
+  {
+   "title": "Draw a plum line",
+   "line": "One thick soft purple outline.",
+   "what": "A thick, even purple line goes around every shape.",
+   "why": "It keeps pale shapes clear and is softer than black.",
+   "right": "Right when the line is the same weight everywhere."
+  },
+  {
+   "title": "Give huge shiny eyes",
+   "line": "Giant eyes with stars inside.",
+   "what": "Very large eyes with white lights and tiny stars are added, with brows, noses and mouths.",
+   "why": "The eyes tell the whole feeling even on a tiny screen.",
+   "right": "Right when the eyes sit low on the face and the brows show. At first the hair hid the brows, so the surprise was lost."
+  },
+  {
+   "title": "Add blush and shine",
+   "line": "Pink cheeks and glossy hair.",
+   "what": "Pink cheeks, soft shadows and white shine marks are added.",
+   "why": "These little touches make flat shapes look soft and sweet.",
+   "right": "Right when the cheeks fade out at the edges."
+  },
+  {
+   "title": "Decorate the room",
+   "line": "Hearts, flags, a round window.",
+   "what": "A pink wall with hearts, a round window, paper flags and a rug are drawn.",
+   "why": "A sweet room matches the sweet figures.",
+   "right": "Right when the room is paler than the figures."
+  },
+  {
+   "title": "Make it springy",
+   "line": "They squash and stretch like jelly.",
+   "what": "Heads and bodies squash down and spring back at each push and surprise.",
+   "why": "The spring makes every small event feel funny.",
+   "right": "Right when a shape gets wider as it gets shorter.",
+   "at": 2.35,
+   "pics": [
+    {
+     "file": "step-7a.png",
+     "say": "Squashed flat"
+    },
+    {
+     "file": "step-7b.png",
+     "say": "Sprung up tall"
+    }
+   ]
+  },
+  {
+   "title": "Sprinkle little charms",
+   "line": "Twinkles, hearts and a sweat drop.",
+   "what": "Twinkles and hearts are added around them, with a sweat drop and shock marks at the spill.",
+   "why": "Charms say what someone feels without any words.",
+   "right": "Right when each charm sits by the one it belongs to, and no drop covers the paw. Our first coffee balls hid it."
+  }
+ ]
+}

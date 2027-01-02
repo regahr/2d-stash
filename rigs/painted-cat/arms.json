@@ -1,0 +1,184 @@
+{
+ "rows": [
+  {
+   "name": "book-right",
+   "who": "her",
+   "hand": "right",
+   "shoulder": [
+    318,
+    1030
+   ],
+   "elbow": [
+    222,
+    1150
+   ],
+   "wrist": [
+    262,
+    1262
+   ],
+   "f": 176,
+   "n": "down",
+   "draw": "table"
+  },
+  {
+   "name": "book-left",
+   "who": "her",
+   "hand": "left",
+   "shoulder": [
+    690,
+    1030
+   ],
+   "elbow": [
+    724,
+    1140
+   ],
+   "wrist": [
+    660,
+    1240
+   ],
+   "f": 186,
+   "n": "down",
+   "draw": "table"
+  },
+  {
+   "name": "up-right",
+   "who": "her",
+   "hand": "right",
+   "shoulder": [
+    322,
+    1010
+   ],
+   "elbow": [
+    250,
+    1130
+   ],
+   "wrist": [
+    282,
+    1000
+   ],
+   "f": -8,
+   "n": "to us",
+   "draw": "flat"
+  },
+  {
+   "name": "up-left",
+   "who": "her",
+   "hand": "left",
+   "shoulder": [
+    690,
+    1010
+   ],
+   "elbow": [
+    770,
+    1130
+   ],
+   "wrist": [
+    736,
+    1000
+   ],
+   "f": 8,
+   "n": "to us",
+   "draw": "flat"
+  },
+  {
+   "name": "push-right",
+   "who": "her",
+   "hand": "right",
+   "shoulder": [
+    352,
+    992
+   ],
+   "elbow": [
+    438,
+    1104
+   ],
+   "wrist": [
+    572,
+    1150
+   ],
+   "f": 160,
+   "n": "down",
+   "draw": "table"
+  },
+  {
+   "name": "push-left",
+   "who": "her",
+   "hand": "left",
+   "shoulder": [
+    682,
+    992
+   ],
+   "elbow": [
+    752,
+    1120
+   ],
+   "wrist": [
+    752,
+    1236
+   ],
+   "f": 190,
+   "n": "down",
+   "draw": "table"
+  },
+  {
+   "name": "reach-left",
+   "who": "her",
+   "hand": "left",
+   "shoulder": [
+    700,
+    1040
+   ],
+   "elbow": [
+    778,
+    1192
+   ],
+   "wrist": [
+    806,
+    1290
+   ],
+   "f": 182,
+   "n": "down",
+   "draw": "table"
+  },
+  {
+   "name": "paper-right",
+   "who": "her",
+   "hand": "right",
+   "shoulder": [
+    300,
+    1020
+   ],
+   "elbow": [
+    206,
+    1178
+   ],
+   "wrist": [
+    250,
+    1274
+   ],
+   "f": 90,
+   "n": "to own body",
+   "draw": "offer"
+  },
+  {
+   "name": "paper-left",
+   "who": "her",
+   "hand": "left",
+   "shoulder": [
+    710,
+    1020
+   ],
+   "elbow": [
+    826,
+    1178
+   ],
+   "wrist": [
+    812,
+    1274
+   ],
+   "f": -90,
+   "n": "to own body",
+   "draw": "offer"
+  }
+ ]
+}

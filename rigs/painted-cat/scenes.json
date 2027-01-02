@@ -1,0 +1,139 @@
+{
+ "title": "The Cat Decides",
+ "question": "What's your cat's name?",
+ "seconds": 31.0,
+ "scenes": [
+  {
+   "from": 0.0,
+   "to": 1.9,
+   "group": "opening",
+   "what": "Evening. A woman slams a very thick book open on her desk, sleeves up, sure of herself. Her orange cat, next to it, is already leaning over the page. On the wall behind them one big sheet: EXAM, 14 DAYS.",
+   "lines": [
+    {
+     "who": "Woman",
+     "words": "I'll read it all tonight."
+    }
+   ]
+  },
+  {
+   "from": 1.9,
+   "to": 3.4,
+   "group": "opening",
+   "what": "The cat falls over sideways like a tree, its whole body flat on the open book. It looks straight at her, dead serious.",
+   "lines": [
+    {
+     "who": "Cat",
+     "words": "No."
+    }
+   ]
+  },
+  {
+   "from": 3.4,
+   "to": 5.6,
+   "group": "opening",
+   "what": "Her hands hang in the air. The cat lifts one paw. Under it, one tiny corner of the page is free.",
+   "lines": [
+    {
+     "who": "Cat",
+     "words": "You get this corner."
+    }
+   ]
+  },
+  {
+   "from": 5.6,
+   "to": 8.4,
+   "group": "middle",
+   "what": "She pushes the cat with both hands. It goes soft and heavy, spreads over the page, and now the free corner is even smaller.",
+   "lines": [
+    {
+     "who": "Cat",
+     "words": "Argue, and it gets smaller."
+    }
+   ]
+  },
+  {
+   "from": 8.4,
+   "to": 11.0,
+   "group": "middle",
+   "what": "She gives up, puts her nose to the corner and reads. Her face opens: that was easy. She looks up at the cat, surprised.",
+   "lines": [
+    {
+     "who": "Woman",
+     "words": "Oh. I get it."
+    }
+   ]
+  },
+  {
+   "from": 11.0,
+   "to": 13.6,
+   "group": "middle",
+   "what": "She reaches for the next page. The cat puts a paw on the lamp switch and the room goes dark. Only two green eyes stay.",
+   "lines": [
+    {
+     "who": "Cat",
+     "words": "That was today. Bed."
+    }
+   ]
+  },
+  {
+   "from": 13.6,
+   "to": 17.8,
+   "group": "middle",
+   "what": "The days run past at the same desk: sun down, moon up, sun down. Every evening the cat lies on the book another way, a loaf, a long stretch, on its back, and another corner is free. The number on the wall falls, 13, 9, 5, 2, and the finished side of the book gets thicker.",
+   "lines": [
+    {
+     "who": "Cat",
+     "words": "Monday, this corner. Tuesday, this one."
+    }
+   ]
+  },
+  {
+   "from": 17.8,
+   "to": 21.8,
+   "group": "middle",
+   "what": "One corner is too hard. She drops her forehead on the desk. The cat looks at her, then lays its tail across the corner so only the top half shows. She lifts her head, reads the half, and nods.",
+   "lines": [
+    {
+     "who": "Cat",
+     "words": "Too hard? Then half of it."
+    }
+   ]
+  },
+  {
+   "from": 21.8,
+   "to": 24.6,
+   "group": "ending",
+   "what": "The last evening. She sits down, ready for the cat. But the cat sits next to the book, and the whole last page is free. The book is finished.",
+   "lines": [
+    {
+     "who": "Cat",
+     "words": "Look at that. No book left."
+    }
+   ]
+  },
+  {
+   "from": 24.6,
+   "to": 26.8,
+   "group": "ending",
+   "what": "Daylight. She bursts in with her coat still on and puts a paper with a big PASSED on the desk.",
+   "lines": [
+    {
+     "who": "Woman",
+     "words": "I passed!"
+    }
+   ]
+  },
+  {
+   "from": 26.8,
+   "to": 31.0,
+   "group": "ending",
+   "what": "The cat walks over, turns around once and sits down on the paper. Only one corner sticks out. It looks at her, dead serious, then at us. The picture holds, and the question stands on it: What's your cat's name?",
+   "lines": [
+    {
+     "who": "Cat",
+     "words": "We passed."
+    }
+   ]
+  }
+ ]
+}

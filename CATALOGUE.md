@@ -96,6 +96,22 @@ The inside of an Indonesian minibus with the street looping behind it, warm and 
 Path: [`worlds/angkot/`](worlds/angkot/)  
 Licence: CC BY 4.0
 
+### The kitchen and the dinner table
+
+<a href="worlds/dinner-table/"><img src="worlds/dinner-table/preview.png" width="720" alt="The kitchen and the dinner table"></a>
+
+A warm kitchen, a front door and a set table in terracotta, cream and olive.  
+Path: [`worlds/dinner-table/`](worlds/dinner-table/)  
+Licence: CC BY 4.0
+
+### The Lebaran street
+
+A house, a terrace, a warung, a mosque, a market, a station and a street at dusk, without people.  
+<a href="worlds/lebaran-street/"><img src="worlds/lebaran-street/preview.png" width="720" alt="The Lebaran street"></a>
+
+Path: [`worlds/lebaran-street/`](worlds/lebaran-street/)  
+Licence: CC BY 4.0
+
 ## Models
 
 3D characters and props as GLB files.
@@ -122,6 +138,14 @@ Licence: CC BY 4.0
 
 A student, an old man with a peci and batik, a driver, a rooster and his striped bag, the backpack, seat, hand ring, the whole cabin, a road sign, a tree, a house.  
 Path: [`models/angkot/`](models/angkot/)  
+Licence: CC BY 4.0
+
+### Block world things
+
+The roof, tank, earths, blocks and phone of a block-world comedy, as GLB.  
+<a href="models/block-world/"><img src="previews/utang-sebelum-kiamat.jpg" width="240" alt="Utang Sebelum Kiamat"></a>
+
+Path: [`models/block-world/`](models/block-world/)  
 Licence: CC BY 4.0
 
 ## Sprites
@@ -228,6 +252,22 @@ Licence: CC BY 4.0
 Path: [`sprites/picture-day/`](sprites/picture-day/) (see the [pivots](sprites/picture-day/README.md))  
 Licence: CC BY 4.0
 
+### The dinner film: a boyfriend, a little sister, a big sister and their dad
+
+<a href="sprites/dinner-dad/"><img src="previews/dinner-dad.png" width="720" alt="The dinner film sprites"></a>
+
+27 poses and 14 props, with named parts.  
+Path: [`sprites/dinner-dad/`](sprites/dinner-dad/)  
+Licence: CC BY 4.0
+
+### Kapan nikah: an aunt, her nephew, a scooter and a sandal
+
+16 people and 11 props from a Bahasa comedy, with named groups.  
+<a href="sprites/kapan-nikah/"><img src="previews/kapan-nikah.png" width="720" alt="Kapan nikah sprites"></a>
+
+Path: [`sprites/kapan-nikah/`](sprites/kapan-nikah/)  
+Licence: CC BY 4.0
+
 ## Looks
 
 ### Halve logo
@@ -330,6 +370,13 @@ A whole engine for cinematic 2D films. Start here for "cinetic".
 Path: [`rigs/painted-2d/`](rigs/painted-2d/)  
 Licence: CC BY 4.0
 
+### Clear voice
+
+Spoken lines that sound dull or covered, made clear: repaired on your own computer, and the music steps back under them.
+
+Path: [`rigs/clear-voice/`](rigs/clear-voice/)  
+Licence: CC BY 4.0
+
 ### Music fit
 
 Beats that speed up and still land on the big moment, bars joined without a gap, or one unbroken piece with a planned silence.  
@@ -417,6 +464,20 @@ Licence: CC BY 4.0
 A photo lands with a camera flash, holds still, and a second print can drop on top.  
 Path: [`rigs/photo-flash/`](rigs/photo-flash/)  
 Licence: CC BY 4.0
+
+### Block world
+
+Two block-game men with their moves, the look and the fast drawing script.  
+Path: [`rigs/block-world/`](rigs/block-world/)  
+Licence: CC BY 4.0
+
+### Painted cat
+
+A woman, her deadpan orange cat in four ways of lying, and a very thick book, drawn with code in warm evening light.  
+<a href="rigs/painted-cat/"><img src="rigs/painted-cat/preview.jpg" width="720" alt="Painted cat"></a>
+
+Path: [`rigs/painted-cat/`](rigs/painted-cat/)  
+Licence: CC BY 4.0, the Halve mark and name not included
 
 ## Practices
 

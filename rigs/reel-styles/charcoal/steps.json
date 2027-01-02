@@ -1,0 +1,87 @@
+{
+ "name": "Charcoal with one red thing",
+ "say": "Grey smudged charcoal where only one thing has colour, good for hard or serious stories.",
+ "like": [
+  109
+ ],
+ "steps": [
+  {
+   "title": "Rub in the wall",
+   "line": "A cloudy grey ground",
+   "what": "Smear grey charcoal unevenly over the whole sheet and wipe a pale patch near the man.",
+   "why": "The pale patch makes the dark shapes stand out.",
+   "right": "The grey is cloudy, darker at the corners."
+  },
+  {
+   "title": "Block in grey shapes",
+   "line": "Flat greys for everything",
+   "what": "Lay each thing as one flat grey, darker or lighter than its neighbour.",
+   "why": "The picture reads by light and dark alone.",
+   "right": "Man, cat, desk and cup separate without any line."
+  },
+  {
+   "title": "Darken the shaded side",
+   "line": "Light comes from upper left",
+   "what": "Rub more charcoal on the sides turned away from the light and throw a shadow on the wall.",
+   "why": "Flat shapes become solid.",
+   "right": "Each shape has one dark side and the lower wall sinks into black."
+  },
+  {
+   "title": "Draw edges and fur",
+   "line": "Firm lines and short strokes",
+   "what": "Go round the shapes with pressed lines, thick in the middle and thin at the ends. Flick in hair, fur and streaks.",
+   "why": "Lines pull the shapes out of the smudge.",
+   "right": "The cat looks furry and the edges look drawn by hand."
+  },
+  {
+   "title": "Draw the faces",
+   "line": "Eyes, brows, mouth and whiskers",
+   "what": "Add the faces with the darkest charcoal and leave the eye whites clean.",
+   "why": "The eyes become the brightest and darkest spot together.",
+   "right": "Surprise and smugness read even on a phone."
+  },
+  {
+   "title": "Lift light with eraser",
+   "line": "Wipe out glints and clean patches",
+   "what": "Rub away charcoal on the screen, the cat's chest, the coffee and the wall.",
+   "why": "The lights give shine and shape.",
+   "right": "The wiped marks look soft and streaked, not like white paint."
+  },
+  {
+   "title": "Let the paper bite",
+   "line": "Rough grain breaks up everything",
+   "what": "Make the charcoal catch on the high points of rough paper and miss the low ones.",
+   "why": "It stops looking smooth and computer made.",
+   "right": "Fine speckle everywhere. A mistake seen here: too much grain turned it muddy."
+  },
+  {
+   "title": "Colour one thing red",
+   "line": "Only the cup gets colour",
+   "what": "Paint the cup red and leave all else grey.",
+   "why": "The eye goes straight to the cup that matters.",
+   "right": "Nothing else has any colour, not even the coffee."
+  },
+  {
+   "title": "Leave rubbed ghosts",
+   "line": "Old poses stay faintly behind",
+   "what": "Redraw ten times a second and leave a half-erased outline where the head, paw and cup just were.",
+   "why": "You see the movement even in one still picture.",
+   "right": "Ghosts show only behind things that really moved. A mistake seen here: ghosts popping up while the man only typed.",
+   "at": 2.3,
+   "pics": [
+    {
+     "file": "step-9a.png",
+     "say": "A small push, a small ghost"
+    },
+    {
+     "file": "step-9b.png",
+     "say": "A big fall, and old poses linger"
+    },
+    {
+     "file": "step-9.png",
+     "say": "The finished picture"
+    }
+   ]
+  }
+ ]
+}

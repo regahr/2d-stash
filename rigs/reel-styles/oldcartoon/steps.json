@@ -1,0 +1,70 @@
+{
+ "name": "Cartoon from 1930",
+ "say": "Black and white with bendy arms and a bouncy beat, good for silly stories with music.",
+ "like": [
+  433
+ ],
+ "steps": [
+  {
+   "title": "Draw the ink lines",
+   "line": "Every shape as one black outline.",
+   "what": "The man, the cat, the desk and the cup are drawn as round outlines, with arms like bendy tubes.",
+   "why": "Round shapes without corners read at once and feel friendly.",
+   "right": "Right when each arm and tail bends in one smooth curve, with no elbow."
+  },
+  {
+   "title": "Fill black and white",
+   "line": "Only black, white and a few greys.",
+   "what": "The shapes are filled with deep black, clean white and two or three greys, with the stripes of the cat and a small shine on the black.",
+   "why": "Strong black against white keeps the faces easy to see.",
+   "right": "Right when the man and the cat stand apart even when tiny."
+  },
+  {
+   "title": "Cut the pie eyes",
+   "line": "Each black eye gets a missing slice.",
+   "what": "Eyes with a wedge cut out, button noses, mouths and a few shock marks are added.",
+   "why": "The slice in the eye shows where each one looks, and it says old cartoon at once.",
+   "right": "Right when both eye slices sit on the same side. At first our man looked like a mouse, until he got a full cap of hair and a small light nose."
+  },
+  {
+   "title": "Paint a soft room",
+   "line": "A blurry grey room sits behind.",
+   "what": "A wall, a window and a floor are painted softly in pale greys, with a soft shadow under the things on the desk.",
+   "why": "A soft back makes the sharp black figures jump forward.",
+   "right": "Right when you feel the room but do not look at it."
+  },
+  {
+   "title": "Make it all bounce",
+   "line": "Everyone dips and rises to a beat.",
+   "what": "The man and the cat squash and stretch on a steady beat, and each pose of the beat is held for a moment.",
+   "why": "The bounce keeps even a quiet moment alive, like moving to music.",
+   "right": "Right when the desk stays put while the man and the cat dip and rise.",
+   "at": 0.5,
+   "pics": [
+    {
+     "file": "step-5a.png",
+     "say": "Dipped down"
+    },
+    {
+     "file": "step-5b.png",
+     "say": "Sprung back up"
+    }
+   ]
+  },
+  {
+   "title": "Add dust and scratches",
+   "line": "Specks, hairs, scratches and grain.",
+   "what": "Old film damage is laid over the picture. It changes every other picture and the whole frame weaves very slightly.",
+   "why": "It feels like a real old film being shown.",
+   "right": "Right when you notice the damage but still see every face.",
+   "at": 1.5
+  },
+  {
+   "title": "Darken the corners",
+   "line": "A dim edge and a soft flicker.",
+   "what": "The corners are shaded and the light rises and falls very slightly.",
+   "why": "The eye is pulled to the middle, where the cup is.",
+   "right": "Right when the middle glows as if under a lamp."
+  }
+ ]
+}

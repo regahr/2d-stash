@@ -1,0 +1,54 @@
+{
+ "chop": {
+  "joints": "free-chop-s2",
+  "shows": "cutting on a board, one hand on the knife, one on the food"
+ },
+ "chop-close": {
+  "joints": "free-chop-s3",
+  "shows": "cutting, hands closer together, body a little turned"
+ },
+ "throw-salt": {
+  "joints": "free-pinch-s3",
+  "shows": "one arm out and up, pinching over a pot, the other hand low"
+ },
+ "sprinkle": {
+  "joints": "free-pinch-s2",
+  "shows": "sprinkling low over a wide pot, other hand on the counter"
+ },
+ "taste": {
+  "joints": "free-taste-s1",
+  "shows": "spoon at the mouth, other arm low"
+ },
+ "taste-bent": {
+  "joints": "free-taste-s3",
+  "shows": "spoon at the mouth, elbow low and wide"
+ },
+ "pour": {
+  "joints": "free-pour-s3",
+  "shows": "arm out to the side, jug tipping into a glass"
+ },
+ "hold-spoon": {
+  "joints": "free-holdspoon-s1",
+  "shows": "spoon in front of the belly, other hand on the pot"
+ },
+ "stir": {
+  "joints": "free-holdspoon-s2",
+  "shows": "spoon over a pot, elbow beside the body"
+ },
+ "tip-jar": {
+  "joints": "free-jar-s3",
+  "shows": "one hand up tipping a small jar, the other at the bowl"
+ },
+ "hold-glass": {
+  "joints": "free-holdglass-s2",
+  "shows": "both glasses up beside the body"
+ },
+ "rest": {
+  "joints": "free-rest-s2",
+  "shows": "both hands on the counter"
+ },
+ "lean": {
+  "joints": "free-rest-s3",
+  "shows": "leaning on the counter, arms wide"
+ }
+}

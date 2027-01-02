@@ -1,0 +1,22 @@
+{
+ "name": "Stick figure on paper",
+ "say": "Looks like a doodle in a school notebook, good for quick jokes and simple ideas.",
+ "steps": [
+  {
+   "title": "Start with lined paper",
+   "line": "An empty notebook page with a red line."
+  },
+  {
+   "title": "Draw with a pen",
+   "line": "Everyone and everything is drawn as shaky lines."
+  },
+  {
+   "title": "Scribble in colour",
+   "line": "Quick colour strokes fill the shapes."
+  },
+  {
+   "title": "Add the action",
+   "line": "Coffee flies, with shadows and little red marks."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "name": "Batik",
+ "say": "Wax lines with indigo and brown patterns from Java, for stories about family, home and old tales.",
+ "like": [
+  312
+ ],
+ "steps": [
+  {
+   "title": "Draw with wax",
+   "line": "Double lines of wax on pale cloth",
+   "what": "Every shape is drawn in warm wax on pale cloth, each edge as a double line. Where wax lies, the dye cannot reach.",
+   "why": "The double line holds each shape apart once the cloth is dark.",
+   "right": "You can read the man, the cat and the cup from the wax alone."
+  },
+  {
+   "title": "Add the small patterns",
+   "line": "Fill clothes, cat and wall finely",
+   "what": "Small wax patterns fill the shirt, the cat, the cup, the desk and the wall. Dots are added beside the lines.",
+   "why": "The fine filling is what makes it batik and not a flat drawing.",
+   "right": "Each thing has its own pattern, and the faces stay almost empty."
+  },
+  {
+   "title": "Dip in indigo",
+   "line": "Blue dye where there is no wax",
+   "what": "The cloth gets its deep blue. The waxed lines and patterns stay unstained.",
+   "why": "The dark blue makes every waxed line jump out.",
+   "right": "The wall is dark and its pattern is only a whisper. Our first wall pattern was so bright that the man got lost in it."
+  },
+  {
+   "title": "Add the warm brown",
+   "line": "Soga brown for cat and desk",
+   "what": "A second dye in warm brown goes on the cat, the desk, the floor and the coffee.",
+   "why": "Brown against blue shows at once what is alive and what is wall.",
+   "right": "The cat is the warmest thing in the picture."
+  },
+  {
+   "title": "Boil the wax off",
+   "line": "The pale lines show clean",
+   "what": "The wax is taken away. The protected places come out in pale cream.",
+   "why": "Faces and lines turn light, so the feelings can be read.",
+   "right": "The man's face is the clearest spot: open round eyes and raised brows."
+  },
+  {
+   "title": "Move in still poses",
+   "line": "Hold a pose, then change it",
+   "what": "The picture holds each pose for a moment and then jumps to the next. The coffee unrolls as a growing pattern.",
+   "why": "Calm held poses keep the patterns clear to look at.",
+   "right": "The curls of the coffee grow from the cup and nothing shimmers.",
+   "pics": [
+    {
+     "file": "step-6a.png",
+     "say": "The spill begins"
+    },
+    {
+     "file": "step-6b.png",
+     "say": "The pattern has grown"
+    }
+   ],
+   "at": 2.4
+  },
+  {
+   "title": "Let the cloth show",
+   "line": "Uneven dye, fine cracks and weave",
+   "what": "Fine cracks where dye leaked into the wax, patchy dye and the threads of the cloth are added.",
+   "why": "It looks like a real piece of cloth made by hand.",
+   "right": "You see the cracks up close, and they stay light over the face."
+  }
+ ]
+}

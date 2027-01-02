@@ -1,0 +1,22 @@
+{
+ "name": "Flat cartoon",
+ "say": "Clean bold shapes like a moving picture book, good for quick clear jokes.",
+ "steps": [
+  {
+   "title": "Cut out the shapes",
+   "line": "First only the outlines, in one colour."
+  },
+  {
+   "title": "Fill in the colours",
+   "line": "Every piece gets its own flat colour."
+  },
+  {
+   "title": "Add the faces",
+   "line": "Eyes, mouths and stripes bring them alive."
+  },
+  {
+   "title": "Add shade and grain",
+   "line": "Shadows and a paper feel finish it."
+  }
+ ]
+}

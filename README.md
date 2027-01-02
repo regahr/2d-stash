@@ -19,6 +19,18 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 **Want a parent and a child, three days and a school photo?** Start with [`sprites/picture-day/`](sprites/picture-day/), then read
 [the plan of Picture Day](reel-studies/plans/picture-day.md).
 
+**Want a language lesson that ends at a family dinner?** Start with [`sprites/dinner-dad/`](sprites/dinner-dad/), then read
+[the plan of the dinner](reel-studies/plans/the-dinner.md).
+
+**Want a family question turned back on the one who dodged it?** Start with [`sprites/kapan-nikah/`](sprites/kapan-nikah/), then read
+[the plan of Kapan nikah](reel-studies/plans/the-kapan-nikah.md).
+
+**Want a block world, and a friend who still owes money at the end of it?** Start with [`rigs/block-world/`](rigs/block-world/), then read
+[the plan of Utang Sebelum Kiamat](reel-studies/plans/the-utang.md).
+
+**Want a pet that runs the show, painted and warm?** Start with [`rigs/painted-cat/`](rigs/painted-cat/), then read
+[the plan of The cat decides](reel-studies/plans/the-cat.md).
+
 **Want to show an app, with its real screens?** Start with [`rigs/app-demo/`](rigs/app-demo/), then read [the plan of the tutor film](reel-studies/plans/the-tutor.md).
 
 **Want a talking comedy in one small place, where a rooster eats the words?** Start with [`rigs/clay-angkot/`](rigs/clay-angkot/).
@@ -27,7 +39,7 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 
 | Folder | What it holds |
 |---|---|
-| `worlds/` | The places our films happen in, without the people: the pool, the cave land, the night room, the call room, the castle field, three memories, the HR park, the autumn mountain, the ice tea cart, the braid bathroom, the angkot. Each with its light, colours and how to make it again. |
+| `worlds/` | The places our films happen in, without the people: the pool, the cave land, the night room, the call room, the castle field, three memories, the HR park, the autumn mountain, the ice tea cart, the braid bathroom, the angkot, the dinner table, the Lebaran street. Each with its light, colours and how to make it again. |
 | `models/hr-park/` | 3D characters and props as GLB: a T-rex and a long-neck with real skeletons, a raptor, a hatchling, three visitors, a cart. |
 | `models/hiking/` | A hiker in named parts, his hat, bag, mug, a snail, the trail lantern (model by Rega), a campfire, a log bridge, trees and rocks, as GLB. |
 | `models/angkot/` | A student, an old man, a driver and a rooster in named parts, their bag and backpack, the minibus cabin, a road sign, a tree and a house, as GLB. |
@@ -36,6 +48,8 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 | `sprites/es-teh/` | 41 sprites from the ice tea film: a student and an iced tea seller in their moods and arm poses, his thesis, day notes, word boards, ice, ice pick, glasses and speech bubbles. |
 | `sprites/picture-day/` | 35 sprites from the braid film: a bearded dad, his daughter, her hair from wild to two braids, a dog with a braid, lime strings, a school photo print. |
 | `sprites/squire/` | 18 poses of a young squire, the old knight, a person from behind, a lantern, three banners. Drawn by the painted-2d rig. |
+| `sprites/dinner-dad/` | 27 poses and 14 props from the dinner film: a boyfriend, a strict little sister, her big sister and their dad, a yellow note, a photo, flowers, a roast and a pot with soft steam. |
+| `sprites/kapan-nikah/` | 16 people and 11 props from a Bahasa comedy: an aunt, her nephew, five relatives, a yellow scooter, two helmets and a sandal. |
 | `looks/halve/` | The Halve look: `halve-dna.json` (design DNA with colours measured from the brand's own files), `motion-spec.md` (timing, easing and camera rules), `look-board.html` (the look on one page), `halve-logo.svg`. |
 | `looks/halve/door-fold/` | The mark opening like a door and folding shut along its stepped line. |
 | `parts/chat-ui/` | Composer with typing caret, message bubble, streamed answer, saved-chats rail, arrow pointer. No brand. |
@@ -54,6 +68,8 @@ See every asset with a picture in the **[catalogue](CATALOGUE.md)**.
 | `rigs/voice-fit/` | Fits a finished animation to new voices with one time map, and cuts takes at quiet points. |
 | `rigs/voice-picker/` | A page that puts takes next to each other: listen, choose, copy the answer, and hear them together with the music. |
 | `rigs/film-cover/` | A cover from one picture and one line, safe inside the profile grid's crop. |
+| `models/block-world/` | The things of a block-world comedy as GLB: roof, tank, washing line, earths, dust, blocks, phone, stars. |
+| `rigs/block-world/` | Two block-game men (GLB and code), their moves, the look and fast headless drawing. |
 | `previews/` | Preview pictures for the catalogue. |
 | `practices/rega-reels.md` | The playbook: the build flow, story rules, camera and motion, how drawn people must move and hold things, music, and the review loop. Written from what went right and wrong on a real run. |
 | `practices/story-skills/` | Three Claude skills that check a Reel's opening, its story, and if the ending pays the opening. Based on Artem Novitckii's content-skills (MIT). |

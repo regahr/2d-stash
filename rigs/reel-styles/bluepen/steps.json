@@ -1,0 +1,87 @@
+{
+ "name": "Blue pen scribble",
+ "say": "Drawn with one blue pen in loops, like a doodle in class, good for school, office and secret thoughts.",
+ "like": [
+  88
+ ],
+ "steps": [
+  {
+   "title": "Take squared paper",
+   "line": "A school sheet with punched holes",
+   "what": "Start with a pale squared page with holes down the side.",
+   "why": "It says at once that someone drew this in class.",
+   "right": "The squares are faint and never fight the pen."
+  },
+  {
+   "title": "Sketch the outlines",
+   "line": "Quick lines, gone over twice",
+   "what": "Draw every shape twice in quick, loose lines that overshoot a little.",
+   "why": "It looks like a hand, not a ruler.",
+   "right": "The two lines never sit exactly on each other."
+  },
+  {
+   "title": "Loop in the volume",
+   "line": "Small curls fill each shape",
+   "what": "Scribble small loops inside each shape.",
+   "why": "The loops give body and show the round form.",
+   "right": "Paper shows between the loops, most on faces."
+  },
+  {
+   "title": "Loop more for shadow",
+   "line": "Tighter curls on the dark side",
+   "what": "Go over the shaded sides again with closer loops.",
+   "why": "More ink reads as shadow.",
+   "right": "One side of each shape is clearly darker."
+  },
+  {
+   "title": "Press hard for black",
+   "line": "Hair, stripes and dark bits",
+   "what": "Scrub the hair and the cat's stripes until they are nearly solid.",
+   "why": "The darkest marks tell the man and cat apart from the rest.",
+   "right": "They are deep blue with tiny flecks of paper."
+  },
+  {
+   "title": "Draw the faces",
+   "line": "Big eyes with clean space around",
+   "what": "Draw large eyes, noses, mouths and whiskers, with bare paper around the eyes.",
+   "why": "The faces stay readable inside the scribble.",
+   "right": "Eyes are big and pale. A mistake seen here: a shaded nose looked like a box."
+  },
+  {
+   "title": "Let the coffee fly",
+   "line": "A dark scribbled splash on the rim",
+   "what": "Draw a short wide splash with round bumps, then scrub it nearly solid with loops. Add a few loose drops.",
+   "why": "The darkest tangle pulls the eye to the spill.",
+   "right": "The top edge stays loose and curly. A mistake seen here: one long coil looked like a metal spring."
+  },
+  {
+   "title": "Doodle in the margin",
+   "line": "Mouse, star, plane, fish and spiral",
+   "what": "Fill the empty space under the desk with little drawings, with no letters.",
+   "why": "It adds the feeling of a bored hand at work.",
+   "right": "They are light and simple, so the scene stays first."
+  },
+  {
+   "title": "Redraw it as it moves",
+   "line": "Lines jitter about eight times a second",
+   "what": "Draw the picture again about eight times a second, with the outlines never quite the same.",
+   "why": "The page feels alive, like a flip book.",
+   "right": "Lines wiggle while the loops stay with their shapes. A white gap keeps the cat clear of the shirt.",
+   "at": 2.3,
+   "pics": [
+    {
+     "file": "step-9a.png",
+     "say": "The outlines drawn one way"
+    },
+    {
+     "file": "step-9b.png",
+     "say": "A moment later, drawn again"
+    },
+    {
+     "file": "step-9.png",
+     "say": "The finished picture"
+    }
+   ]
+  }
+ ]
+}

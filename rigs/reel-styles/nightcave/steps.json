@@ -1,0 +1,22 @@
+{
+ "name": "Quiet night with warm glows",
+ "say": "A dark quiet room with a candle and a big moon, good for late night stories.",
+ "steps": [
+  {
+   "title": "Lay the dark shapes",
+   "line": "Soft shapes in a dim blue room."
+  },
+  {
+   "title": "Open the night sky",
+   "line": "Moon, stars and hills in the window."
+  },
+  {
+   "title": "Light the candle",
+   "line": "A warm edge on everyone near it."
+  },
+  {
+   "title": "Add moon edges and air",
+   "line": "Cool edges, floating specks and grain."
+  }
+ ]
+}

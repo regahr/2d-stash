@@ -1,0 +1,69 @@
+{
+ "name": "Two-ink poster",
+ "say": "Only blue and pink ink with small dots, for young, music and campus stories.",
+ "like": [
+  470
+ ],
+ "steps": [
+  {
+   "title": "Lay out the blue",
+   "line": "One drum carries only blue",
+   "what": "Everything that will print blue is drawn, light places as pale blue and dark places as full blue.",
+   "why": "The blue alone already tells who is who.",
+   "right": "The man is blue, and the cat is only a pale hole with stripes."
+  },
+  {
+   "title": "Break blue into dots",
+   "line": "Pale areas become small dots",
+   "what": "Every pale tone is turned into dots: bigger where darker, smaller where lighter.",
+   "why": "Dots are how one ink makes many shades.",
+   "right": "The dots on the man's face are finer than elsewhere, so it stays readable."
+  },
+  {
+   "title": "Print the pink",
+   "line": "The second ink, on its own",
+   "what": "The second ink is pink: the cat, the big circle, the cheeks and half of the coffee.",
+   "why": "Seeing it alone shows that each ink is a separate print.",
+   "right": "The cat is the strongest pink shape, and the man is a blank gap."
+  },
+  {
+   "title": "Stack the two inks",
+   "line": "Where they meet, violet appears",
+   "what": "Pink is printed over blue.",
+   "why": "A third, dark colour comes free from the overlap.",
+   "right": "The coffee, the stripes and the desk turn violet."
+  },
+  {
+   "title": "Slip the pink",
+   "line": "Pink lands slightly off",
+   "what": "The pink print is moved a little to one side.",
+   "why": "The small miss gives the poster its handmade charm.",
+   "right": "Thin pink and blue edges show, and the coffee has one of each. With the two blobs far apart, they first read as two spills."
+  },
+  {
+   "title": "Move like reprints",
+   "line": "Each pose lands a bit differently",
+   "what": "The picture changes many times a second, and the pink slips to a new spot each time. The dots stay fixed on the page.",
+   "why": "It feels like a pile of fresh prints being flipped.",
+   "right": "Edges shiver very slightly and the faces stay steady.",
+   "pics": [
+    {
+     "file": "step-6a.png",
+     "say": "One print"
+    },
+    {
+     "file": "step-6b.png",
+     "say": "The next print"
+    }
+   ],
+   "at": 2.3
+  },
+  {
+   "title": "Add paper and grain",
+   "line": "Patchy ink on rough paper",
+   "what": "The ink gets specks and uneven patches, on warm off-white paper.",
+   "why": "It looks like it came out of a print machine, not a screen.",
+   "right": "Solid areas are a bit mottled. The cup stays pale and the coffee dark."
+  }
+ ]
+}

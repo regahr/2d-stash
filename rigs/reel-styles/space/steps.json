@@ -1,0 +1,22 @@
+{
+ "name": "Glowing space",
+ "say": "Bright shapes and a window onto planets, good for big dreamy ideas.",
+ "steps": [
+  {
+   "title": "Build simple shapes",
+   "line": "Grey blocks show where everything goes."
+  },
+  {
+   "title": "Blend the colours",
+   "line": "Each shape gets colours that fade smoothly."
+  },
+  {
+   "title": "Open up the sky",
+   "line": "Planets and stars fill the big window."
+  },
+  {
+   "title": "Turn on the glow",
+   "line": "Bright edges and soft light finish it."
+  }
+ ]
+}

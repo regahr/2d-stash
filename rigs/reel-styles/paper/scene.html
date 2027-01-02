@@ -1,0 +1,271 @@
+<!doctype html><meta charset="utf-8">
+<style>html,body{margin:0;background:#e8ddc0}canvas{display:block}</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="story.js"></script>
+<script>
+const c = document.getElementById('c'), g = c.getContext('2d');
+const rnd = (a, b = 0, d = 0) => { let h = Math.imul(a | 0, 374761393) ^ Math.imul(b | 0, 668265263) ^ Math.imul(d | 0, 1274126177); h = Math.imul(h ^ (h >>> 13), 1103515245); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+let step = 0, cam = 0, flat = false, lift = 1, plain = false;   // the picture moves 12 times a second
+
+// a cut or torn edge: the outline, broken into short pieces and nudged
+function jag(pts, amp, len, seed) {
+  const out = [];
+  pts.forEach((p, i) => {
+    const q = pts[(i + 1) % pts.length], L = Math.hypot(q[0] - p[0], q[1] - p[1]), n = Math.max(1, Math.round(L / len));
+    for (let k = 0; k < n; k++) out.push([p[0] + (q[0] - p[0]) * k / n + (rnd(seed, i, k) - 0.5) * 2 * amp, p[1] + (q[1] - p[1]) * k / n + (rnd(seed + 7, i, k) - 0.5) * 2 * amp]);
+  });
+  return out;
+}
+const path = (pts, cx = g) => { cx.beginPath(); pts.forEach((p, i) => (i ? cx.lineTo(p[0], p[1]) : cx.moveTo(p[0], p[1]))); cx.closePath(); };
+const oval = (x, y, rx, ry, n = 40, rot = 0) => Array.from({ length: n }, (_, i) => { const a = i / n * 2 * Math.PI, X = Math.cos(a) * rx, Y = Math.sin(a) * ry; return [x + X * Math.cos(rot) - Y * Math.sin(rot), y + X * Math.sin(rot) + Y * Math.cos(rot)]; });
+const rect = (x, y, w, h) => [[x, y], [x + w, y], [x + w, y + h], [x, y + h]];
+
+let grain;
+function grainPattern() {
+  if (!grain) {
+    const k = document.createElement('canvas'); k.width = k.height = 320; const x = k.getContext('2d');
+    for (let i = 0; i < 5200; i++) { x.fillStyle = rnd(i, 9) > 0.5 ? 'rgba(0,0,0,0.10)' : 'rgba(255,255,255,0.22)'; x.fillRect(rnd(i, 1) * 320, rnd(i, 2) * 320, 1 + rnd(i, 3) * 2.4, 1 + rnd(i, 4) * 1.4); }
+    grain = g.createPattern(k, 'repeat');
+  }
+  return grain;
+}
+function shade(pts) {   // grain and a soft light from the window side (top right)
+  g.save(); path(pts); g.clip();
+  g.fillStyle = grainPattern(); g.fillRect(-600, -600, 2300, 3200);
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  const l = g.createLinearGradient(Math.max(...xs), Math.min(...ys), Math.min(...xs), Math.max(...ys));
+  l.addColorStop(0, 'rgba(255,250,225,0.14)'); l.addColorStop(0.5, 'rgba(0,0,0,0)'); l.addColorStop(1, 'rgba(20,10,30,0.16)');
+  g.fillStyle = l; g.fillRect(-600, -600, 2300, 3200); g.restore();
+}
+// one piece of paper: drop shadow (deeper = closer to us), white torn edge, colour
+function paper(pts, col, { rim = 9, depth = 16, seed = 1, amp = 2.5, len = 22, inner = 1.5 } = {}) {
+  const white = jag(pts, amp, len, seed);
+  depth = plain ? 0 : depth * lift;
+  if (depth) { g.save(); g.shadowColor = 'rgba(25,15,10,0.42)'; g.shadowBlur = depth * 0.9; g.shadowOffsetX = -depth * 0.6; g.shadowOffsetY = depth; }
+  g.lineJoin = 'round';
+  if (rim) { g.strokeStyle = '#fbf8ee'; g.lineWidth = rim * 2; path(white); g.stroke(); }
+  g.fillStyle = rim ? '#fbf8ee' : col; path(white); g.fill();
+  if (depth) g.restore();
+  const body = jag(pts, inner, len * 0.8, seed + 31);
+  g.fillStyle = col; path(body); g.fill(); shade(body);
+  if (plain && rim) { g.strokeStyle = 'rgba(45,42,38,0.55)'; g.lineWidth = 3; path(white); g.stroke(); }
+}
+// newspaper print: the piece is painted in greys first, then redrawn as black dots on white paper
+const k = document.createElement('canvas'); k.width = 1080; k.height = 1920;
+const kg = k.getContext('2d', { willReadFrequently: true });
+function printed(pts, tone, { rim = 11, depth = 16, seed = 1, amp = 2, gap = 10, base = '#f1ede0' } = {}) {
+  paper(pts, plain ? '#f1ede0' : base, { rim, depth, seed, amp, inner: 0.6 });
+  if (plain) return;
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  const x0 = Math.max(0, Math.floor(Math.min(...xs))), y0 = Math.max(0, Math.floor(Math.min(...ys))), x1 = Math.min(1080, Math.ceil(Math.max(...xs))), y1 = Math.min(1920, Math.ceil(Math.max(...ys)));
+  if (x1 <= x0 || y1 <= y0) return;
+  kg.fillStyle = '#fff'; kg.fillRect(x0, y0, x1 - x0, y1 - y0); tone(kg);
+  const d = kg.getImageData(x0, y0, x1 - x0, y1 - y0).data, W = x1 - x0;
+  g.save(); path(pts); g.clip(); g.fillStyle = '#141416'; g.beginPath();
+  for (let row = 0, y = y0; y < y1 + gap; y += gap * 0.866, row++) for (let x = x0 + (row % 2) * gap / 2; x < x1 + gap; x += gap) {
+    const px = Math.min(x1 - 1, Math.max(x0, Math.round(x))), py = Math.min(y1 - 1, Math.max(y0, Math.round(y)));
+    const dark = 1 - d[((py - y0) * W + px - x0) * 4] / 255;
+    if (dark > 0.03) { const r = gap * 0.62 * Math.sqrt(dark); g.moveTo(x + r, y); g.arc(x, y, r, 0, 7); }
+  }
+  g.fill(); g.restore();
+}
+const grey = (v) => `rgb(${v},${v},${v})`;
+const round = (x, cx, cy, r, inside, outside) => (cx2) => { const l = cx2.createRadialGradient(x, cy, r * 0.15, cx, cy, r); l.addColorStop(0, grey(inside)); l.addColorStop(1, grey(outside)); cx2.fillStyle = l; cx2.fillRect(0, 0, 1080, 1920); };
+const solid = (pts, col) => { g.fillStyle = col; path(pts); g.fill(); };
+const marker = (pts, w, col) => { g.strokeStyle = col; g.lineWidth = w; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length - 1; i++) g.quadraticCurveTo(pts[i][0], pts[i][1], (pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2); g.lineTo(pts.at(-1)[0], pts.at(-1)[1]); g.stroke(); };
+// camera slide and push: the nearer the layer, the more it moves, grows and lifts off the paper behind it
+function layer(depth, height, fn) {
+  const d = flat ? 0 : depth, k = 1 + 0.055 * d * cam, x = 80 * d * (0.5 - cam);
+  g.save(); g.translate(540 + x, 1150); g.scale(k, k); g.translate(-540, -1150); lift = height; fn(); g.restore(); lift = 1;
+}
+
+function background() {
+  g.fillStyle = '#e8ddc0'; g.fillRect(0, 0, 1080, 1920);
+  layer(0.03, 1, () => {
+    g.strokeStyle = 'rgba(150,125,85,0.38)'; g.lineWidth = 3;
+    for (let x = -150; x < 1240; x += 92) { g.beginPath(); g.moveTo(x, -100); g.lineTo(x, 2050); g.stroke(); }
+    for (let y = -52; y < 2050; y += 92) { g.beginPath(); g.moveTo(-200, y); g.lineTo(1280, y); g.stroke(); }
+  });
+  shade(rect(0, 0, 1080, 1920));
+}
+function sheets() {
+  layer(0.15, 0.6, () => paper([[-260, 560], [300, 470], [700, 330], [1340, 140], [1340, 1470], [760, 1520], [360, 1470], [-260, 1600]], '#2d5f8b', { rim: 8, depth: 14, seed: 3, amp: 9, len: 34, inner: 4 }));
+}
+function near() {   // closest to the camera: red piece, newspaper scrap (grey bars only, no words), one blurred strip
+  layer(1.6, 2.3, () => paper([[570, 1690], [830, 1625], [1340, 1530], [1340, 2250], [540, 2250]], '#c8372d', { rim: 9, depth: 18, seed: 5, amp: 9, len: 30, inner: 4 }));
+  layer(1.6, 2.3, () => {
+    paper([[-260, 1610], [250, 1575], [530, 1625], [505, 2250], [-260, 2250]], '#f2ecd8', { rim: 9, depth: 20, seed: 8, amp: 8, len: 28, inner: 4 });
+    for (let col = 0; col < 2; col++) for (let i = 0; i < 9; i++) { g.fillStyle = i ? '#8b8678' : '#4d4940'; g.fillRect(24 + col * 236, 1660 + i * 30, (i % 4 === 3 ? 120 : 205) + rnd(i, col) * 12, i ? 11 : 22); }
+  });
+  layer(2.6, 3, () => { g.filter = 'blur(9px)';
+    paper([[-430, 1560], [-120, 1575], [180, 1740], [430, 1850], [640, 2080], [700, 2300], [380, 2300], [190, 2010], [-80, 1830], [-430, 1760]], '#e2a42c', { rim: 16, depth: 24, seed: 9, amp: 11, len: 40, inner: 6 });
+    g.filter = 'none'; });
+}
+function window_() {
+  layer(0.15, 0.8, () => {
+    paper(rect(648, 255, 314, 388), '#a9d3e0', { rim: 16, depth: 20, seed: 11 });
+    solid([[668, 560], [948, 330], [948, 430], [760, 624], [668, 624]], 'rgba(255,255,255,0.28)');
+    paper([[797, 252], [815, 253], [812, 646], [794, 645]], '#fbf8ee', { rim: 0, depth: 6, seed: 12 });
+    paper([[646, 440], [964, 436], [964, 456], [646, 460]], '#fbf8ee', { rim: 0, depth: 6, seed: 13 });
+    paper(rect(622, 648, 366, 34), '#e9e2cc', { rim: 6, depth: 14, seed: 14 });
+  });
+}
+function person(s) {
+  const hx = 322, hy = 650, q = s.typing;
+  layer(0.45, 1.1, () => {
+    printed([[290, 760], [354, 760], [362, 850], [284, 850]], (x) => { x.fillStyle = grey(190); x.fillRect(0, 0, 1080, 1920); }, { seed: 20, depth: 6, rim: 8 });
+    const torso = [[280, 826], [322, 872], [368, 826], [448, 866 + q], [486, 970 + q], [506, 1250], [142, 1250], [164, 960 - q], [202, 866 - q]];
+    printed(torso, (x) => { round(400, 340, 960, 360, 250, 150)(x); x.strokeStyle = grey(10); x.lineWidth = 9;
+      for (const l of [[[280, 830], [322, 880], [368, 830]], [[212, 920], [196, 1080], [210, 1240]], [[436, 920], [456, 1080], [444, 1240]]]) { x.beginPath(); x.moveTo(...l[0]); x.lineTo(...l[1]); x.lineTo(...l[2]); x.stroke(); } }, { seed: 21, depth: 20, base: '#7ba6e8' });
+    g.save(); g.translate(hx + s.headX, hy + 130 + s.headY); g.rotate(s.tilt); g.translate(-hx, -hy - 130);
+    for (const sx of [-1, 1]) printed(oval(hx + sx * 142, hy + 24, 28, 38), (x) => { x.fillStyle = grey(205); x.fillRect(0, 0, 1080, 1920); }, { rim: 7, depth: 6, seed: 23 });
+    const head = oval(hx, hy, 140, 150);
+    printed(head, round(hx + 40, hx, hy, 190, 252, 168), { seed: 22, depth: 14 });
+    const hair = [[hx - 150, hy + 20], [hx - 158, hy - 76], [hx - 122, hy - 146], [hx - 70, hy - 152], [hx - 34, hy - 198], [hx + 40, hy - 172], [hx + 80, hy - 184], [hx + 104, hy - 140], [hx + 150, hy - 110], [hx + 154, hy - 40], [hx + 138, hy + 18], [hx + 112, hy - 58], [hx + 70, hy - 96], [hx + 52, hy - 66], [hx + 20, hy - 98], [hx - 40, hy - 92], [hx - 60, hy - 70], [hx - 108, hy - 76]];
+    printed(hair, (x) => { round(hx + 50, hx, hy - 130, 180, 90, 8)(x); x.strokeStyle = grey(215); x.lineWidth = 7; x.lineCap = 'round';
+      for (let i = 0; i < 9; i++) { x.beginPath(); x.moveTo(hx - 110 + i * 27, hy - 112 - Math.sin(i / 8 * 3.14) * 46); x.quadraticCurveTo(hx - 100 + i * 27, hy - 140 - Math.sin(i / 8 * 3.14) * 38, hx - 70 + i * 27, hy - 142 - Math.sin(i / 8 * 3.14) * 30); x.stroke(); } }, { seed: 24, depth: 12, gap: 9 });
+    if (plain) paper(hair, '#1d1c1f', { rim: 9, depth: 0, seed: 24, amp: 2 });
+    // face: solid cut shapes, so it reads on a small phone
+    for (const dx of [-56, 58]) {
+      const ex = hx + dx, ey = hy + 4, big = 1 + 0.16 * s.brow, sx = dx < 0 ? -1 : 1;
+      solid(oval(ex, ey, 40 * big, 45 * big), '#141416'); solid(oval(ex, ey, 33 * big, 38 * big), '#fffdf5');
+      solid(oval(ex + s.eyeX * 14, ey + s.eyeY * 16, 16 - 2.5 * s.brow, 17 - 2.5 * s.brow), '#141416');
+      solid(oval(ex + s.eyeX * 14 - 5, ey + s.eyeY * 16 - 6, 4.5, 4.5), '#fffdf5');
+      const by = hy - 58 - 20 * s.brow;
+      paper([[ex - 36, by + sx * 7 * s.brow - 2], [ex, by - 14], [ex + 36, by - sx * 7 * s.brow - 2], [ex + 34, by - sx * 7 * s.brow + 12], [ex, by + 2], [ex - 34, by + sx * 7 * s.brow + 12]], '#141416', { rim: 0, depth: 4, seed: 25, amp: 1, inner: 0.5 });
+    }
+    marker([[hx + 2, hy + 26], [hx + 20, hy + 56], [hx, hy + 60]], 7, '#141416');
+    if (s.open > 0.15) { solid(oval(hx + 6, hy + 102, 34 + 4 * s.open, 14 + 30 * s.open), '#fbf8ee'); solid(oval(hx + 6, hy + 102, 25 + 4 * s.open, 7 + 29 * s.open), '#161012'); solid(oval(hx + 6, hy + 110 + 16 * s.open, 15, 9 * s.open), '#c8372d'); }
+    else marker([[hx - 24, hy + 98], [hx + 4, hy + 108], [hx + 32, hy + 96]], 9, '#141416');
+    g.restore();
+  });
+}
+function desk() {
+  layer(1, 1.6, () => {
+    for (const [x, seed] of [[66, 41], [792, 42]]) paper([[x, 1300], [x + 44, 1300], [x + 40, 1830], [x + 6, 1828]], '#8a5530', { rim: 7, depth: 18, seed });
+    paper([[-70, 1238], [EDGE, 1238], [EDGE - 4, 1316], [-70, 1324]], '#b97a45', { rim: 8, depth: 30, seed: 43, amp: 2 });
+    g.strokeStyle = 'rgba(80,42,18,0.45)'; g.lineWidth = 4;
+    for (const [x, y, w] of [[20, 1262, 250], [330, 1290, 300], [600, 1260, 230], [90, 1302, 140]]) { g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + w / 2, y - 9, x + w, y + 2); g.stroke(); }
+  });
+}
+function laptop(s) {
+  layer(1, 1.6, () => {
+    solid(oval(292, 1240, 215, 15), 'rgba(40,18,5,0.34)');
+    paper([[88, 964], [420, 960], [464, 1218], [134, 1222]], '#8e939d', { rim: 9, depth: 22, seed: 51, amp: 1.5 });
+    paper([[132, 1218], [480, 1214], [494, 1240], [128, 1242]], '#c4c7cd', { rim: 5, depth: 8, seed: 52, amp: 1 });
+    paper(oval(276, 1092, 30, 30, 18), '#e9e2cc', { rim: 0, depth: 5, seed: 53, amp: 1.5 });
+  });
+}
+function cat(s) {
+  const orange = '#f59a35';
+  layer(1, 1.6, () => {
+    solid(oval(596, 1238, 165, 16), 'rgba(40,18,5,0.4)');
+    const tail = [[566, 1232], [470, 1236], [406, 1202], [374, 1134], [382, 1062], [420, 1026], [452, 1040], [430, 1072], [424, 1122], [446, 1168], [496, 1188], [566, 1180]];
+    const stripe = (x, pts, w) => { x.strokeStyle = grey(8); x.lineWidth = w; x.lineCap = 'round'; x.beginPath(); x.moveTo(...pts[0]); x.quadraticCurveTo(...pts[1], ...pts[2]); x.stroke(); };
+    printed(tail, (x) => { x.fillStyle = grey(212); x.fillRect(0, 0, 1080, 1920); [[[376, 1130], [404, 1130], [436, 1118]], [[398, 1194], [414, 1172], [446, 1162]], [[476, 1236], [478, 1208], [492, 1184]], [[382, 1066], [406, 1076], [430, 1070]]].forEach((p) => stripe(x, p, 24)); }, { seed: 61, base: orange, depth: 16 });
+    const body = [[566, 950], [672, 964], [726, 1066], [742, 1190], [714, 1238], [600, 1240], [500, 1238], [478, 1150], [502, 1024]];
+    printed(body, (x) => { round(640, 610, 1080, 210, 244, 178)(x); x.fillStyle = grey(255); x.beginPath(); x.ellipse(600, 1110, 52, 84, 0, 0, 7); x.fill();
+      [[[482, 1044], [520, 1056], [548, 1040]], [[478, 1102], [514, 1116], [540, 1104]], [[484, 1164], [516, 1176], [540, 1164]], [[730, 1100], [706, 1112], [686, 1100]], [[740, 1164], [716, 1172], [696, 1160]]].forEach((p) => stripe(x, p, 20)); }, { seed: 62, base: orange, depth: 18 });
+    printed([[560, 1140], [592, 1140], [598, 1220], [616, 1240], [550, 1240], [556, 1216]], (x) => { x.fillStyle = grey(235); x.fillRect(0, 0, 1080, 1920); }, { rim: 7, depth: 8, seed: 63, base: orange });
+    const p = s.paw, u = s.raise, mix = (d, o) => d.map((a, i) => [a[0] + (o[i][0] - a[0]) * u, a[1] + (o[i][1] - a[1]) * u]);
+    const leg = mix([[630, 1076], [652, 1080], [684, 1112], [690, 1170], [692, 1200], [714, 1222], [706, 1240], [664, 1240], [650, 1214], [642, 1170], [626, 1130], [620, 1096]],
+      [[650, 1060], [684, 1068], [722, 1096], [p - 42, 1118], [p - 10, 1112], [p + 6, 1138], [p - 12, 1166], [p - 52, 1168], [698, 1166], [658, 1156], [636, 1122], [632, 1084]]);
+    const s1 = mix([[628, 1128], [660, 1140], [690, 1132]], [[718, 1090], [736, 1128], [716, 1170]]), s2 = mix([[640, 1172], [668, 1184], [694, 1176]], [[760, 1096], [776, 1130], [758, 1174]]);
+    const [[px, py]] = mix([[686, 1222]], [[p - 16, 1138]]);
+    printed(leg, (x) => { x.fillStyle = grey(222); x.fillRect(0, 0, 1080, 1920); stripe(x, s1, 20); stripe(x, s2, 17); x.fillStyle = grey(255); x.beginPath(); x.ellipse(px, py, 38, 28, 0, 0, 7); x.fill(); }, { rim: 9, depth: 14, seed: 64, base: orange });
+    for (const dy of [0, 16]) { const [a, b] = mix([[674 + dy, 1216], [674 + dy, 1234]], [[p - 26, 1131 + dy], [p, 1133 + dy]]); marker([a, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], b], 5, '#141416'); }
+    // head
+    const hx = 622, hy = 894;
+    g.save(); g.translate(hx - 30 * s.turn, hy + 90); g.rotate(-0.17 * s.turn); g.translate(-hx, -hy - 90);
+    for (const sx of [-1, 1]) {
+      printed([[hx + sx * 122, hy - 8], [hx + sx * 116, hy - 150], [hx + sx * 24, hy - 90]], (x) => { x.fillStyle = grey(180); x.fillRect(0, 0, 1080, 1920); }, { rim: 9, depth: 10, seed: 65 + sx, base: orange });
+      paper([[hx + sx * 100, hy - 58], [hx + sx * 99, hy - 118], [hx + sx * 56, hy - 84]], '#e99a8c', { rim: 0, depth: 0, seed: 68, amp: 1 });
+    }
+    printed(oval(hx, hy, 128, 108), (x) => { round(hx + 30, hx, hy, 160, 250, 190)(x); x.fillStyle = grey(255); x.beginPath(); x.ellipse(hx, hy + 46, 66, 42, 0, 0, 7); x.fill();
+      for (const d of [-32, 0, 32]) stripe(x, [[hx + d, hy - 108], [hx + d * 0.9, hy - 84], [hx + d * 0.7, hy - 56]], 17);
+      for (const sx of [-1, 1]) { stripe(x, [[hx + sx * 132, hy + 6], [hx + sx * 106, hy + 14], [hx + sx * 84, hy + 10]], 14); stripe(x, [[hx + sx * 126, hy + 40], [hx + sx * 102, hy + 40], [hx + sx * 86, hy + 32]], 13); } }, { seed: 69, base: orange, depth: 20 });
+    g.translate(-28 * s.turn, 0);
+    for (const sx of [-1, 1]) {
+      const ex = hx + sx * 52, ey = hy - 6, shut = 1 - s.lid;
+      if (shut > 0.93) { marker([[ex - 34, ey + 4], [ex, ey + 30], [ex + 34, ey + 4]], 12, '#141416'); continue; }
+      const eye = oval(ex, ey + 12, 35, 30), edge = ey - 18 + shut * 58;
+      solid(oval(ex, ey + 12, 41, 36), '#141416'); solid(eye, '#f7cf3d');
+      g.save(); path(eye); g.clip();
+      solid(oval(ex + s.catLook * 15, ey + 16, 10, 25), '#141416');
+      solid(rect(ex - 40, ey - 30, 80, edge - (ey - 30)), plain ? '#e9e4d6' : '#f7b25c'); solid(rect(ex - 40, edge - 4, 80, 11), '#141416');
+      g.restore();
+    }
+    paper([[hx - 17, hy + 28], [hx + 17, hy + 28], [hx, hy + 46]], '#d4576a', { rim: 0, depth: 3, seed: 71, amp: 0.8 });
+    const up = 8 * s.pleased;
+    marker([[hx - 40 - up, hy + 60 - up], [hx - 20, hy + 76], [hx, hy + 56], [hx, hy + 46], [hx, hy + 56], [hx + 20, hy + 76], [hx + 40 + up, hy + 60 - up]], 7, '#141416');
+    for (const sx of [-1, 1]) for (const [a, b] of [[32, 16], [52, 56]]) { marker([[hx + sx * 68, hy + a], [hx + sx * 120, hy + (a + b) / 2 - 5], [hx + sx * 172, hy + b]], 8, '#fbf8ee'); marker([[hx + sx * 68, hy + a], [hx + sx * 120, hy + (a + b) / 2 - 5], [hx + sx * 172, hy + b]], 3, '#141416'); }
+    g.restore();
+  });
+}
+function cup(s) {
+  layer(1, 1.6, () => {
+    const { x, y, rot } = s.cup;
+    if (s.splash < 0) solid(oval(x, 1238, 76, 10), 'rgba(40,18,5,0.4)');
+    const spin = (pts) => pts.map(([a, b]) => [x + a * Math.cos(rot) - b * Math.sin(rot), y + a * Math.sin(rot) + b * Math.cos(rot)]);
+    paper(spin([[54, -46], [98, -44], [112, -6], [96, 34], [50, 44], [52, 20], [82, 12], [86, -8], [76, -22], [54, -22]]), '#2b8f89', { rim: 7, depth: 16, seed: 81, amp: 1.2 });
+    paper(spin([[-62, -74], [62, -74], [52, 74], [-52, 74]]), '#2fa9a0', { rim: 9, depth: 24, seed: 82, amp: 1.5 });
+    solid(spin([[-44, -54], [-24, -54], [-20, 58], [-36, 58]]), 'rgba(255,255,255,0.4)');
+    paper(spin(oval(0, -74, 62, 18)), '#4a2716', { rim: 6, depth: 4, seed: 83, amp: 1 });
+    if (!plain && s.splash >= 0 && s.splash < 0.75) {
+      const u = s.splash, [mx, my] = spin([[0, -80]])[0], kk = Math.min(1, 0.4 + u / 0.16), h = (95 + Math.min(u, 0.45) * 520) * kk;
+      // one pour: a stream that curls back over the falling cup, thin in the neck, round at the end
+      const bez = (v, a, b, c, d) => (1 - v) ** 3 * a + 3 * (1 - v) ** 2 * v * b + 3 * (1 - v) * v * v * c + v ** 3 * d;
+      const L = [], R = [], g2 = Math.min(1, u / 0.3);   // it leaves the cup as a straight tongue, then curls back
+      for (let k = 0; k <= 24; k++) {
+        const v = k / 24, at = (w) => [bez(w, mx, mx + 40 + 35 * g2, mx + 60 - 40 * g2, mx + 58 - 124 * g2), bez(w, my + 8, my - h * 0.5, my - h * 0.95, my - h * 0.95)];
+        const [x, y] = at(v), [x2, y2] = at(v + 0.01), d = Math.hypot(x2 - x, y2 - y) || 1, nx = -(y2 - y) / d, ny = (x2 - x) / d;
+        const w = (v < 0.7 ? 34 - 24 * (v / 0.7) : 10 + 20 * Math.sin((v - 0.7) / 0.3 * 2.2)) * (1 + 0.16 * Math.sin(v * 17) * g2) * (0.55 + 0.45 * g2);
+        L.push([x + nx * w, y + ny * w]); R.unshift([x - nx * w, y - ny * w]);
+      }
+      paper([...L, ...R], '#4f2a15', { rim: 6, depth: 12, seed: 84, amp: 1.2, len: 12, inner: 0.8 });
+      if (g2 > 0.6) marker([[mx + 14, my - h * 0.16], [mx + 38, my - h * 0.42], [mx + 30, my - h * 0.66]], 6, 'rgba(255,225,190,0.55)');
+      [[-420, -1050, 14], [-330, -520, 10], [330, -900, 9]].forEach(([vx, vy, r], i) => u > 0.12 && paper(oval(mx + vx * (u * 0.55 + 0.09), my - 40 + vy * (u * 0.6 + 0.06) + 3400 * u * u, r, r * 1.25, 16), '#4f2a15', { rim: 4, depth: 8, seed: 85 + i, amp: 0.6 }));
+    }
+  });
+}
+function ring(s) {   // the yellow hand-drawn circle, drawn on when the cup starts to go
+  const u = Math.min(1, Math.max(0, (s.t - 1.83) / 0.34)), off = Math.min(1, Math.max(0, (s.t - 2.4) / 0.25)); if (!u || off >= 1) return;
+  const pts = []; const n = Math.round(62 * u);
+  for (let i = Math.round(62 * off); i <= n; i++) { const a = -2.3 + i / 62 * 7.6, wob = 1 + 0.05 * Math.sin(a * 2.3) + i * 0.0011; pts.push([894 + Math.cos(a) * 148 * wob, 1130 + Math.sin(a) * 170 * wob]); }
+  if (pts.length > 2) { g.save(); g.shadowColor = 'rgba(25,15,10,0.35)'; g.shadowBlur = 8; g.shadowOffsetX = -7; g.shadowOffsetY = 11; marker(pts, 17, '#ffd92e'); g.restore(); }
+}
+// step 0: the film. 1: background papers. 2: bare cut pieces. 3: the sheets pulled apart. 4: the finished picture.
+window.draw = (t, mode = 0) => {
+  step = Math.floor(t * 12 + 1e-6); const q = step / 12, s = story(q); s.t = q;
+  const u = Math.min(1, q / (47 / 12)); cam = u * u * (3 - 2 * u) * 0.5 + u * 0.5;
+  flat = false; plain = false; c.style.display = 'block'; document.getElementById('apart')?.remove(); g.clearRect(0, 0, 1080, 1920);
+  const wall = () => { background(); sheets(); window_(); };
+  const table = () => { desk(); laptop(s); cat(s); cup(s); };
+  if (mode === 1) { wall(); near(); return; }
+  if (mode === 2) {   // a cutting mat under the bare pieces
+    plain = true; flat = true;
+    g.fillStyle = '#33514a'; g.fillRect(0, 0, 1080, 1920); g.strokeStyle = 'rgba(255,255,255,0.14)'; g.lineWidth = 3;
+    for (let x = 34; x < 1080; x += 92) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 1920); g.stroke(); }
+    for (let y = 40; y < 1920; y += 92) { g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); }
+    person(s); table(); return;
+  }
+  if (mode === 3) return apart([wall, () => person(s), () => { table(); layer(1, 1.6, () => ring(s)); }, near]);
+  wall(); person(s); table(); layer(1, 1.6, () => ring(s)); near();
+};
+// each group on its own sheet, the sheets set one behind the other and seen from the side
+function apart(groups) {
+  flat = true;
+  const box = document.createElement('div'); box.id = 'apart';
+  box.style.cssText = 'position:fixed;inset:0;background:radial-gradient(circle at 50% 40%,#4a5266,#15171f 75%);perspective:5200px;overflow:hidden';
+  const stack = document.createElement('div');
+  stack.style.cssText = 'position:absolute;left:262px;top:480px;width:556px;height:988px;transform-style:preserve-3d;transform:rotateX(-6deg) rotateY(32deg)';
+  groups.forEach((fn, i) => {
+    g.clearRect(0, 0, 1080, 1920); fn();
+    const sheet = document.createElement('canvas'); sheet.width = 1080; sheet.height = 1920; sheet.getContext('2d').drawImage(c, 0, 0);
+    sheet.style.cssText = `position:absolute;inset:0;width:556px;height:988px;transform:translate3d(${(i - 1.5) * 112}px, ${(i - 1.5) * 232}px, ${(i - 1.5) * 190}px);background:${i ? 'rgba(255,255,255,0.07)' : 'none'};outline:4px solid rgba(255,255,255,0.75);box-shadow:-30px 40px 50px rgba(0,0,0,0.3)`;
+    stack.appendChild(sheet);
+  });
+  box.appendChild(stack); document.body.appendChild(box); c.style.display = 'none';
+}
+window.draw(2.3);
+</script>

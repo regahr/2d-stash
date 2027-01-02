@@ -461,3 +461,65 @@ No viewer numbers yet: they come after it is live. I had this film made twice.
 - **A render on rented machines stops when the window that started it closes.** Pictures already drawn are safe. Write the command that goes on into the handoff before starting. After that, going on took one command.
 - **Let the graphics card also clean the noise.** In Blender: `cycles.denoising_use_gpu = True`. One picture took about 3 seconds in place of 13.5.
 
+## 21. 3D films: the whole world first, then the film (2026-12-29)
+
+It comes after story, look and plan are picked, and before poses, moving sketch, animation and render. A drawn 2D film skips it.
+
+1. **List everything** the plan needs: people, animals, things, the place, the street or sky behind it, light for each time of day.
+   Look in the saved library first. Mark each one: reuse, change, new.
+2. **Make each one whole, not only the side this film shows.** People with feet, back of the head, every mouth, hand and shirt. Animals
+   with a body. The place closed on all sides, with what lies outside its windows.
+3. **Each one is its own GLB,** with named parts that turn at the joints, real sizes in metres, and the origin where it stands or hangs.
+   The place is a set of such files plus one plan of where they stand.
+4. **The look is saved too.** A GLB drops the clay dents and noise of Blender's own materials: bake them into pictures inside the GLB, or save a
+   `.blend` next to it. Flat colours alone do not count as done.
+5. **Proof 1, one sheet:** each file opened again from its own GLB, front, side and back.
+6. **Proof 2, a different scene:** the same files in a small picture that is not in this film (another camera, another place to stand,
+   another time of day). If something is missing or looks open, it is not done.
+7. **My OK on both pictures.** Then the files go into the library, and only after that poses, sketch and film begin.
+8. **The film loads these files.** No shape is made inside the film's own code. Something new found on the way is added to the library
+   first, then loaded.
+
+**Why:** in "Kiri, Bang" the files were made after the film. The people had no shoes, the rooster no body, the colours were flat and each person had one mouth.
+
+## Block people: real Minecraft shapes (2027-01-01)
+For every block film:
+- Look at real Minecraft characters online before drawing any person, and put a picture of one next to ours before the world step.
+- One man is six plain boxes. In pixels, wide x high x deep: head 8x8x8, body 8x12x4, each arm 4x12x4, each leg 4x12x4. So the whole man is 32 high: only four heads tall, and 16 wide with his arms. Short and stocky, not tall. No neck, no feet.
+- No hands: no palm, no fingers, no thumb. The arm is one box and simply ends. No elbow and no knee either: an arm or leg turns only at the shoulder or hip.
+- A thing he holds sits at the end of the arm box. Asking for money = one straight arm held out. Show it with the whole arm, head and body, never with fingers.
+- The arm check then only looks at where the arm points and what it crosses. Skip finger and palm work: it is lost effort here.
+- Own skins and colours, never a game's textures.
+Sources: https://mcreator.net/wiki/entity-model-sizes , https://www.katsbits.com/codex/minecraft-blender (elbows and knees only exist when extra bones are added), https://docs.labymod.net/pages/cosmetics/positioning . The total of 32 is the sum of the parts.
+
+## The send rule for Bahasa films (2026-12-31)
+
+It works at the **idea step**, before the story and before anything is drawn.
+
+- **"Who do I send this to, and what do I write with it?"** One kind of person and the real words ("lu banget ini"). No clear answer,
+  no film. "Everybody" is no answer.
+- **One joke, about 15 seconds.** For Bahasa films this goes before the other length rules here.
+- Why: people stayed for "Kiri, Bang", and then almost nobody liked it or sent it on. This is a bet, not proof: check it against the
+  next Bahasa film.
+
+## Films without a joke: what broke out and what flopped (2026-12-31)
+
+From eleven films of one account (study 20 in the stash, `reel-studies/studies/20-round-head-motivation.md`). Hints, not proof.
+
+**Do**
+- One person the viewer loves, one small thing that hurts, in the first ten seconds. A chat that could be on your own phone is a strong first picture.
+- A climb you can count (day 1, 45, 200), then a real win. The end answers the opening with the same words or the same thing.
+- **Two silences, two hits.** Take the music almost away just before the turn, then let it hit on the exact frame of the break. Take it away
+  once more before the last warm moment, leave one real sound (a knock), and bring it back when the light changes.
+- End on one easy thing to do for that person ("Call your mom today").
+
+**Do not repeat**
+- An idea without a person. A first five seconds without the reason. Tiny words.
+- "Tag somebody who...". Blood in the first second. A fight we know nothing about.
+- A sad end without a win. The same subject again days after a hit. The same film posted twice. A trailer without its end.
+
+### Reference for jokes: a tiny problem sung as a huge tragedy
+
+Four films of pixle.mandem, picked as references for jokes; the favourite is the sneeze (instagram.com/reel/DhQo9NUAa5a). Study 21
+(`reel-studies/studies/21-tiny-problem-huge-song.md`) says how the joke is built: one small thing everybody knows, dead serious, growing each
+round, and a flat ending. A reference, not a rule: the send rule and the 15 seconds for Bahasa films stay.

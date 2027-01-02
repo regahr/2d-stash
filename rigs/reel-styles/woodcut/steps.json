@@ -1,0 +1,69 @@
+{
+ "name": "Carved black print",
+ "say": "Rough cuts in wood, only black on cream, for folk tales, fights and protest.",
+ "like": [
+  326
+ ],
+ "steps": [
+  {
+   "title": "Cut the outlines",
+   "line": "Rough, angled edges for every shape",
+   "what": "Each shape gets a thick outline made of short straight bites, not a smooth curve.",
+   "why": "The jagged edge says carved, not drawn.",
+   "right": "No edge is perfectly round."
+  },
+  {
+   "title": "Ink the black parts",
+   "line": "Large solid black areas",
+   "what": "Hair, shirt, coffee, desk and floor are filled solid black, and the cup stays pale.",
+   "why": "Big black areas give the picture its punch.",
+   "right": "Black and white take turns, so neighbours stand apart."
+  },
+  {
+   "title": "Carve white cuts",
+   "line": "Pointed strokes follow each shape",
+   "what": "Thin pointed white strokes are cut into the black, going the way each thing is shaped.",
+   "why": "The cuts bring back the roundness that solid black hides.",
+   "right": "The cuts on the shirt follow the shoulders. The coffee has only a few."
+  },
+  {
+   "title": "Mark face and fur",
+   "line": "Black strokes on the pale parts",
+   "what": "Brows, eyes, shading on the cheek and the stripes of the cat are cut as black strokes.",
+   "why": "Bold strokes make the feelings readable on a small screen.",
+   "right": "The brows sit high and the eyes look at the cup."
+  },
+  {
+   "title": "Clear the wall",
+   "line": "Sun rays, leftovers and a frame",
+   "what": "Rays, little leftover ridges, a striped patch behind the cat and a rough frame are added.",
+   "why": "The striped patch pushes the pale cat forward.",
+   "right": "The cat stands out. Without the patch it was hard to tell from the pale wall."
+  },
+  {
+   "title": "Move and cut again",
+   "line": "Each new pose is cut anew",
+   "what": "The picture changes a few times a second, and the figures get slightly different cuts each time. The room stays still.",
+   "why": "The figures feel alive, like a stack of separate prints.",
+   "right": "The edges of the figures flicker a little while the wall is steady.",
+   "pics": [
+    {
+     "file": "step-6a.png",
+     "say": "One pose"
+    },
+    {
+     "file": "step-6b.png",
+     "say": "The next, cut again"
+    }
+   ],
+   "at": 2.3
+  },
+  {
+   "title": "Press it on paper",
+   "line": "Ragged edges and missed ink",
+   "what": "The black is printed on cream paper, with rough edges and small spots where the ink did not take.",
+   "why": "It looks pressed from a block by hand.",
+   "right": "Only black and cream, with no grey anywhere."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "name": "Cartoon from the 1950s",
+ "say": "Few flat shapes and sharp corners in a cool jazz mood, good for smart city stories.",
+ "like": [
+  591
+ ],
+ "steps": [
+  {
+   "title": "Cut sharp shapes",
+   "line": "Everything is built from angles.",
+   "what": "The man, the cat, the desk and the cup are built as a few pointed shapes, all in one colour.",
+   "why": "Sharp shapes give the picture its quick, clever mood.",
+   "right": "Right when you can tell each thing by its outline alone."
+  },
+  {
+   "title": "Fill flat colours",
+   "line": "Teal, coral, mustard, cream and charcoal.",
+   "what": "Each shape gets one flat colour from a small set, with no soft shading.",
+   "why": "A small set of colours ties the whole picture together.",
+   "right": "Right when the orange cat jumps out from the teal."
+  },
+  {
+   "title": "Add pointed faces",
+   "line": "Small eyes, long nose, heavy brows.",
+   "what": "Eyes, brows, noses and mouths are added with as few pieces as possible, plus a few shock marks.",
+   "why": "The brows and mouth carry the surprise in one glance.",
+   "right": "Right when the man looks surprised. Our first brows slanted down and made him look cross."
+  },
+  {
+   "title": "Slip the lines off",
+   "line": "Thin lines sit beside the colour.",
+   "what": "A thin dark line is drawn around each shape, and the colour is moved a little to one side.",
+   "why": "The small gap looks like an old printed poster and feels lively.",
+   "right": "Right when the gap shows on every shape in the same direction."
+  },
+  {
+   "title": "Place a simple room",
+   "line": "Wall, window, lamp and floor.",
+   "what": "A flat wall, a crooked window with a city, a hanging lamp and a mustard floor are placed behind, with a grain like printed paper.",
+   "why": "A few big pieces say where we are without crowding the faces.",
+   "right": "Right when the room is quieter than the cat."
+  },
+  {
+   "title": "Cut a slant of light",
+   "line": "One hard block of pale light.",
+   "what": "A large slanted shape of pale green falls across the wall, with thin tall lines beside it.",
+   "why": "The slant leads the eye from the window down to the desk.",
+   "right": "Right when the edge of the light is hard and straight."
+  },
+  {
+   "title": "Throw a big shadow",
+   "line": "The man and cat, extra large.",
+   "what": "A large flat copy of the man and the cat is laid on the wall behind them.",
+   "why": "The big shadow adds drama and depth without any shading.",
+   "right": "Right when the shadow is bigger than the man and stays flat."
+  },
+  {
+   "title": "Hold, then snap",
+   "line": "Few poses, held, with quick changes.",
+   "what": "Each pose is held still and then jumps to the next in a very short moment.",
+   "why": "The stops and jumps feel like the beat of jazz.",
+   "right": "Right when every pose can be read before it changes.",
+   "at": 2.3,
+   "pics": [
+    {
+     "file": "step-8a.png",
+     "say": "Held still"
+    },
+    {
+     "file": "step-8b.png",
+     "say": "Snapped to surprise"
+    }
+   ]
+  },
+  {
+   "title": "Scatter little stars",
+   "line": "Sparks on the wall and cup.",
+   "what": "Small pointed stars are set on the wall, the laptop and the cup.",
+   "why": "They give the picture its old poster sparkle.",
+   "right": "Right when there are only a few, far from the faces."
+  }
+ ]
+}

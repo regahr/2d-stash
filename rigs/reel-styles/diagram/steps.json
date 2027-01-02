@@ -1,0 +1,22 @@
+{
+ "name": "Moving diagram",
+ "say": "An idea as dots, lines and a gauge, good for clever explainers.",
+ "steps": [
+  {
+   "title": "Place who and what",
+   "line": "Three dots and one line."
+  },
+  {
+   "title": "Draw the thin lines",
+   "line": "Grey outlines of cat, cup, laptop."
+  },
+  {
+   "title": "Add colour and paths",
+   "line": "Each thing gets a colour and trail."
+  },
+  {
+   "title": "Name and measure it",
+   "line": "Words, a gauge and two counters."
+  }
+ ]
+}

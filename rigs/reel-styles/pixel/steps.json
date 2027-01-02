@@ -1,0 +1,22 @@
+{
+ "name": "Pixel art",
+ "say": "Chunky old game squares, good for playful, nostalgic stories.",
+ "steps": [
+  {
+   "title": "Block out the shapes",
+   "line": "Flat grey blocks on a squared grid."
+  },
+  {
+   "title": "Pick a few colours",
+   "line": "A small box of colours fills everything."
+  },
+  {
+   "title": "Dot in the shade",
+   "line": "Checker dots make shadows and window light."
+  },
+  {
+   "title": "Place the faces",
+   "line": "Eyes, mouth and stripes, square by square."
+  }
+ ]
+}

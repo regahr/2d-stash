@@ -1,0 +1,76 @@
+{
+ "name": "Anime film in colour",
+ "say": "Big clear eyes, a bright sky and soft light, good for feelings and growing up.",
+ "like": [
+  489
+ ],
+ "steps": [
+  {
+   "title": "Draw thin clean lines",
+   "line": "Fine coloured outlines, not black.",
+   "what": "The man, the cat, the desk and the cup are drawn with thin lines in warm tints.",
+   "why": "Thin tinted lines let the colour and light do the work.",
+   "right": "Right when the lines are fine and even."
+  },
+  {
+   "title": "Lay flat colours",
+   "line": "One clear colour for each part.",
+   "what": "Hair, skin, shirt, fur and wood each get their own flat colour, with the cat's stripes and white patches.",
+   "why": "Clear colours keep each part easy to tell apart.",
+   "right": "Right when the man and the cat stand out from each other."
+  },
+  {
+   "title": "Add one hard shadow",
+   "line": "A darker shape on one side.",
+   "what": "A darker shape with a sharp edge is added where the light does not reach, with pink cheeks and small shines.",
+   "why": "Two tones make flat drawings feel round.",
+   "right": "Right when all the shadows fall to the same side."
+  },
+  {
+   "title": "Fill the big eyes",
+   "line": "Colour rings and white lights.",
+   "what": "Each eye gets a dark top, a bright lower half and several small white lights.",
+   "why": "The lights in the eyes make feelings show.",
+   "right": "Right when both eyes have their lights in the same place."
+  },
+  {
+   "title": "Paint sky and room",
+   "line": "Big clouds, a window, a warm wall.",
+   "what": "A tall window with a bright sky and heaped clouds is painted, with a shelf, a bag and a plant.",
+   "why": "The wide sky gives the small joke a big, open feeling.",
+   "right": "Right when the sky is the brightest thing behind them. Our first wall under the desk was bare and looked unfinished."
+  },
+  {
+   "title": "Let hair and light move",
+   "line": "Hair, curtain and clouds drift.",
+   "what": "The hair and the curtain sway gently and the clouds slide along.",
+   "why": "Soft movement makes a still moment feel alive.",
+   "right": "Right when you feel a light breeze.",
+   "at": 1.4,
+   "pics": [
+    {
+     "file": "step-6a.png",
+     "say": "Hair drifts one way"
+    },
+    {
+     "file": "step-6b.png",
+     "say": "Then back the other"
+    }
+   ]
+  },
+  {
+   "title": "Pour in the sunlight",
+   "line": "Glow, sun rays and dimmer edges.",
+   "what": "A glow spreads from the window, rays cross the room and the corners are made a little darker.",
+   "why": "The glow joins the figures and the room into one warm moment.",
+   "right": "Right when the faces stay clear inside the glow."
+  },
+  {
+   "title": "Float dust and glints",
+   "line": "Small specks shine in the air.",
+   "what": "Tiny bright specks drift upward, and the cup and the coffee drops get glints.",
+   "why": "The specks make the light look real and the spill look precious.",
+   "right": "Right when the specks are small and few."
+  }
+ ]
+}

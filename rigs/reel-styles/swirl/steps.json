@@ -1,0 +1,80 @@
+{
+ "name": "Thick swirling paint",
+ "say": "Heavy turning brush strokes in blue and yellow, good for big feelings and dreams.",
+ "like": [
+  263
+ ],
+ "steps": [
+  {
+   "title": "Lay flat colour shapes",
+   "line": "Every thing as one plain colour",
+   "what": "Cover the picture with plain patches: wall, lamp, window, man, cat, desk and coffee.",
+   "why": "This fixes where everything stands.",
+   "right": "It looks like cut-out shapes with no detail."
+  },
+  {
+   "title": "Swirl the wall",
+   "line": "Strokes bend round lamp and head",
+   "what": "Paint the wall in level strokes that curl round the lamp light and round the man's head. Paint the floor too.",
+   "why": "The room moves the eye to the man.",
+   "right": "It still reads as a room. A mistake seen here: big wheels and a moon made it copy a famous night painting."
+  },
+  {
+   "title": "Turn the window sky",
+   "line": "Only the sky outside spins",
+   "what": "Fill the window with strokes turning in circles.",
+   "why": "The one wild sky stays outside, so the room stays calm.",
+   "right": "Two whirls show clearly between the window bars."
+  },
+  {
+   "title": "Stroke along each form",
+   "line": "Brush marks follow body and fur",
+   "what": "Paint the man, cat and table with strokes that follow their shapes, fanning around the eyes.",
+   "why": "The strokes themselves show how round each thing is.",
+   "right": "Arms, tail and face each have their own direction."
+  },
+  {
+   "title": "Comb in bristle grooves",
+   "line": "Fine light and dark lines inside",
+   "what": "Split every stroke into lighter and darker threads.",
+   "why": "It looks like a stiff brush dragged thick paint.",
+   "right": "Up close each stroke has lines running along it."
+  },
+  {
+   "title": "Draw faces and edges",
+   "line": "Eyes, mouths and dark rims",
+   "what": "Add the eyes, brows, mouth, nose, whiskers and a dark rim around the main shapes.",
+   "why": "Faces stay readable inside all the busy paint.",
+   "right": "Eyes stand out first. A mistake seen here: full rings round the eyes looked like glasses."
+  },
+  {
+   "title": "Raise the paint",
+   "line": "Light from the upper left",
+   "what": "Light one side of every stroke and shade the other.",
+   "why": "The paint seems to stand up off the canvas.",
+   "right": "Each stroke has a bright edge and a shadow edge."
+  },
+  {
+   "title": "Let the strokes drift",
+   "line": "New picture ten times a second",
+   "what": "Redraw the picture a little less often than film does, and slide the wall and sky strokes slowly along their paths.",
+   "why": "The room feels alive while the man and cat stay steady.",
+   "right": "The drift is slow and the colour of each stroke does not jump.",
+   "at": 2.3,
+   "pics": [
+    {
+     "file": "step-8a.png",
+     "say": "The cat gives the last push"
+    },
+    {
+     "file": "step-8b.png",
+     "say": "The cup drops and the man stares"
+    },
+    {
+     "file": "step-8.png",
+     "say": "The finished picture"
+    }
+   ]
+  }
+ ]
+}

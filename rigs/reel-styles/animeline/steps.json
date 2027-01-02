@@ -1,0 +1,22 @@
+{
+ "name": "Clean manga line",
+ "say": "Thin neat lines, long bodies, light and airy; good for a dramatic surprise.",
+ "steps": [
+  {
+   "title": "Sketch with guides",
+   "line": "Light blue pencil and floor lines"
+  },
+  {
+   "title": "Trace clean lines",
+   "line": "One thin, even black line"
+  },
+  {
+   "title": "Add hair and colour",
+   "line": "Dark hair, white skin, soft colour"
+  },
+  {
+   "title": "Add floor and drama",
+   "line": "Dot shadows, deep floor, speed lines"
+  }
+ ]
+}

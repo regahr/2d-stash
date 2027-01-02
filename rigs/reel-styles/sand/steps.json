@@ -1,0 +1,80 @@
+{
+ "name": "Sand on a light table",
+ "say": "Dark sand on warm lit glass, one picture melting into the next; good for memories, time and goodbyes.",
+ "like": [
+  440
+ ],
+ "steps": [
+  {
+   "title": "Light the glass",
+   "line": "An empty, warm lit table.",
+   "what": "A plain amber light with a wooden edge.",
+   "why": "All the light in the picture comes from below.",
+   "right": "The glass is one warm colour, ready for sand."
+  },
+  {
+   "title": "Spread a thin veil",
+   "line": "A light dusting, swept with the hand.",
+   "what": "A little sand is spread over the glass and swept in wide curves.",
+   "why": "The wall gets movement without drawing anything.",
+   "right": "The sweeps stay pale so the figures can stand on them."
+  },
+  {
+   "title": "Pour the dark piles",
+   "line": "Heaps of sand make the round shapes.",
+   "what": "Sand is heaped where the man, cat, desk and window will be. More sand means darker.",
+   "why": "The big shapes read at once.",
+   "right": "Simple round heaps with loose ragged edges."
+  },
+  {
+   "title": "Wipe faces with fingers",
+   "line": "Clearing sand lets the light draw eyes.",
+   "what": "Fingers clear eyes, mouth and window panes, and leave thick dabs for eyebrows.",
+   "why": "Light shapes in dark sand pull the eye.",
+   "right": "Eyes and mouth are big, simple and bright. With thick face sand the eyebrows were lost in the hair."
+  },
+  {
+   "title": "Comb hair and fur",
+   "line": "A fingernail scratches the fine lines.",
+   "what": "Thin lines are scratched for hair, stripes and whiskers.",
+   "why": "The heaps turn into a person and a cat.",
+   "right": "Only a few lines, each one clear."
+  },
+  {
+   "title": "Throw the coffee",
+   "line": "Dense sand leaps out of the tipped cup.",
+   "what": "The coffee is heaped as one dark splash in the mouth of the cup, with small clumps for drops. Stray grains fall from moving things.",
+   "why": "You see at once what has left the cup.",
+   "right": "As wide as the cup, with a soft grainy edge. A thin loose cloud read as leaves."
+  },
+  {
+   "title": "Melt into the next",
+   "line": "One pose is pushed into the next.",
+   "what": "Between two poses the sand slides from the old picture to the new, leaving grains behind.",
+   "why": "The film flows as if a hand is moving the sand.",
+   "right": "The old shape fades while the new one grows.",
+   "at": 2.25,
+   "pics": [
+    {
+     "file": "step-7a.png",
+     "say": "One pose"
+    },
+    {
+     "file": "step-7b.png",
+     "say": "Halfway, both show"
+    },
+    {
+     "file": "step-7c.png",
+     "say": "The next pose"
+    }
+   ]
+  },
+  {
+   "title": "Show every grain",
+   "line": "Grain and the lamp glow finish it.",
+   "what": "The sand breaks into grains, thin parts speckle, and the light is brightest in the middle.",
+   "why": "It looks like real sand you could touch.",
+   "right": "Thin sand is speckled and thick sand is nearly black."
+  }
+ ]
+}

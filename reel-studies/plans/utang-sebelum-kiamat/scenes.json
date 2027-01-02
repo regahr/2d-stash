@@ -1,0 +1,100 @@
+{
+ "title": "Utang Sebelum Kiamat",
+ "question": "",
+ "seconds": 28.2,
+ "scenes": [
+  {
+   "from": 0.0,
+   "to": 3.6,
+   "group": "opening",
+   "what": "On a flat roof at dusk, two friends, faces big and close to us. Behind them a second earth fills the sky and sinks closer the whole time; its wind pulls at their hair. Doni, phone low in his hand, has just filmed it. He leans into Raka, beaming, full of hope.",
+   "lines": [
+    {
+     "who": "Doni",
+     "words": "Kalo kiamat, utang gue ke lo lunas, kan?"
+    }
+   ]
+  },
+  {
+   "from": 3.6,
+   "to": 5.6,
+   "group": "opening",
+   "what": "Raka does not look at the sky at all. He only holds out his open hand to Doni, face flat.",
+   "lines": [
+    {
+     "who": "Raka",
+     "words": "Transfer dulu."
+    }
+   ]
+  },
+  {
+   "from": 5.6,
+   "to": 8.8,
+   "group": "middle",
+   "what": "With a hit of the song the edges of the two earths touch. The roof jumps, everything turns red, roof tiles hop like popcorn. Doni is nearly thrown over, but he shows his phone to Raka, and he looks far too happy about it.",
+   "lines": [
+    {
+     "who": "Doni",
+     "words": "Yah, sinyalnya ilang."
+    }
+   ]
+  },
+  {
+   "from": 8.8,
+   "to": 11.6,
+   "group": "middle",
+   "what": "Raka still does not look up. A block the size of a car lands right next to him. He does not blink.",
+   "lines": [
+    {
+     "who": "Raka",
+     "words": "Tadi upload story bisa."
+    }
+   ]
+  },
+  {
+   "from": 11.6,
+   "to": 15.0,
+   "group": "middle",
+   "what": "The other earth pulls everything up: tiles, the clothes line, the water tank. Doni lifts off the roof too and floats away from his debt, overjoyed. Without looking, Raka grabs him by the shirt and holds him there like a balloon. We see both of them from head to feet.",
+   "lines": [
+    {
+     "who": "Doni",
+     "words": "Tuh, kiamat beneran! Lunas, ya?"
+    }
+   ]
+  },
+  {
+   "from": 15.0,
+   "to": 18.8,
+   "group": "middle",
+   "what": "The crash, on the biggest hit of the song, seen from space: the two earths made of cubes smash into each other. A glowing red crack tears through both, light bursts out, and pieces as big as countries fly apart, slow and beautiful. Then both earths are gone.",
+   "lines": []
+  },
+  {
+   "from": 18.8,
+   "to": 21.6,
+   "group": "ending",
+   "what": "Only stars and dust are left. One small piece of the roof drifts past with the two friends on it, hair full of dust. Doni looks left, looks right: no earth. Then he looks down. Raka's open hand is still there, right in front of him. We see the hand from the first moment.",
+   "lines": []
+  },
+  {
+   "from": 21.6,
+   "to": 24.4,
+   "group": "ending",
+   "what": "Doni looks at the hand, then gives Raka his sweetest smile.",
+   "lines": [
+    {
+     "who": "Doni",
+     "words": "Besok, ya."
+    }
+   ]
+  },
+  {
+   "from": 24.4,
+   "to": 28.2,
+   "group": "ending",
+   "what": "Raka slowly turns his flat face to us, hand still out. Doni keeps smiling. The little roof drifts on through the stars while the song fades down. Big words on the picture, not spoken: \"Tag temenmu yang masih ngutang meskipun buminya hilang.\" Small logo in the corner.",
+   "lines": []
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "name": "Glowing little hero",
+ "say": "Small shining figures on night hills, good for quiet, heartfelt stories.",
+ "steps": [
+  {
+   "title": "Layer the dark hills",
+   "line": "Flat hills, one behind the other."
+  },
+  {
+   "title": "Place the little figures",
+   "line": "Person, cat, cup and desk."
+  },
+  {
+   "title": "Make them glow",
+   "line": "A halo and bright hill edges."
+  },
+  {
+   "title": "Light the night",
+   "line": "Warm lamp glow and drifting sparks."
+  }
+ ]
+}

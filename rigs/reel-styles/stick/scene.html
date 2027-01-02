@@ -1,0 +1,207 @@
+<!doctype html><meta charset="utf-8">
+<style>html,body{margin:0;background:#f8f7ea}canvas{display:block}</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="story.js"></script>
+<script>
+const c = document.getElementById('c'), g = c.getContext('2d');
+const rnd = (a, b = 0, d = 0) => { let h = Math.imul(a | 0, 374761393) ^ Math.imul(b | 0, 668265263) ^ Math.imul(d | 0, 2147483647); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+const INK = '#1f2127';
+let mode = 0;   // making-step pictures: 1 paper, 2 pen lines, 3 colour, 0 the film
+let boil = 0, sid = 0;   // boil: the lines are redrawn every 4 pictures; sid: stroke number
+
+// smooth curve through points (Catmull-Rom), then shaken like a hand
+function curve(pts, closed, step = 14) {
+  const out = [], n = pts.length, P = (i) => pts[closed ? (i + n) % n : Math.max(0, Math.min(n - 1, i))];
+  for (let i = 0; i < (closed ? n : n - 1); i++) {
+    const p0 = P(i - 1), p1 = P(i), p2 = P(i + 1), p3 = P(i + 2), m = Math.max(2, Math.ceil(Math.hypot(p2[0] - p1[0], p2[1] - p1[1]) / step));
+    for (let k = 0; k < m; k++) { const u = k / m, f = (a, b, c, d) => 0.5 * (2 * b + (c - a) * u + (2 * a - 5 * b + 4 * c - d) * u * u + (3 * b - a - 3 * c + d) * u * u * u);
+      out.push([f(p0[0], p1[0], p2[0], p3[0]), f(p0[1], p1[1], p2[1], p3[1])]); }
+  }
+  out.push(closed ? P(0) : P(n - 1));
+  return out;
+}
+const shake = (pts, id, amp) => pts.map((p, i) => {
+  const k = i / 5, i0 = Math.floor(k), u = k - i0, v = (j, ax) => (rnd(id, j + ax * 977, boil) - 0.5) * 2;
+  return [p[0] + amp * (v(i0, 0) * (1 - u) + v(i0 + 1, 0) * u), p[1] + amp * (v(i0, 1) * (1 - u) + v(i0 + 1, 1) * u)];
+});
+const trace = (pts) => { g.beginPath(); pts.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); };
+function pen(pts, { w = 7, col = INK, closed = false, amp = 2.6, passes = 2 } = {}) {
+  if (mode === 2 && col !== '#fdfdf5') col = INK;
+  const base = curve(pts, closed), id = ++sid;
+  g.strokeStyle = col; g.lineCap = g.lineJoin = 'round';
+  for (let p = 0; p < passes; p++) { g.globalAlpha = p ? 0.55 : 0.96; g.lineWidth = p ? w * 0.45 : w; trace(shake(base, id * 7 + p, p ? amp * 1.9 : amp)); g.stroke(); }
+  g.globalAlpha = 1;
+}
+const poly = (pts) => { const q = []; pts.forEach((p, i) => { const n = pts[(i + 1) % pts.length]; for (let k = 0; k < 4; k++) q.push([p[0] + (n[0] - p[0]) * k / 4, p[1] + (n[1] - p[1]) * k / 4]); }); return q; };
+const fill = (pts, col, smooth = true) => { if (mode === 2) col = '#fbfaf0'; const q = smooth ? curve(pts, true) : pts; g.fillStyle = col; trace(q); g.closePath(); g.fill(); };
+// coloured pen scribble inside a shape
+function hatch(pts, col, { gap = 17, ang = -0.7, w = 5, a = 0.75, smooth = true } = {}) {
+  const q = smooth ? curve(pts, true) : pts, id = ++sid;
+  if (mode === 2 || (mode === 3 && col === INK)) return;   // no colour yet; shadows come last
+  g.save(); trace(q); g.closePath(); g.clip();
+  const xs = q.map((p) => p[0]), ys = q.map((p) => p[1]);
+  const mx = (Math.min(...xs) + Math.max(...xs)) / 2, my = (Math.min(...ys) + Math.max(...ys)) / 2;
+  const R = Math.hypot(Math.max(...xs) - mx, Math.max(...ys) - my) + 10;
+  g.translate(mx, my); g.rotate(ang); g.strokeStyle = col; g.lineCap = 'round'; g.lineJoin = 'round';
+  g.globalAlpha = a; g.lineWidth = w; g.beginPath();
+  let i = 0;
+  for (let y = -R; y < R; y += gap, i++) {
+    const x0 = -R + rnd(id, i, boil) * 14, x1 = R - rnd(id, i + 500, boil) * 14, yy = y + (rnd(id, i + 900, boil) - 0.5) * 6;
+    if (i % 2) { g.lineTo(x1, yy); g.lineTo(x0, yy + gap * 0.55); } else { g.lineTo(x0, yy); g.lineTo(x1, yy + gap * 0.55); }
+  }
+  g.stroke(); g.restore();
+}
+const oval = (x, y, rx, ry, n = 14, rot = 0) => Array.from({ length: n }, (_, i) => { const a = i / n * 2 * Math.PI, X = Math.cos(a) * rx, Y = Math.sin(a) * ry; return [x + X * Math.cos(rot) - Y * Math.sin(rot), y + X * Math.sin(rot) + Y * Math.cos(rot)]; });
+const shape = (pts, { base = '#f8f7ea', col, gap, ang, a, w = 7, line = INK, smooth = true } = {}) => {
+  const p = smooth ? pts : poly(pts);
+  fill(pts, base, smooth); if (col) hatch(pts, col, { gap, ang, a, smooth });
+  if (smooth) pen(pts, { closed: true, w, col: line });
+  else pts.forEach((q, i) => pen([q, pts[(i + 1) % pts.length]], { w, col: line, amp: 2 }));
+};
+const dot = (x, y, r, col = INK) => { g.fillStyle = col; g.beginPath(); g.ellipse(x, y, r, r, 0, 0, 7); g.fill(); };
+
+let paperCache;
+function paper() {
+  if (!paperCache) {
+    paperCache = document.createElement('canvas'); paperCache.width = 1080; paperCache.height = 1920;
+    const p = paperCache.getContext('2d');
+    p.fillStyle = '#f8f7ea'; p.fillRect(0, 0, 1080, 1920);
+    for (let i = 0; i < 16000; i++) { p.fillStyle = rnd(i, 3) > 0.5 ? 'rgba(120,105,70,0.10)' : 'rgba(255,255,255,0.7)'; p.fillRect(rnd(i, 1) * 1080, rnd(i, 2) * 1920, 1 + rnd(i, 4) * 2, 1 + rnd(i, 5) * 2); }
+    p.strokeStyle = 'rgba(100,150,205,0.55)'; p.lineWidth = 3;
+    for (let y = 150; y < 1920; y += 76) { p.beginPath(); p.moveTo(0, y); p.lineTo(1080, y + 1); p.stroke(); }
+    p.strokeStyle = 'rgba(214,82,82,0.7)'; p.lineWidth = 4; p.beginPath(); p.moveTo(118, 0); p.lineTo(120, 1920); p.stroke();
+    const v = p.createLinearGradient(0, 0, 1080, 1920);
+    v.addColorStop(0, 'rgba(255,255,255,0.18)'); v.addColorStop(0.55, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(90,70,30,0.13)');
+    p.fillStyle = v; p.fillRect(0, 0, 1080, 1920);
+  }
+  g.drawImage(paperCache, 0, 0);
+}
+
+function room() {
+  // window
+  shape([[648, 262], [962, 252], [968, 640], [644, 646]], { col: '#7fb6dd', gap: 26, a: 0.5, smooth: false });
+  pen([[806, 258], [803, 450], [808, 642]], { w: 6 }); pen([[646, 452], [806, 448], [966, 450]], { w: 6 });
+  pen([[622, 660], [800, 656], [992, 658]], { w: 8 });
+  // light from the window: a few yellow strokes
+  if (!mode) {
+  pen([[1000, 300], [1050, 278]], { col: '#e2a92b', w: 7 }); pen([[1006, 360], [1064, 358]], { col: '#e2a92b', w: 7 }); pen([[1000, 418], [1048, 440]], { col: '#e2a92b', w: 7 });
+  }
+}
+function desk() {
+  shape([[-40, DESK], [EDGE, DESK], [EDGE, DESK + 74], [-40, DESK + 80]], { col: '#b4733d', gap: 15, ang: -0.35, smooth: false });
+  [[[70, 1318], [96, 1318], [92, 1790], [64, 1790]], [[800, 1314], [828, 1314], [834, 1790], [806, 1790]]].forEach((l) => shape(l, { col: '#b4733d', gap: 12, smooth: false, w: 6 }));
+  hatch([[96, 1318], [800, 1314], [800, 1368], [96, 1374]], INK, { gap: 13, a: 0.28, w: 3, smooth: false });
+  pen([[20, 1794], [500, 1800], [1060, 1792]], { w: 6 });
+  hatch(oval(450, 1808, 420, 22), INK, { gap: 11, a: 0.3, w: 3 });
+}
+function person(s) {
+  const hx = 322, hy = 648, q = s.typing;
+  // one line for the body, one line per arm; a small blue scribble keeps the blue top
+  pen([[hx + s.headX * 0.5, 786 + s.headY], [320, 850 + q * 0.5], [318, 1010], [316, 1180]], { w: 13 });
+  pen([[320, 852 + q * 0.5], [176, 960 + q], [226, 1120 - q]], { w: 12 });
+  pen([[320, 852 + q * 0.5], [478, 962 - q], [420, 1120 + q]], { w: 12 });
+  pen([[282, 880], [352, 868], [288, 902], [360, 892], [286, 924], [356, 916], [296, 942], [346, 938]], { w: 8, col: '#2f62c4', amp: 4, passes: 1 });
+  g.save(); g.translate(hx + s.headX, hy + 130 + s.headY); g.rotate(s.tilt); g.translate(-hx, -hy - 130);
+  // head
+  shape(oval(hx, hy, 140, 146), { base: '#fbfaf0', w: 9 });
+  // short dark hair: a scribbled cap and strands
+  const cap = [[hx - 142, hy - 4], [hx - 136, hy - 100], [hx - 66, hy - 162], [hx + 30, hy - 172], [hx + 112, hy - 134], [hx + 146, hy - 58], [hx + 140, hy - 6], [hx + 106, hy - 66], [hx + 50, hy - 98], [hx + 34, hy - 78], [hx - 40, hy - 96], [hx - 106, hy - 64]];
+  fill(cap, '#2a2320'); hatch(cap, '#0d0b0a', { gap: 9, a: 0.9 }); pen(cap, { closed: true, w: 8, col: '#211b19', amp: 3.5 });
+  for (let i = 0; i < 13; i++) { const a = -2.95 + i * 0.235, x = hx + Math.cos(a) * 138, y = hy - 6 + Math.sin(a) * 148;
+    pen([[x, y], [x + Math.cos(a - 0.5) * 34, y + Math.sin(a - 0.5) * 34]], { w: 10, col: '#211b19', amp: 3 }); }
+  // eyes and brows
+  for (const dx of [-54, 56]) {
+    const ex = hx + dx, ey = hy + 2, big = 1 + 0.16 * s.brow;
+    shape(oval(ex, ey, 36 * big, 42 * big, 10), { base: '#fff', w: 6 });
+    dot(ex + s.eyeX * 16, ey + s.eyeY * 18, 14 - 2.5 * s.brow);
+    dot(ex + s.eyeX * 16 - 4, ey + s.eyeY * 18 - 5, 4, '#fff');
+    const by = hy - 58 - 22 * s.brow, k = dx < 0 ? -1 : 1;
+    pen([[ex - 34, by + k * 6 * s.brow], [ex, by - 8], [ex + 34, by - k * 6 * s.brow]], { w: 9 });
+  }
+  pen([[hx + 2, hy + 24], [hx + 16, hy + 50], [hx, hy + 56]], { w: 5 });
+  if (s.open > 0.15) { shape(oval(hx + 6, hy + 98, 24 + 6 * s.open, 8 + 30 * s.open, 10), { base: '#8c2a2c', col: '#4a1012', gap: 9, w: 7 }); }
+  else pen([[hx - 22, hy + 94], [hx + 4, hy + 98], [hx + 30, hy + 92]], { w: 7 });
+  g.restore();
+}
+function laptop(s) {
+  shape([[88, 962], [420, 958], [464, 1214], [134, 1218]], { base: '#d9dadc', col: '#6d727c', gap: 15, a: 0.7, smooth: false, w: 8 });
+  shape([[132, 1216], [478, 1212], [492, 1238], [130, 1240]], { base: '#c3c5c9', smooth: false, w: 6 });
+  pen(oval(276, 1088, 26, 26, 9), { closed: true, w: 5 });
+  if (Math.abs(s.typing) > 1.5) for (let i = 0; i < 3; i++) pen([[72 - i * 4, 1020 + i * 34], [44 - i * 6, 1012 + i * 40]], { w: 5 });
+}
+function cat(s) {
+  const O = '#f08a1d';
+  const loose = (pts, { col = O, gap = 22, w = 8, smooth = true } = {}) => {
+    fill(pts, '#fbf6e4', smooth); hatch(pts, col, { gap, w: 6, a: 0.9, smooth });
+    if (smooth) pen(pts, { closed: true, w, amp: 4.5 });
+    else pts.forEach((q, i) => pen([q, pts[(i + 1) % pts.length]], { w, amp: 3.5 }));
+  };
+  hatch(oval(600, DESK - 4, 160, 15), INK, { gap: 10, a: 0.45, w: 3 });
+  const tail = [[540, 1205], [455, 1210], [398, 1158], [392, 1084], [428, 1044]];
+  pen(tail, { w: 9, amp: 5 }); pen(tail.map(([x, y]) => [x + 16, y - 8]), { w: 16, col: O, amp: 8 });
+  loose([[570, 955], [668, 968], [722, 1070], [732, 1190], [708, 1236], [600, 1238], [500, 1236], [486, 1150], [508, 1030]]);
+  pen([[566, 1130], [570, 1232]], { w: 6 }); pen([[618, 1130], [614, 1232]], { w: 6 });
+  // the front leg nearest the cup: down on the desk, or reaching out
+  const p = s.paw, u = s.raise;
+  const out = [[648, 1064], [720, 1096], [p - 40, 1120], [p - 6, 1114], [p + 4, 1140], [p - 14, 1166], [p - 52, 1166], [700, 1158], [650, 1136]];
+  const down = [[634, 1100], [668, 1104], [672, 1160], [674, 1214], [692, 1234], [672, 1242], [642, 1240], [640, 1180], [634, 1130]];
+  const leg = down.map((d, i) => [lerp(d[0], out[i][0], u), lerp(d[1], out[i][1], u)]);
+  loose(leg, { gap: 20, w: 7 });
+  // head
+  const hx = 620, hy = 892;
+  g.save(); g.translate(hx - 12 * s.turn, hy + 90); g.rotate(-0.08 * s.turn); g.translate(-hx, -hy - 90);
+  for (const k of [-1, 1]) loose([[hx + k * 116, hy - 20], [hx + k * 112, hy - 144], [hx + k * 30, hy - 88]], { gap: 16, smooth: false });
+  loose(oval(hx, hy, 126, 104), { gap: 26, w: 9 });
+  const f = hx - 16 * s.turn;   // the face slides toward the person
+  for (const dx of [-24, 2, 28]) pen([[f + dx, hy - 96], [f + dx * 0.7, hy - 66]], { w: 8, col: '#b4520d', passes: 1 });
+  for (const k of [-1, 1]) {
+    const ex = f + k * 50, ey = hy - 4, o = s.lid;
+    if (o < 0.08) { pen([[ex - 30, ey], [ex, ey + 14], [ex + 30, ey]], { w: 9 }); continue; }
+    const eye = [[ex - 30, ey], [ex, ey - 2], [ex + 30, ey], [ex + 18, ey + 40 * o], [ex, ey + 52 * o], [ex - 18, ey + 40 * o]];
+    fill(eye, '#fffdf2'); g.save(); trace(curve(eye, true)); g.clip(); dot(ex + s.catLook * 12, ey + 12, 12); g.restore();
+    pen(eye, { closed: true, w: 4, amp: 1.2, passes: 1 });
+    pen([[ex - 36, ey - 2], [ex, ey - 6], [ex + 36, ey - 2]], { w: 10, amp: 1.8 });
+  }
+  fill([[f - 14, hy + 28], [f + 14, hy + 28], [f, hy + 43]], INK, false);
+  const up = 8 * s.pleased;
+  pen([[f - 36 - up, hy + 58 - up], [f - 18, hy + 66], [f, hy + 44], [f + 18, hy + 66], [f + 36 + up, hy + 58 - up]], { w: 6, amp: 1.5 });
+  for (const k of [-1, 1]) for (const [y0, y1] of [[30, 16], [48, 50]]) pen([[f + k * 66, hy + y0], [f + k * 165, hy + y1]], { w: 4, amp: 2, passes: 1 });
+  g.restore();
+}
+function cup(s) {
+  const { x, y, rot } = s.cup;
+  if (s.splash < 0) hatch(oval(x, DESK - 2, 78, 11), INK, { gap: 7, a: 0.6, w: 3 });
+  g.save(); g.translate(x, y); g.rotate(rot);
+  const h = [[58, -38], [104, -28], [106, 18], [56, 40]];
+  pen(h, { w: 30, passes: 1 }); pen(h, { w: 16, col: '#41b5ac', passes: 1 });
+  shape([[-62, -74], [62, -74], [52, 74], [-52, 74]], { base: '#a5e3db', col: '#0f9a90', gap: 11, a: 0.95, smooth: false, w: 8 });
+  shape(oval(0, -74, 62, 17, 12), { base: '#6b3a20', col: '#3b1d0e', gap: 8, w: 6 });
+  pen([[-36, -44], [-30, 46]], { w: 9, col: '#fdfdf5', passes: 1 });
+  g.restore();
+}
+function splash(s) {
+  if (s.splash < 0 || s.splash > 0.75) return;
+  const u = s.splash, C = '#6b3a20';
+  const mx = s.cup.x + Math.sin(s.cup.rot) * 80, my = s.cup.y - Math.cos(s.cup.rot) * 80, k = Math.min(1, 0.3 + u / 0.2);
+  // the coffee trails above the falling cup as one long looping pen line
+  const trail = 120 + Math.min(u, 0.5) * 520, line = [];
+  for (let i = 0; i <= 44; i++) { const v = i / 44, a = i * 1.15, r = (5 + 30 * Math.min(1, u / 0.25)) * Math.sin(Math.PI * Math.min(1, v * 1.1));
+    line.push([mx + 30 * v * k + Math.cos(a) * r, my - trail * v * k + Math.sin(a) * r * 0.8]); }
+  pen(line, { w: 8, col: C, amp: 3 });
+  pen([[mx - 6, my + 4], [mx + 20, my - trail * 0.3 * k], [mx + 6, my - trail * 0.6 * k], [mx + 36, my - trail * 0.9 * k]], { w: 14, col: C, amp: 6, passes: 1 });
+  [[300, -760, 17], [-180, -900, 13], [420, -300, 12], [60, -1200, 10]].forEach(([vx, vy, r]) => {
+    const x = mx + vx * u * 0.55, y = my + vy * u * 0.6 + 3400 * u * u, l = [];
+    for (let i = 0; i <= 16; i++) l.push([x + Math.cos(i * 0.9) * r * (1 - i / 26), y + Math.sin(i * 0.9) * r * (1 - i / 26)]);
+    pen(l, { w: 6, col: C, amp: 2, passes: 1 });
+  });
+  if (u < 0.4) for (const [a, b] of [[[962, 1052], [1000, 1010]], [[1004, 1082], [1052, 1060]], [[926, 1032], [934, 984]]]) pen([a, b], { w: 8, col: '#d9482b' });
+}
+window.draw = (t, step = 0) => {
+  mode = step;
+  const s = story(t);
+  boil = Math.floor(t * 8 + 1e-6); sid = 0;
+  paper(); if (mode === 1) return;
+  room(); person(s); desk(); laptop(s); cat(s); cup(s); if (!mode) splash(s);
+};
+window.draw(2.3);
+</script>

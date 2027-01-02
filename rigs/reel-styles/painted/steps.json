@@ -1,0 +1,8 @@
+{"name": "Warm painting",
+ "say": "A cosy painted evening, good for warm, everyday stories with feeling.",
+ "steps": [
+  {"title": "Draw the shapes", "line": "The person, cat, cup and desk as outlines."},
+  {"title": "Colour on separate layers", "line": "Room, person and desk sit at different depths."},
+  {"title": "Stack the layers", "line": "Together they make one flat, plain picture."},
+  {"title": "Add the evening light", "line": "Window light, shadows, dust and paint texture."}
+ ]}

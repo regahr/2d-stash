@@ -1,0 +1,84 @@
+{
+ "name": "Old crime film",
+ "say": "Black and white with rain, one hard lamp and blind shadows; good for mystery and jokes told very seriously.",
+ "like": [
+  250
+ ],
+ "steps": [
+  {
+   "title": "Cut the plain shapes",
+   "line": "Everything starts as flat grey cut-outs.",
+   "what": "The room, the man, the cat and the cup are placed as flat greys.",
+   "why": "The eye learns where everything is before any mood.",
+   "right": "Each thing is easy to tell apart by its grey alone."
+  },
+  {
+   "title": "Make everything round",
+   "line": "Soft light turns flat shapes into solid ones.",
+   "what": "Each shape is puffed up and lit gently from the front.",
+   "why": "Faces and fur start to feel like real things.",
+   "right": "Nose, cheeks and brows stand out without any hard shadow."
+  },
+  {
+   "title": "Switch on one lamp",
+   "line": "One hard light from the side.",
+   "what": "The soft light is replaced by one strong lamp high on the right, with its beam in the smoky air.",
+   "why": "Strong light and deep shadow make the room feel tense.",
+   "right": "Part of each face is dark but both eyes still read."
+  },
+  {
+   "title": "Slice it with blinds",
+   "line": "Stripes of light cross wall, man and floor.",
+   "what": "Window blind shadows fall in one slanted patch and bend over the faces.",
+   "why": "This is the mark of an old crime film.",
+   "right": "Stripes bend over noses and go quiet over the eyes."
+  },
+  {
+   "title": "Throw shadows on wall",
+   "line": "Man and cat cast hard shadows behind.",
+   "what": "Their shapes are shifted onto the wall as dark shadows, and the wall outside the light patch darkens.",
+   "why": "The figures step forward from the wall.",
+   "right": "The shadow sits low and to the left, away from the lamp."
+  },
+  {
+   "title": "Edge the cup with light",
+   "line": "A bright rim pulls the eye to coffee.",
+   "what": "A hard white edge is drawn round the cup and the thrown coffee.",
+   "why": "The eye goes straight to the accident.",
+   "right": "Cup and coffee are the brightest small things on the desk. Black coffee stays black inside its edge."
+  },
+  {
+   "title": "Let the rain run",
+   "line": "Rain streaks and drops cover the window.",
+   "what": "Streaks and drops are added to the window. In the film the rain keeps falling.",
+   "why": "Moving rain keeps the still room alive.",
+   "right": "Rain stays inside the window frame.",
+   "at": 2.3
+  },
+  {
+   "title": "Creep the camera closer",
+   "line": "The view slowly moves in on them.",
+   "what": "Over the four seconds the whole picture grows a little.",
+   "why": "A slow move in makes a small moment feel important.",
+   "right": "So slow that you only notice it when comparing start and end.",
+   "at": 3.5,
+   "pics": [
+    {
+     "file": "step-8a.png",
+     "say": "At the start"
+    },
+    {
+     "file": "step-8b.png",
+     "say": "At the end"
+    }
+   ]
+  },
+  {
+   "title": "Age it like film",
+   "line": "Grain, deep blacks and fine scratches.",
+   "what": "The picture gets film grain, harder contrast, darker corners and fine scratches.",
+   "why": "It feels like an old reel being shown.",
+   "right": "Blacks are deep and the faces stay clear."
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+#!/bin/sh
+# ./run <script.py> args   - every run has a cleared environment (no keys reach downloaded code)
+set -eu
+HERE=$(cd "$(dirname "$0")" && pwd)
+. "$HERE/env.sh"
+script=$1; shift
+[ -f "$script" ] || script="$HERE/$script"
+exec env -i HOME="$ARM_BODY_HOME/home" PATH="$CLEAN_PATH" ARM_BODY_HOME="$ARM_BODY_HOME" "$ARM_BODY_HOME/venv/bin/python" -B "$script" "$@"

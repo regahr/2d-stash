@@ -1,0 +1,80 @@
+{
+ "name": "Watercolour story book",
+ "say": "Wet paint on paper with soft edges, like a children's book, good for gentle stories with a lesson.",
+ "like": [
+  115
+ ],
+ "steps": [
+  {
+   "title": "Wet the room first",
+   "line": "Big pale washes, and the window",
+   "what": "Lay large, pale patches of colour on cream paper. Paint the window view and the shelf.",
+   "why": "The room is set without pulling the eye from the people.",
+   "right": "The colour fades away toward the edges and much of the paper stays bare."
+  },
+  {
+   "title": "Block in flat colour",
+   "line": "Man, cat, desk and cup",
+   "what": "Fill each person and thing with one pale, even colour.",
+   "why": "You can tell what everything is before any detail.",
+   "right": "Every shape is clear as a patch of colour, with no face yet."
+  },
+  {
+   "title": "Let the paint pool",
+   "line": "Darker rims, grain and pale blooms",
+   "what": "Darken the rim of each patch, let colour settle into the paper and add pale blotches.",
+   "why": "This is what makes it look like real wet paint.",
+   "right": "Edges are ragged and a little darker than the middle. No patch looks flat."
+  },
+  {
+   "title": "Add a second layer",
+   "line": "Shade, cat stripes and rosy cheeks",
+   "what": "Brush thin see-through colour over the parts turned from the light. Add the stripes, cheeks and soft shadows.",
+   "why": "Shapes turn round and sit on the desk and floor.",
+   "right": "The paint underneath still shows through."
+  },
+  {
+   "title": "Draw soft pencil lines",
+   "line": "Thin wandering lines around the shapes",
+   "what": "Go around the shapes with two thin, slightly uneven pencil lines.",
+   "why": "The line holds the soft paint together so shapes read on a small screen.",
+   "right": "The line breaks in places. A mistake seen here: ear lines drawn across the head."
+  },
+  {
+   "title": "Give them faces",
+   "line": "Eyes, brows, noses and mouths",
+   "what": "Paint the eyes, then draw brows, mouths and the little marks of surprise.",
+   "why": "The faces carry the joke.",
+   "right": "You can read surprise on the man and pride on the cat at a glance."
+  },
+  {
+   "title": "Let washes run over",
+   "line": "Loose paint over lines, paper showing through",
+   "what": "Drop wet colour across some edges and lift some paint off to bare paper.",
+   "why": "It breaks the neat outline so it feels painted by hand.",
+   "right": "A few soft blooms cross the lines and small highlights shine, with faces still clear."
+  },
+  {
+   "title": "Move it gently",
+   "line": "The paint travels with each shape",
+   "what": "Move the shapes softly and keep each one's paint marks fixed to it.",
+   "why": "The picture moves without the paint boiling.",
+   "right": "The paper stays still and the blotches ride along with the man and cat.",
+   "at": 2.3,
+   "pics": [
+    {
+     "file": "step-8a.png",
+     "say": "The cat makes the first push"
+    },
+    {
+     "file": "step-8b.png",
+     "say": "The cup tips and the man jumps"
+    },
+    {
+     "file": "step-8.png",
+     "say": "The finished picture"
+    }
+   ]
+  }
+ ]
+}

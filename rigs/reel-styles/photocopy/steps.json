@@ -1,0 +1,22 @@
+{
+ "name": "Photocopy and highlighter",
+ "say": "Looks like a copy of a copy with one bright marker stroke, good for campus and office stories.",
+ "steps": [
+  {
+   "title": "Draw the black lines",
+   "line": "Thick lines on plain white shapes."
+  },
+  {
+   "title": "Fill blacks and dots",
+   "line": "Solid black hair and big round dots."
+  },
+  {
+   "title": "Run it through copier",
+   "line": "Dirt, dark edges and patchy black."
+  },
+  {
+   "title": "Swipe the highlighter",
+   "line": "One yellow stroke lands on the cup."
+  }
+ ]
+}

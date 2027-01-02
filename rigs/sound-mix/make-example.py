@@ -9,4 +9,4 @@ tone('voice','0.5*sin(2*PI*(300+60*sin(2*PI*6*t))*t)*exp(-3*t)',.7);tone('bed','
 json.dump({'length':8,'dips':[[2.9,3.6,8]],'cues':[
  {'file':'music.wav','at':0,'kind':'music','gain':-6},{'file':'bed.wav','at':0,'kind':'bed','gain':-10,'tone':'lowpass=f=2500'},
  {'file':'splash.wav','at':1.5,'kind':'effect','gain':-9},{'file':'tap.wav','at':3.0,'kind':'dry','gain':-3,'pan':0.2},{'file':'tap.wav','at':3.2,'kind':'dry','gain':-3,'pan':0.2},
- {'file':'voice.wav','at':4.4,'kind':'voice','gain':-4,'pan':0.1},{'file':'splash.wav','at':6.0,'kind':'effect','gain':-3,'tone':'highshelf=f=2500:g=4'}]},open(D+'/plan.json','w'),indent=1)
+ {'file':'voice.wav','at':4.4,'kind':'voice','raw':True,'gain':-4,'pan':0.1},{'file':'splash.wav','at':6.0,'kind':'effect','gain':-3,'tone':'highshelf=f=2500:g=4'}]},open(D+'/plan.json','w'),indent=1)
